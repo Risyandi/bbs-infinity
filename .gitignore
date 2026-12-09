@@ -1,0 +1,18 @@
+# Secrets: never commit API keys or local settings
+.env
+.env.*
+!.env.example
+
+# Dependencies and build output
+node_modules/
+.svelte-kit/
+dist/
+build/
+coverage/
+
+# Logs and OS/editor files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
