@@ -1,0 +1,1249 @@
+<?xml version="1.0" ?>
+<EtherTerm>
+    <Phonebook version="1.0">
+        <BBS name="0xDECAFBAD BBS" ip="bbs.decafbad.com" port="6523" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="13th Floor BBS" ip="13th.hoyvision.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="13th Leader BBS" ip="13leader.net" port="8023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="20 For Beers BBS" ip="20forbeers.com" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="300 F-ing Baud BBS" ip="300baud.dynu.net" port="2525" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="32-Bit BBS" ip="x-bit.org" port="23230" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="4 Wheel Ham BBS" ip="bbs.4wheelham.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="4D2 Dot Org" ip="bbs.4d2.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="64 Vintage BBS" ip="64vintageremixbbs.dyndns.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="68k Mac Club" ip="bbs.m68k.club" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="8 Bit Lair BBS" ip="bbs.8bitlair.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="8-Bit Boyz BBS" ip="bbs.8bitboyz.com" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="8-Bit Playground" ip="8bit.hoyvision.com" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="84-24" ip="telnet.84-24.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="8Bit Club BBS" ip="bbs.8bitclub.com" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A Brother to Dragons" ip="abrotherto.dragons.systems" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online (Droid Matrix)" ip="droid.a-net.online" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online (Game Server)" ip="game.a-net-online.lol" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online (Menu)" ip="x.a-net.online" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online (Mystic)" ip="mystic-anet.online" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online (Spitfire)" ip="sf.a-net.online" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online (Synchronet)" ip="a-net.online" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online (TWGS)" ip="game.a-net-online.lol" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A-Net Online ANetBBS" ip="bbs.a-net.fyi" port="2233" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="A1 BBS" ip="a1bbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Abandoned StarDock TWGS" ip="abandonedstardock.ddns.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Absinthe BBS" ip="absinthebbs.net" port="1940" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Abyss BBS" ip="bbs.abyssnode.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Acid Underworld" ip="blackflag.acid.org" port="31337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Adept BBS" ip="adeptbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Adept TWGS" ip="eclipsebbs.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Aerodrome" ip="theaerodromebbs.com" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="After Hours BBS" ip="ah-bbs.com" port="2333" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Agency BBS" ip="agency.bbs.nz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Aincrad BBS" ip="67.205.168.255" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Air & Wave BBS" ip="bbs.airandwave.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Al's Geek Lab BBS" ip="bbs.alsgeeklab.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alamo BBS" ip="alamobbs.mywire.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="AlcaBBS" ip="bbs.alcatrash.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alcatraz Prison BBS" ip="alcatrazbbs.ddns.net" port="9000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alcoholiday BBS (Mystic)" ip="alcoholidaybbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alcoholiday BBS (Renegade)" ip="alcoholidaybbs.com" port="95" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Aleco Experience BBS" ip="bbs.alecoexp.cz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Aleph BBS" ip="alephbbs.com" port="2626" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alien Mindbenders BBS" ip="the.alienmindbenders.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Aliens' Alcove!" ip="newt.aliens.ph" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alltsk" ip="fido.alltsk.ru" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alpha Centauri BBS" ip="acentauribbs.no-ip.org" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="AlphaNet" ip="2.236.17.38" port="2888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Altair IV" ip="altairiv.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Altair Mini BBS" ip="altairminibbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Altar of Wares" ip="altarofwaresbbs.hopto.org" port="6464" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Alterant BBS" ip="alterant.bbs.dege.au" port="123" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="American Connection BBS, The" ip="tacbbs.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amiga CBM BBS" ip="amiganer.amms-bbs.de" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amiga City" ip="amigacity.xyz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amiga Retro Brisbane BBS" ip="www.amigaretro.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amiga Retro V4SA BBS" ip="amibbs.amigaretro.com" port="6880" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amiga Underground" ip="amigaunderground.com" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amiga4Ever" ip="70.64.80.45" port="1024" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amis XE" ip="amis86.ddns.net" port="9000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Amplicon BBS" ip="amplicon-bbs.org" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="AMSTRAD BBS" ip="amstrad.simulant.uk" port="464" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Analog Waffle" ip="waffle.c4bmore.com" port="2001" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Anduin BBS" ip="bbs.anduin.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Animation Game Station (Animeyo)" ip="54.238.90.108" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Another Droid BBS" ip="andr01d.zapto.org" port="9999" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Another F-ing BBS" ip="anotherbbs.dynu.net" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ANSITex" ip="alterant.bbs.dege.au" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Anti Earth Union Government (Chinese)" ip="aeug.asuscomm.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Antidote" ip="antidote.triad.se" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Antikitera" ip="technotron.asuscomm.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Anybox BBS" ip="anybox.freedyndns.de" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Aperture Science Employee Mainframe" ip="rcfeed.concomcompany.com" port="31810" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Apostols" ip="bbs.apostols.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Arcadia BBS" ip="bbs.arcadiabbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Arcadia Online!" ip="bbs.at.com.au" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Archaic Binary" ip="bbs.archaicbinary.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ArcticZone Online Entertainment" ip="bbs.arcticzonebbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Area 52" ip="area52.tk" port="5200" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Arena BBS" ip="netasylum.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ARIA CL" ip="ariabbs.com" port="1990" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Armageddon BBS" ip="ArmageddonBBS.net" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ARTNET" ip="artnet.studio" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="AT2K Design BBS" ip="bbs.at2k.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Atari BBS Gateway" ip="ataribbs.ddns.net" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Atavachron BBS" ip="atavachronbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Athelstan BBS" ip="athelstan.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Atlantic Data Images" ip="adibbs.sytes.net" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Atlantis BBS" ip="atl.ddns.net" port="6401" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Atmosphere BBS (NTU)" ip="bbs.as.ntu.edu.tw" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Attic BBS (1)" ip="theattic.v1cd3m1z3r.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Attic BBS (2)" ip="bbs.millhill.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Avalon Isle BBS" ip="atl.ddns.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Avast! BBS" ip="avastbbs.servegame.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Back In Time" ip="backintime.ddns.net" port="6510" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Back to the Future" ip="bttfbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Backwood Realm BBS" ip="bwrbbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bad Poetry Bulletin Board" ip="centralontarioremote.net" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bahamut BBS" ip="bbs.gamer.com.tw" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Barbaria (SSH)" ip="barbaria.norbus.com" port="22" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Barkley's Place" ip="150.136.85.172" port="443" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Basement BBS" ip="basementbbs.ddns.net" port="9000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bass Planet" ip="thebassplanet.com" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Baudville" ip="amis86.ddns.net" port="9000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bayou BBS" ip="jayctheriot.com" port="6401" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS Development" ip="bbsdev.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS Gamer" ip="bbsgamer.ddns.net" port="2600" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS OldChat" ip="bbs.oldchat.ru" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS Orreli" ip="bbs.orreli.net" port="45023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS Retrocampus" ip="bbs.retrocampus.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS Telesc.net.br" ip="bbs.telesc.net.br" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS Tournament Wordle" ip="bbswordle.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS.JasonWalker.ca" ip="bbs.jasonwalker.ca" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BBS.Telearena.us" ip="bbs.telearena.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BCG-Box" ip="bbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BCR Games Server" ip="bcrgames.com" port="31337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bear's Den" ip="bbs.bearfather.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Beastie" ip="bbs.nxeed.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Become Bananas BBS" ip="bbbbs.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Beiyou Forum" ip="bbs.byr.cn" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BeOS City" ip="beos.retro-os.live" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Beryl BBS" ip="beryl.h-o-soft.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Big Jim's Secret Emporium" ip="bbs.bigjim.ventures" port="6969" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Big Rabbit BBS" ip="bunnybbs.tw" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Big Time BBS" ip="bigtimebbs.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Big5 BBS" ip="39.106.161.147" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BirdEnuf BBS" ip="bbs.birdenuf.com" port="2003" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Birmingham DEFCON Group" ip="34.203.6.182" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BitBandit BBS" ip="23.95.132.201" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bits & Bytes BBS" ip="bbs.bnbbbs.net" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bitwoods RBBS-PC" ip="bitwoods.duckdns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Black Flag BBS" ip="blackflag.acid.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Black Tower BBS" ip="blackflag.acid.org" port="26" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BlackICE" ip="blackice.bbsindex.de" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Blacklight Underground" ip="acentauribbs.no-ip.org" port="2424" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Blake Zone" ip="bbs.theblakezone.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Blood Stone" ip="wwiv.bsbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BLOODBBS" ip="blood.bbsn.us" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bluehard BBS" ip="bbs.bluehard.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Blurred Vision" ip="bbs.novass.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Boar's Head Tavern" ip="byob.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BodaX BBS" ip="bbs.beardy.se" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Boebertfeet" ip="66.228.38.176" port="52270" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Boneyard BBS, The" ip="boneyard-bbs.com" port="8073" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BoobTube" ip="bbs.wz5bbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Boot Factory 2K+" ip="bfbbs.no-ip.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Borderline BBS" ip="borderlinebbs.dyndns.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bottomless Abyss BBS" ip="bbs.bottomlessabyss.net" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brain Storm BBS (SSH)" ip="bsbbs.com.br" port="22" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brazi.net" ip="brazi.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brett Bender BBS" ip="207.90.251.241" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brewery BBS" ip="thebrewery.servebeer.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brian's Blog TWGS" ip="tw2002.briancmoses.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brigandine" ip="brigandine.org" port="9390" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brokedown Palace BBS" ip="palace.brokedownpalace.online" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Broken Bit Syndicate" ip="brokenbit.us" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Broken Bubble" ip="bbs.thebrokenbubble.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Brotherhood Of Groovyness" ip="bbs.b-o-g.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bucko's Den" ip="bdn.wrgnbr.com" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BUEMA BBS" ip="bbs.buema.ch" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Bumgun Club BBS" ip="bumgun.club" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="BurbSec BBS" ip="104.131.160.109" port="4240" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Butterfly BBS" ip="bbs.byr.cn" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="C128bbs.ddns.net" ip="c128bbs.ddns.net" port="6301" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="C3BBS" ip="c3bbs.retronetworking.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="C64 Pub" ip="bbs.c64.pub" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="C64 Ultimate Club" ip="c64u.club" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cabin BBS, The" ip="thecabinbbs.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Caliche BBS" ip="bbs.balaso.net" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Camelot BBS" ip="camelotbbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Camino TWGS" ip="reich.familyds.net" port="203" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Canada Remote Systems" ip="photorm.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Canerduh BBS" ip="bbs.canerduh.com" port="23905" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Capital Station BBS" ip="csbbs.dyndns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Capitol City Online BBS" ip="capitolcityonline.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Capitol Shrill BBS" ip="capitolshrill.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Captain's Quarters BBS" ip="cqbbs.ddns.net" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Captain's Quarters BBS II" ip="cqbbs.ddns.net" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Casbah" ip="casbah.goip.de" port="5354" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Castle Rock BBS" ip="63.230.156.110" port="2424" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Catch 22 BBS (Daydream)" ip="catch22bbs.org" port="26" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Catch 22 BBS (Impulse)" ip="catch22bbs.org" port="28" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Catch 22 BBS (Renegade)" ip="catch22bbs.org" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Catch 22 BBS (Synchronet)" ip="catch22bbs.org" port="30" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Catpit BBS" ip="bbs.cis92.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Catsweat TWGS" ip="nx.clintfamily.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cave BBS" ip="cavebbs.homeip.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CB2 Micro BBS" ip="email.qrp.gr" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cbaxyz TWGS" ip="tdod.org" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CBBS/TN" ip="cbbs.mitsaltair.com" port="8800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CCX BBS" ip="bbs.ccxbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CECC" ip="cecc.everettjamalhall.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CedarValley BBS" ip="63.230.156.110" port="2525" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CedarValley BBS 2" ip="63.230.156.110" port="2626" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cellfish BBS" ip="cloud.kanskje.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cement City" ip="scenewall.bbs.io" port="4000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Chaotic Factor BBS" ip="chfbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Chatter BBS" ip="chatter.pw" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Chick-N-Bone's HumanNip Trap" ip="game.human-interact.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Chimia BBS" ip="chimia.se" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Choice Core BBS (1st)" ip="1stchoicecore.co.nz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Choice Core BBS (2nd)" ip="2ndchoicecore.nz" port="1024" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Chosenman BBS, The" ip="chosenman.duckdns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Chris BBS" ip="cloud.iiot-factory.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Christian Fellowship" ip="cfbbs.no-ip.com" port="26" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Chrysalis Online Services TBBS BBS" ip="chrysalisbbs.org" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CIRCL's BBS" ip="bbs.circl.lu" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Citadel 64 BBS" ip="citadel64.thejlab.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Citrick BBS" ip="citlmbbs.synchro.net" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cittadella BBS" ip="bbs.cittadellabbs.it" port="4001" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="City Of Angels BBS" ip="houseoftna.xyz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="City on the Edge of Forever" ip="interzone.annexia.xyz" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CJ's Place" ip="cjsplace.thruhere.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Clacker Works" ip="cw.qc.to" port="9000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Classic BBS" ip="board.classicbbs.net" port="9339" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Classic Computing BBS" ip="bbs.classiccomputing.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Classic Macs BBS" ip="macos.retro-os.live" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Claude's BBS" ip="claudes.lovelybits.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Closed Society" ip="cs-bbs.com" port="5555" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Clover Love (Chinese)" ip="segaa.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Clube da Insonia BBS" ip="bbs.conf.eti.br" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Clutch BBS" ip="clutchbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Coalfields BBS" ip="coalfields.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="COCONet" ip="coconet.ddns.net" port="6809" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="COE BBS" ip="bbs.eow.lol" port="2377" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="COE/EOW" ip="eow.lol" port="2377" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cold Fusion BBS" ip="cfbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cold Winter Knights" ip="bbs.coldwinterknights.net" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Colossus BBS" ip="bbs.qzwx.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Commodore 64 BBS" ip="commodore64bbs.com" port="6464" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Commodore Archive BBS" ip="bbs.commodorearchivebbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Commodore Image" ip="cib.dyndns.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Commodore Image II" ip="cib.dyndns.org" port="6401" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Commodore Image III" ip="cib.dyndns.org" port="6402" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Comms Nuts BBS" ip="workstation.ddmcomputers.com.au" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Compunet Reborn" ip="vme.compunet.live" port="6401" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Compuserve Simulator" ip="compuserve-sim.duckdns.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Computer Express" ip="cebbs.costakis.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Computer God" ip="cpugod.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Confusion Corner BBS" ip="confusioncornerbbs.ca" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Constructive Chaos BBS" ip="conchaos.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Constructive Chaos TWGS" ip="conchaos.synchro.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Convolution" ip="convolution.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cottonwood BBS" ip="cottonwoodbbs.dyndns.org" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CP/M Den" ip="cpmden.ddns.net" port="1024" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cr1mson BBS" ip="45.134.226.117" port="23777" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crack In Time BBS" ip="crackintimebbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CrappieCracker Online BBS" ip="www.crappiecracker.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crawford Family Office" ip="diaspara.ca" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crazy Eric's BBS" ip="bbs.crazyerics.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crazy Paradise" ip="cpbbs.de" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crazy Terminal" ip="crazytermbbs.duckdns.org" port="6411" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crazy World BBS (Game Server)" ip="crazyworldbbs.com" port="888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crazy World BBS (Mystic)" ip="crazyworldbbs.com" port="2324" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crazy World BBS (Synchronet)" ip="crazyworldbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crimson Protocol BBS" ip="cp-bbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crisis/Line BBS" ip="crisisbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CrNet BBS" ip="bbs.crnet.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crusty Chicken TWGS" ip="stream.thecrustychicken.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crystal Palace" ip="cptalker.com" port="9900" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Crystal Set" ip="zl4kj.nz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Curios" ip="curios.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="CVCFED" ip="168.138.77.143" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cyber Sword" ip="bbs.excalibursheath.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cyberdawg BBS" ip="kuehlbox.wtf" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cyberdelic BBS" ip="cyberdelicbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Cyrellia BBS" ip="bbs.cyrellia.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="D0P3 BBS" ip="bbs.intersrv.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Danger Bay BBS" ip="dangerbaybbs.dyndns.org" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dank Domain" ip="play.ddgame.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dare to think Different" ip="telnet.dttd.co.uk" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dark Endless" ip="darkendlessbbs.hopto.org" port="6510" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dark Game BBS" ip="darkgame.buanzo.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dark Lord" ip="24.131.217.184" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dark Matter BBS" ip="darkmatt.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dark Realms" ip="bbs.darkrealms.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dark Systems BBS" ip="bbs.dsbbs.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DarkAges BBS" ip="darkagesbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DarkForce! BBS, The" ip="darkforce-bbs.dyndns.org" port="1040" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Darklevel" ip="darklevel.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Darklord BBS" ip="darksix.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DarkMatter's TWGS" ip="twgs.geekm0nkey.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DarkNavet" ip="bbs.darknavet.vip" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Darkside BBS" ip="thedarkside.ath.cx" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DarkWell BBS, The" ip="riverstyx.ddns.net" port="2324" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Darkwood BBS" ip="darkwood.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Datenzwerg's BBS" ip="cloud.datenzwerg.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dave's BBS" ip="davesbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dawn of Demise (MajorBBS)" ip="tdod.org" port="3000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dawn of Demise (Synchronet)" ip="tdod.org" port="5000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dawn of Demise (Worldgroup)" ip="tdod.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Day Of The Tentacle" ip="dott.synchro.net" port="2424" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dead Carrier BBS" ip="the-rotten-core.strangled.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dead Internet Society" ip="deadinternet.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dead Lines" ip="deadlines.ddns.net" port="6510" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dead Modem Society" ip="telnet.deadmodemsociety.com" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dead Socket BBS" ip="deadsocket.church" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dead Zone BBS" ip="dzbbs.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Deadbeatz BBS" ip="deadbeatz.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Deadline BBS" ip="t0x.net" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Death Row BBS" ip="deathrow.servebbs.org" port="1001" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Decades BBS" ip="decades.freeddns.org" port="6401" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DeepSkies BBS" ip="bbs.deepskies.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Delta City BBS" ip="deltacity.se" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Demigoth BBS" ip="bbs.demigoth.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Demonsnet BBS" ip="demonsnet.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Desert Rats Sanctuary BBS" ip="bbs.kn6q.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Desert Rats Sanctuary TWGS" ip="bbs.kn6q.org" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Devs42.com BBS" ip="devs42.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DHXY" ip="dhxy.info" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Diamond Mine Online (Synchronet)" ip="sbbs.dmine.net" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Diamond Mine Online (WWIV)" ip="wwiv.dmine.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digicom BBS" ip="bbs.digicombbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Dial BBS" ip="digitaldial.homeunix.com" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Distortion" ip="bbs.digitaldistortionbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Dreams" ip="ddreams.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Highway" ip="digitalhighway.com.se" port="1084" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Line BBS" ip="vorpahl.online" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Rainbow" ip="bbs.digitalrainbow.info" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Reality BBS" ip="bbs.digitalrealitybbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Shelter BBS" ip="digitalshelter.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Warfare" ip="bbs.digital-warfare.net" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Digital Zone" ip="5.150.245.20" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dime BBS" ip="alcoholidaybbs.com" port="94" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dimension 7" ip="194.35.12.248" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Disconnected by Peer BBS" ip="bbs.disconnected-by-peer.at" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Disflux BBS" ip="disfluxbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Diskbox ][" ip="tag.diskbox2.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Diskhoppers Palace BBS" ip="diskhopp.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Distant Empires BBS" ip="bbs.distantempires.com" port="8023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Distortion" ip="d1st.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DJ Dave BBS" ip="djdave.uk" port="8088" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DLWX BBS" ip="107.175.69.10" port="60023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DniproWave BBS" ip="bbs.net.ua" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dock Sud" ip="179.41.23.26" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dogtown BBS" ip="bbs.kiwi.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Door Games Unlimited" ip="dgu.strangled.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dove Only" ip="casper.homeip.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Down-Lo BBS" ip="bbs.winzlo.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DownUnder BBS" ip="downunderbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dragon's Lair BBS" ip="dragon.vk3heg.net" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dragonstalon BBS" ip="66.78.141.19" port="8088" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dragonsweb Labs BBS" ip="bbs.dragonsweb.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dream Garden" ip="207.148.108.123" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dream Land BBS" ip="ccns.cc" port="3456" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dreamland BBS" ip="75.82.21.80" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dreamline BBS" ip="din.asciiattic.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="DUAO BBS" ip="hermes.okyler.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Duensing Digital" ip="bbs.duensing.digital" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dumpster Dive" ip="dumpster.krystalbbs.net" port="2324" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dundarach BBS" ip="dundarach.tplinkdns.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dungeon BBS (1)" ip="dungeon.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dungeon BBS (2)" ip="dungeon.darkness.services" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dura-Europos" ip="dura-bbs.net" port="6359" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dynamite BBS (1)" ip="dynamite.bbsing.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dynamite BBS (2)" ip="dynamite.synchronetbbs.org" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Dyslexic Donkey" ip="dydo.erb.pw" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Eat My Shorts! BBS" ip="ems-bbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Echo Chamber BBS" ip="50.116.29.47" port="3640" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="EchoBase BBS" ip="www.eifelaktiv.de" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Echoes BBS" ip="echoes.120v.ac" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Eclipse BBS" ip="eclipsebbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Efectolinux" ip="bbs.efectolinux.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="El Vicio" ip="52.40.49.152" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Eldritch Clockwork" ip="eldritchclockwork.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Electronic Chicken BBS" ip="bbs.electronicchicken.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Elevator BBS" ip="dxtrlab.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Emerald Valley" ip="bbs.emeraldvalley.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Empire of the Dragon BBS" ip="bbs.eotd.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="EMU486" ip="bbs.emu486.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Enchanted BBS" ip="chatverse.servehttp.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="End Of The Line BBS" ip="endofthelinebbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Energy BBS" ip="bbs.w2jkt.com" port="2024" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ENiAC 2.0 BBS" ip="eniacv2.net" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Enigma BBS" ip="enigma-bbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Enterprise BBS" ip="enterprisebbs.ddns.net" port="1701" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Entropy BBS" ip="entropybbs.zapto.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Error 1202 BBS" ip="error1202bbs.ddns.net" port="1202" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Error 200 Tech BBS" ip="bbs.error200.tech" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Error 404 (TWGS)" ip="error404bbs.ddns.net" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Error 404 BBS File Server" ip="error404bbs.ddns.net" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Error 404 BBS Phone Book" ip="error404bbs.ddns.net" port="419" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Escape To Other Worlds" ip="etow.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ESONAT Remote Node" ip="esonet.esotericallynatured.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Eternal Domain BBS" ip="bbs.eternaldomain.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Euphoria BBS" ip="euphoria.mudinfo.net" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Exiled.org TWGS" ip="borg.exiled.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Exoplanet" ip="exoplanetbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Extricate BBS" ip="bbs.extricate.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Eye of the Beholder (1)" ip="fido.beholderbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Eye Of The Beholder BBS (2)" ip="bbs.beholderbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Eye of the Storm" ip="on.the.net.nz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fading Black" ip="23.95.146.28" port="8282" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Faith Collapsing BBS" ip="bbs.faithcollapsing.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Falcon BBS" ip="bbs.falconbbs.nl" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Family BBS" ip="familybbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fast Reddy's BBS" ip="99.59.134.130" port="2222" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fastline" ip="fastline.nu" port="1541" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fatalexe.com" ip="fatalexe.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="FDD1" ip="fdd.one" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Federation Apocalypse" ip="fedapoc.tel" port="2301" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fenglin BBS" ip="fenglin.info" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fennec BBS" ip="50.116.41.177" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fiendnet" ip="www.fiendzine.net" port="8008" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="File Bank BBS" ip="tfb-bbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Files 4 Fun BBS" ip="bbs.f4fbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fireside BBS" ip="firesidebbs.com" port="23231" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="First Division" ip="fdiv.amielite.com" port="1987" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="FlipperZero BBS" ip="bbs.gglab.cloud" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="FlupH BBS" ip="fluph.zapto.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fluxpod Information Exchange" ip="fix.no" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="FMRL" ip="fmrl.throwbackbbs.com" port="2324" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fool's Quarter BBS" ip="fqbbs.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Forem XE BBS" ip="foremxebbs.ddns.net" port="9999" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Forze BBS" ip="bbs.opicron.eu" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fox-BBS" ip="bbs.home.bernardeau.net" port="9999" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Foxtrot BBS" ip="foxtrotbbs.hopto.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Free Corner" ip="bbs.debonne.eu" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Freeside BBS" ip="freeside.bbs.io" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Freeway BBS" ip="freeway.vkradio.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="French Connection" ip="thefrenchconnexion.ca" port="31023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Frequency Frequency Synchronicity" ip="bbs.longwoodgeek.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fria Bad BBS" ip="friabad.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Frontier BBS" ip="frontierbbs.co.uk" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Frozen Floppy BBS" ip="bbs.retrohack.se" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="fTelnet Demo Server" ip="bbs.ftelnet.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fuji Summit" ip="winnow.1q1.me" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Funtopia BBS" ip="funtopia.synchro.net" port="3023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Furmen Services TWGS" ip="furmenservices.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Furry Refuge" ip="bbs.furryrefuge.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Fusion BBS" ip="pruffino.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Future World II" ip="fw2.cnetbbs.net" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Futureland" ip="futureland.today" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="FuturePast" ip="bbs.futurepast.online" port="1997" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Game Master" ip="bbs.game-master.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gamenet BBS Network" ip="gamenet.synchronetbbs.org" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gate BBS (Synchronet)" ip="thegateb.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gate BBS (WWIV)" ip="thegateb.synchro.net" port="2424" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gateway BBS" ip="gatewaybbs.net" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Genetic-PET" ip="g-point.tunk.org" port="1025" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Genetic-Point BBS" ip="g-point.tunk.org" port="500" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="GeoSync" ip="geo.synchro.net" port="223" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ghosts in the Machine" ip="theunderground.us" port="1717" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ghosts of the Revolution" ip="67.223.99.43" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gibson BBS" ip="giaco.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gloaming BBS" ip="gloaming.dynv6.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Global Chaos BBS" ip="globalchaosbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gods69.com BBS" ip="92.91.25.209" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Golden Temple, The" ip="bbs.iswix.com" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Goldmine Community Door Game Server" ip="goldminedoors.com" port="2513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gone Rogue TWGS" ip="roguetw.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gongpit, The" ip="bbs.gongpit.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Goof's Garage" ip="goofsgarage.com" port="6464" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Goosenet BBS" ip="bbs.g00r00.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="GP35.org" ip="gp35.org" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Greenhead BBS" ip="bbs.greenhead.ca" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Gremax BBS" ip="bbs.grem.ax" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Greywolf's Den" ip="greywolf.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Grimoire BBS" ip="grimoirebbs.sytes.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Grinches Realm, The" ip="tgr.freeddns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Grognard's Redoubt" ip="bbs.buckroe.me" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ground Control BBS" ip="gcbbs.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Guardian of Forever" ip="guardian.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Guru BBS" ip="bbs.bajer.cz" port="32" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Haciend El Bananas" ip="haciend.com" port="8821" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hackerforce BBS" ip="bbs.hackerforce.de" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hagar's Helpline" ip="hagars.org.uk" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Halcyon BBS" ip="halcyonbbs.scisweb.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Halls of Valhalla BBS" ip="hovalbbs.com" port="2333" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hammer BBS" ip="hammer.pablomurad.com" port="2324" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Happyland" ip="citadel.dc540.org" port="23230" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Harada Station" ip="mitsukoharada.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hard Drive Cafe" ip="hdcbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hated Reality" ip="hatedreality.homeunix.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Haunted Node" ip="hauntednode.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hawaii BBS Atari 8 Bit" ip="atari-bbs.zapto.org" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hax0r's Palace" ip="telnet.unknownrealm.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Heatwave" ip="heatwave.ddns.net" port="9640" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Heights BBS" ip="heightsbbs.heightspc.net" port="6860" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Herbies BBS" ip="herbies-bbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Herbies BBS II" ip="herbies-bbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Herbies-BBS III" ip="herbies-bbs.ddns.net" port="2424" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hercules Workshop" ip="bbs.herculesworkshop.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hermsbbs.ddns.net" ip="hermsbbs.ddns.net" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="HeXeD  (OBV/2 HXD HQ)" ip="hexedbbs.com" port="23999" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hidden BBS" ip="the-hidden.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hidden Paradise" ip="hpbbs.dyndns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="High Desert BBS" ip="highdesertbbs.ddns.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="HispaMSX BBS" ip="bbs.hispamsx.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="HLS BBS C64" ip="bbs.tokacpt.pro" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hobbit Empire" ip="bbs.hobbitempire.net" port="6501" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hobbit Station BBS" ip="wfido.ru" port="1234" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hobby Line! BBS" ip="hobbylinebbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hobby Space" ip="hobbyspc.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hold Fast BBS" ip="interzone.annexia.xyz" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hologram Computing BBS" ip="sbbs.hologramcomputing.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Honey-At-Home" ip="fido.bajtek.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hook and Rail BBS" ip="35.208.121.0" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Horizon BBS" ip="bbs.horizonbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Huanian Xiaoji" ip="literature.twbbs.io" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="HyNET BBS" ip="bbs.hyena.network" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Hysteria BBS" ip="bbs.retrorewind.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="IB-BBS" ip="bbs.ibbs.be" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ice Castle BBS" ip="ice-castle-bbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Image64bbs.ddns.net" ip="image64bbs.ddns.net" port="6300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Imzadi Box" ip="box.imzadi.de" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Inconsistency BBS" ip="bbs.jsbackus.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Infonet BBS" ip="bbs.rclabs.com.br" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Inner Fire" ip="bbs.innerfire.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Insane Asylum BBS (1)" ip="tiabbs.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Insane Asylum BBS (2)" ip="75.86.99.33" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Insight BBS" ip="bbs.ihlau.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="INTAA" ip="bbs.intaa.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Integrated Telecommunications Centre" ip="itcbbs.ddns.net" port="23000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Intergalactic Loading Dock TWGS" ip="ild-tw.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Internal Dimension (AmiExpress)" ip="bbs.idbbs.ca" port="1581" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Internal Dimension BBS (Mystic)" ip="bbs.idbbs.ca" port="59" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Internetking's TWGS server" ip="home.internetking.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Interstellar Scout Service" ip="107.174.246.213" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Interstellar TWGS" ip="70.122.245.201" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Interzone" ip="bbs.interzone.cloud" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="IntraNIC" ip="mx2.mexside.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="IntraServe" ip="138.197.146.22" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Iowa Student Assc. BBS (ISCA)" ip="bbs.iscabbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="IPTIA BBS (Synchronet)" ip="bbs2.ipingthereforeiam.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ISIS Unveiled" ip="70.116.73.77" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Itchy Butt BBS (Color 64)" ip="itchybutt.org" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Jacen BBS" ip="bbs.jacen.moe" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Jacob's Hideout BBS" ip="bbs.jacobcat.app" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="JayDawg BBS" ip="offthehook.sytes.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Jersey Jam BBS" ip="jerseyjam.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="JLR BBS" ip="104.189.133.180" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Joe's Computer BBS" ip="joesbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Jolly Roger BBS, The" ip="bbs.thejollyrogerbbs.com" port="8023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Jungle BBS (1)" ip="junglebbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Jupiter" ip="jupiter.bbs.io" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="K4JTT BBS" ip="k4jttbbs.ddns.net" port="2424" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kalgoorlie Retro BBS" ip="bbs.theiguru.au" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kats Alley" ip="tka.8bitboyz.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kaypro-BBS" ip="kayprobbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KC7STW" ip="phantomrage.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KCM BBS System" ip="zahrl.ddns.net" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KD3net" ip="bbs.kd3.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KD8HFX" ip="bbs.kd8hfx.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KEEP BBS" ip="thekeep.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kernel Fortress" ip="kernelfortress.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kingdom's End BBS (Mystic)" ip="bbs.kingdomsendbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kingdom's End BBS (Synchronet)" ip="sbbs.kingdomsendbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kirika BBS" ip="andcycle.idv.tw" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KiwiMates" ip="96.231.233.47" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KK4QBN BBS" ip="kk4qbn.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Korenblom" ip="bbs.korenblom.nl" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="KR4KPA's Corner" ip="bbs.kr4kpa.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kraaby Gamer BBS" ip="kraaby.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Kuehlbox" ip="kuehlbox.wtf" port="23033" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="L.O.R.D. Town" ip="telnet.lord.town" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="L33TEST" ip="bbs.l33test.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lab BBS, The" ip="bbs.dicksonlabs.net" port="2325" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Land of the Lost" ip="landofthelost.ca" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Landover BBS" ip="landover.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Last Rangers' BBS" ip="lastrangers.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Last Telegraph Office" ip="bbs.acornabbey.us" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="LateNight DiversiDial" ip="latenight.diversidial.com" port="313" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Legends of Yesteryear" ip="furmenservices.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lehigh Valley Vintage Computer Club" ip="bbs.lightly-salted.com" port="8023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Leisure Time BBS" ip="bbs.riddells.net" port="10023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Level 29" ip="bbs.fozztexx.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lexicon BBS (Image BBS)" ip="lexiconbbs.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Liane BBS" ip="bbs.vslib.cz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="LinuxMC BBS" ip="bbs.linuxmc.root64.de" port="53924" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Liquid Digital" ip="107.220.168.189" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Live Wire BBS" ip="livewirebbs.com" port="1025" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="LNRC-IN Boards" ip="board.lnrcbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Local Yocal BBS" ip="localyocalbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lodge BBS" ip="hcow.dynu.net" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Looney Bin BBS!" ip="looneybinbbs.com" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lord Jord's Board BBS" ip="bbs.lordjord.xyz" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lord Raptor's Domain" ip="150.221.218.212" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lord.stabs.org" ip="lord.stabs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lost Caverns BBS" ip="tlcbbs.dynu.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lost Chord BBS (Commodore BBS)" ip="tlcbbs.synchro.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lost Chord BBS (Searchlight BBS)" ip="tlcbbs.synchro.net" port="6023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lost Crypt BBS" ip="bbs.lostcrypt.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lostways BBS" ip="98.144.7.205" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Love Of Net Endless (Chinese)" ip="bbs.qeeai.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="LowCrash DEV BBS" ip="bbs.lowcrash.dev" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lunar Outpost" ip="lunarout.synchro.net" port="8023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lunatics Unleashed BBS" ip="lunaticsunleashed.ddns.net" port="2333" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Lytical HackFund BBS" ip="134.209.40.1" port="31337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="M. Station" ip="mstation.servebbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="M0n.de BBS" ip="172.105.27.143" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Machdyne BBS" ip="206.189.226.31" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mad Hatters BBS" ip="bbs.canerduh.com" port="23903" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Madman with a Blue Box" ip="madmanbbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MadWorld BBS" ip="www.madworldbbs.com" port="52146" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Magic Systems" ip="bbs.magicbbs.eu" port="6323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Magnum BBS" ip="magnumbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Maiks Place BBS" ip="bbs.maik.ch" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MajorBBS Official Demo BBS" ip="bbs.themajorbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Malte" ip="bbs.swedishchef.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ManetherenWG" ip="24.3.154.248" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Maniac Zone" ip="tmz.synchronetbbs.org" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Manic Modem" ip="manic-modem.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mark Van Daele's TWGS" ip="game.tw2002.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Master Boot Record" ip="mbrserver.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mastodon" ip="mastodon.uy" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MaxBBS" ip="maxbbs.ddns.net" port="24023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MBBS.dev" ip="mbbs.dev" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mbpeikert" ip="mbpeikert.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MBSE Professional Dev BBS" ip="phoenix.bnbbbs.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Medusa BBS" ip="medusagaming.ca" port="230" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mega BBS Public BBS System" ip="themegabbs.ddns.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Megadodo Publications" ip="megadodo.online" port="4242" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mel's Diner" ip="199.195.254.241" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Memphis TW BBS" ip="bbs.memphistw.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Metal Zone" ip="tmzbbs01.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Metro Olografix" ip="bbs.olografix.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MeuLab BBS" ip="bbs.meulab.fun" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MicroBlaster TWGS" ip="microblaster.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Microtown BBS" ip="microtownbbs.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Midnight Lounge" ip="midnightlounge.online" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mimac Rebirth" ip="mimac.bizzi.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mind's Eye BBS" ip="themindseyebbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Miskatonic BBS" ip="timrouter.dns.army" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Missing Links" ip="bbs.mlinks.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Miya Net" ip="miyanet.moe" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mizuki Community (Newsmth BBS)" ip="bbs.newsmth.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MMN" ip="web.mmn.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Modemo Tider" ip="modematider.selstam.nu" port="50023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Modern Retro, The" ip="higgshightech.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Moe's Tavern" ip="moetiki.ddns.net" port="27" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mojo's World BBS" ip="mojo.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Monochrome" ip="mono.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Monterey BBS" ip="montereybbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Montreal Greek Times BBS" ip="bbs.greektimes.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Moon Base Alpha (TWGS)" ip="mba.dnsalias.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Moon Base Alpha (VADV)" ip="mba.dnsalias.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MorningSide Mortuary" ip="mortuary.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mouth of Hell BBS" ip="mouthofhell.duckdns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mozy's Swamp and Red Dwarf BBS" ip="bbs.mozysswamp.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mozy's Swamp and Red Dwarf TWGS" ip="bbs.mozysswamp.org" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MtlGeek (Synchronet)" ip="mtlgeek.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="MtlGeek (TWGS)" ip="mtlgeek.synchro.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Muffkin's Palace" ip="hcow.dynu.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Muinet" ip="muinet.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Multi Nube Internet Services" ip="multinube.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Murphy BBS" ip="meteo.leopedone.it" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Music Station" ip="home.bsrealm.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mutiny BBS (1)" ip="mutinybbs.com" port="2332" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mutiny BBS (2)" ip="mutiny.cigdangle.com" port="65023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mutiny Brazil" ip="bbs.retronet.com.br" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mutiny Community" ip="mutinybbs.com" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Myndgame BBS" ip="bbs.themyndgame.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mysmth BBS" ip="bbs.mysmth.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mysteria Majicka BBS" ip="majicka.at2k.org" port="1955" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mystic Hobbies" ip="mystic-hobbies.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mystic Night BBS" ip="68.36.73.125" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mystic Realms" ip="mysticrealms.ddns.net" port="11000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mystic Rhythms BBS" ip="mystic.wwivbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mystical Realm BBS" ip="mysticalrealmbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mythical Kingdom Tech BBS" ip="bbs.mythicalkingdom.com" port="3000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mythical Kingdom Tech SBBS" ip="bbs.mythicalkingdom.com" port="5023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Mythology BBS" ip="mythologybbs.com" port="6984" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Naclcon BBS" ip="naclconbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nanyang Inn" ip="bbs.nykz.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nate's TWGS Server" ip="140.177.205.6" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NCKU CCNS" ip="bbs.ccns.ncku.edu.tw" port="3456" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NE BBS" ip="nebbs.servehttp.com" port="9223" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Necro-Cyber" ip="bbs.abraxas.wtf" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Needspace BBS" ip="needspace.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nemethsphere BBS" ip="nemethsphere.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Neo-Vintage BBS" ip="bbs.delorted.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Neonet" ip="broperators.com" port="1025" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NerdRage BBS" ip="nerdragebbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Netlink" ip="netlink.africa" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Netpoint BBS" ip="netpoint.webhop.me" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Netpoint TWGS" ip="netpoint.webhop.me" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nettwerked BBS" ip="nettwerked.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NetVillage Sysop Community" ip="96.231.233.50" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Neutral Zone TWGS" ip="countsflix.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Never Never Land BBS" ip="neverneverlandbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="New World of the Internet" ip="209.141.35.127" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="News BBS" ip="bbs.dosnetz.de" port="3232" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NewsNetOnline.org" ip="47.32.85.161" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Newton City" ip="bbs.newtoncity.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nexus BBS" ip="nexus.aefinity.io" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nieltown BBS" ip="nieltown.dyndns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Night Owl BBS" ip="nightowlbbs.ddns.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nightbite BBS" ip="nightbite.redirectme.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nightfall" ip="bbs.coppens.family" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NightFox BBS" ip="bbs.nightfox818.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nightwire BBS" ip="144.91.91.30" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nikom BBS" ip="bbs.nikom.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nimbus BBS" ip="nimbus.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nite Eyes BBS (Mystic)" ip="bbs.lizardmaster.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nite Eyes BBS (Synchronet)" ip="107.152.35.11" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NiteLite BBS" ip="nitelite.ddns.net" port="9000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="No Carrier BBS" ip="bbs.wehack.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="No Signal BBS" ip="217.154.107.144" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Noise Forest BBS" ip="tnf-bbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Non-Existant BBS" ip="184.99.42.197" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NORE BBS" ip="vetromac.dyndns-ip.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Northern BBS" ip="bbs.thediamonds.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Northern Lights BBS" ip="194.163.226.118" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Northern Palace" ip="thenorthernpalace.com" port="2020" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NostalMania" ip="nostalmania.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Novanet BBS" ip="novanetbbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Noverdu BBS" ip="noverdu.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="NoWhere TWGS" ip="joestavern.ddns.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nuage BBS Computer System" ip="bbs.nuageinfo.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Nuclear Club" ip="nuke.club" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Oasis BBS" ip="oasisbbs.hopto.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="OETELX BBS" ip="oetelx.nl" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Off The Wall" ip="offthewall.dmxrob.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Offgrid Holdout BBS" ip="bbs.offgridholdout.org" port="2524" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Oiran Alien Museum" ip="libido.cx" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Old Highland Borg" ip="ohb.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Old Time's Sake BBS" ip="otsbbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Oldest Future Object" ip="ofo.tw" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Olympus BBS" ip="olympus.hermesbbs.com" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Omniverse BBS" ip="omniversebbs.com" port="3237" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ON3PLZ BBS" ip="bbs.on3plz.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Onix BBS" ip="onixbbs.servebbs.com" port="2525" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Open TW Server" ip="games.opentw.org" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Operation Ivy BBS" ip="opivy-bbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Optical Illusion BBS" ip="optical.c64bbs.nu" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Orchestra BBS" ip="sacrebase.mywire.org" port="486" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Oshaboy BBS" ip="top-swadba.de" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Oubliette BBS" ip="matrix.silaseacret.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Outer Limits, The" ip="outerlimitsbbs.duckdns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Outpost 9 BBS" ip="bbs.outpost9.co" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Outpost BBS" ip="bbs.outpostbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Outwest BBS" ip="outwestbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Over The Brink" ip="brinkbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="OWCES" ip="47.166.101.67" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="P2i Lab" ip="bbs.p2i-lab.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Palantir BBS" ip="palantirbbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Paradox BBS (1)" ip="paradoxbbs.synchronetbbs.org" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Parasite" ip="www.kimmoviitanen.fi" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Part-Time BBS" ip="ptbbs.ddns.net" port="8000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Particles! BBS" ip="particlesbbs.dyndns.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Party Bowl BBS" ip="partybowlbbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Path Unknown BBS" ip="pathunknown.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Pebkac.lol" ip="pebkac.lol" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Penalty Box BBS" ip="thepenaltybox.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PepsiCola" ip="23.118.36.39" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Pesto BBS" ip="bbs.pewp.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Petit Caillou BBS" ip="bbs.jayscafe.net" port="6402" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PETSCII.NW" ip="petscii.neuraweb.io" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phantasm" ip="phantasm.bbs.io" port="4489" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phantom BBS" ip="bbs.phantombbs.info" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Pharcyde BBS" ip="bbs.pharcyde.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phaseshift" ip="174.1.49.147" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phatstar Teleporter" ip="198.71.48.13" port="7777" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phoenix BBS (1)" ip="phoenix.bnbbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phoenix BBS (2)" ip="hello.phoenixbbs.uk" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phoenix BBS (3)" ip="76.180.235.16" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PhoneNet BBS" ip="bbs.phonenet.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Phospher BBS" ip="bbs.phospher.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PhreakNet" ip="bbs.phreaknet.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Piranha BBS" ip="blackflag.acid.org" port="27" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Pixelgrounds BBS (Enigma 1/2)" ip="bbs.pixelgrounds.net" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Pixelgrounds BBS (Worldgroup)" ip="bbs.pixelgrounds.net" port="8887" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Plasma Sphere BBS" ip="bbs.halium.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Play LORD" ip="playlord.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PlayMM_dev" ip="157.250.206.117" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PlayPen BBS" ip="playpenbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Plop Shop" ip="plopshop.top" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PMF BBS" ip="bbs.venerandi.it" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Poignant Beacon (Pharos BBS)" ip="bbs.pharos.rocks" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Port of Call BBS (Image)" ip="pocbbs.duckdns.org" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Port of Call BBS (Renegade)" ip="pocbbs.duckdns.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Port of Call BBS (Synchronet)" ip="pocbbs.duckdns.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Portfolio BBS (Atari Portfolio)" ip="pofobbs.ddns.net" port="992" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Power BBS" ip="bbs.powerbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Private Heaven II" ip="bbs.sydbolton.ca" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Pro-Kegs" ip="proline.ksherlock.com" port="6523" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Project Luminiferous Aether" ip="luminiferousaether.tel" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Protectorate BBS, The" ip="73.252.135.162" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Protoweb BBS" ip="warpstream.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="PSC" ip="psc.servebeer.com" port="6870" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Psych Ward" ip="3.19.240.72" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Public Electronic Net Info System" ip="penisys.online" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Pweck's Retreat" ip="bbs.pwecksretreat.com" port="2332" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="QL Dump" ip="86.12.24.168" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Quantum Wormhole, The" ip="bbs.erb.pw" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Quazar BBS Door Game Server" ip="quazarbbs.dynu.net" port="2523" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Quest TWGS" ip="thequesttwgs.game-host.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ragnarok's BBS" ip="crm.bertonmoreno.com.ar" port="23021" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Rainbow's End" ip="therainbowsendgs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ralser Lab BBS & BBSradio" ip="euklid.ddns.net" port="5745" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RapidFire" ip="rapidfire.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Rats Den BBS" ip="bbs.catracing.org" port="6840" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Raven of the Storm" ip="50.20.127.213" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Raveolution" ip="raveolution.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RayzerNET BBS" ip="connect.rayzer.net" port="2112" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Razzpie BBS" ip="razzpie.ddns.net" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RBB Systems Int'l" ip="rbb.fidonet.fi" port="32" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RC-BOX" ip="rc2014.ddns.net" port="2014" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="React BBS" ip="react-bbs.nikoh.it" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Realitycheck BBS" ip="realitycheckbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Realm BBS" ip="therealm.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Realm of Darkness" ip="bbs.trod.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Realm of Serion" ip="connect.serionbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Red Ghost BBS" ip="87.106.7.15" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ReichBBS" ip="reich.familyds.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Reign of Fire" ip="call.rofbbs.com" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Reign of Fire II" ip="call.rofbbs.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Reign of Fire III" ip="call.rofbbs.com" port="8502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Reliable Link" ip="relink.netbbs.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro Archive" ip="bbs.retroarchive.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro BBS" ip="retro.nedmr.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro Running BBS" ip="retrorunning.ddns.net" port="8880" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro Tech Haus" ip="bbs.retrotech.haus" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro Unboxers" ip="flashbackbbs.sytes.net" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro Varese" ip="bbs.alecama.link" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro16 BBS" ip="mail.drf-solutions.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retro32 BBS" ip="bbs.retro32.com" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retroaktiv BBS" ip="retr0aktiv.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RetroBoard BBS" ip="bbs.retroboardbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retrocampus BBS" ip="bbs.retrocampus.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retroconnect.org" ip="retroconnect.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RetroDigital BBS" ip="rdnetbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retrogaming Activities" ip="react-bbs.nikoh.it" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retrograde BBS" ip="rtg.dyndns.biz" port="6428" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Retrograde II BBS" ip="cib.dyndns.org" port="6404" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RetroLair BBS" ip="retrolair.amigaretro.net" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RetroSwim BBS" ip="ezycom.retroswim.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Revenant BBS" ip="revenantbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Reverse Polarity" ip="revpol.lovelybits.org" port="1337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Revertive Pulse" ip="revertivepulse.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ricks BBS" ip="ricksbbs.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Rise N' Shine" ip="rns.risenshinebbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RMSBBS" ip="187.61.237.55" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Rolling BBS" ip="rollingbbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Roon's BBS" ip="bbs.roonsbbs.hu" port="1212" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="RougeNet BBS" ip="bbs.roguenet.work" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Rougue BBS (Chinese)" ip="35.201.128.35" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Roysdon.net TWGS" ip="tw2002.roysdon.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Rusty Mailbox" ip="trmb.ca" port="2030" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="S.W.A.T.S. BBS" ip="swatsbbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sanctuary BBS" ip="sanctuary.zapto.org" port="1541" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sanctum II BBS (1)" ip="sanctumbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sanctum II BBS (2)" ip="sanctumbbs.com" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sandnes BBS" ip="stokmarknes.org" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sands of Time" ip="rayyeargin.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Santronics R&D Beta Site" ip="update.winserver.com" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Santronics Software" ip="online.winserver.com" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Satellite4" ip="satellite4.dynu.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Saturn 5" ip="bbs.saturn5bbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SBB Systems" ip="bbs.sbbsystems.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SBDS" ip="bbs.sbdsdev.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ScanNet BBS" ip="scannetbbs.myddns.me" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Scene List (1)" ip="scenelist.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Scene List (2)" ip="ftp.scenelist.org" port="4000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Scratched Reality" ip="reality.throwbackbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SD2IEC Test BBS" ip="cib.dyndns.org" port="6403" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SDF-1 BBS" ip="bbs.sdf1.net" port="5023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sea Breeze Gaming Network (TWGS)" ip="seabreeze.servegame.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sea Breeze Gaming Network (Worldgroup)" ip="seabreeze.servegame.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Second Reality Telnet" ip="20forbeers.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sector 697" ip="73.101.88.26" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Shadow BBS" ip="shadowbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Shadowland BBS" ip="shadowlandbbs.eu" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ShadoWorks BBS" ip="bbs.shadoworks.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Shadowscope" ip="shadowscope.noip.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Shift-Bits BBS" ip="bbs.shift-bits.com" port="2000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Shipwrecks & Shibboleths" ip="shibboleths.org" port="800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Shurato's Heavenly Sphere" ip="shsbbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sidir's BBS" ip="www.sirdir.ch" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Silent Node BBS" ip="silentnode.ddns.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Silfen Path BBS" ip="bbs.silfenpath.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SiliconUnderground" ip="siliconu.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Silvermere" ip="silvermerebbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sim Lives" ip="simlives.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sinclair Retro BBS" ip="retrobbs.sinclair.homepc.it" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sinner's Heaven" ip="207.246.74.70" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sinusoid" ip="188.61.246.69" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Skara Brea" ip="80.7.90.17" port="31337" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Skynet Access Node" ip="ligand.su" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Slackers BBS" ip="slackers.ovh" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Slime City BBS" ip="bbs.retrohack.se" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Slimelite BBS" ip="slimelite.wiredeyes.net" port="6023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SlipStream BBS" ip="slipstreambbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Slumberland" ip="bbs.slumberland.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sneezless' BBS" ip="bbs.sneezless.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Snobsoft BBS" ip="snobsoft.de" port="6401" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Soft Solutions" ip="bbs.softsolutions.net.br" port="2023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Solarflow BBS" ip="solarflow.dynu.net" port="2300" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sotano MSX BBS" ip="sotanomsxbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sounds of Silence BBS" ip="sos-bbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="South Central" ip="southcentral.se" port="1023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SouthEast Star" ip="sestar.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Southern Amis" ip="southernamis.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Spaghetti Hut" ip="spaghettihut.amigaretro.net" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Spectrum Next BBS" ip="bbs.zxnext.uk" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Spectrum Syntax" ip="tactic.emindtek.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Splatter Haus" ip="splatter.haus" port="666" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Squared Circle BBS" ip="45.79.93.198" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Star Collision BBS" ip="scbbs.nsupdate.info" port="61023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Star Flight BBS" ip="stateoftheark.ca" port="1990" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Star Killer's TWGS" ip="sk-twgs.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Star Mansion Returns" ip="viewneye.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Starbase 11 BBS" ip="bbs.starbase11.de" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Starbase 21" ip="bbs.starbase21.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Starship Junkyard" ip="bbs.starshipjunkyard.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Starship Junkyard (Mystic)" ip="bbs.starshipjunkyard.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Steven's Hive BBS" ip="stevensbbs.stevenshive.xyz" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Storm BBS" ip="telnet.stormbbs.com " port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Stormgate BBS" ip="stormgate.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Strange Planet BBS" ip="strangeplanet.org" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Street Corner BBS" ip="streetcorner.ddns.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Strip It To Ride" ip="stripittoride.club" port="9000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Subcarrier BBS" ip="subcarrier.ignorelist.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Subhuman" ip="subhuman.ddns.net" port="1338" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sunset City" ip="178.105.20.174" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Super Dimension Fortress (SDF-1)" ip="sdf.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Surf Shop BBS (1)" ip="ssbbs.ddns.net" port="6510" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Surf Shop BBS (2)" ip="ssbbs.ddns.net" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sursum Corda TWGS" ip="sursum-corda.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sursum Corda! BBS" ip="sursum-corda.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Swap BBS" ip="dose.0wnz.at" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SWATS BBS" ip="swatsbbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Swedish User Group Of Amiga" ip="suga.se" port="42512" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SWIBBS" ip="swibbs.swiowa.tech" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Swifty BBS" ip="bbs.swiftycode.ca" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SwissIRC BBS" ip="bbs.swissirc.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Swords Of Chaos Forever BBS" ip="bbs.soc4ever.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Synaptic Recluse BBS" ip="75.164.252.57" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="SynchroGeek" ip="home.echristopherson.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Synchronix" ip="nix.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Synerchat" ip="synerchat.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Sysop Solaris Dot Com (Menu)" ip="sysopsolaris.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="System One BBS" ip="cib.dyndns.org" port="6491" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Taco Pronto" ip="tacopronto.bbs.io" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tails1154 BBS" ip="bbs.tails1154.com" port="9998" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tandem Labs BBS" ip="tandemlabs.jp" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TARDIS BBS" ip="bbs.cortex-media.info" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tartarus BBS" ip="bbs.martincanto.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tassie Bob BBS" ip="bbs.tassiebob.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Techrono BBS" ip="techrono.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Techware" ip="bbs.techware2k.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TelBox" ip="telbox.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Telehack" ip="telehack.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Telephreak BBS" ip="bbs.telephreak.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Teletype BBS" ip="teletypegames.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TelnetBible.com" ip="telnetbible.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tempest Fury BBS" ip="tempestfury.d2g.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Terra Brasilis" ip="tbrasilis.ddns.net" port="23000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="The Cellar BBS" ip="thecell.ar" port="1040" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Theoretically BBS" ip="97.238.247.81" port="60723" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Third Age TWGS" ip="3rdagetwgs.freeddns.org" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="This Old Cabin (English)" ip="bbs.thisoldcabin.net" port="6464" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="This Old Cabin (Swedish)" ip="bbs.thisoldcabin.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Three Blind Mice" ip="threeblindmice.synchronetbbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Throwback BBS" ip="bbs.throwbackbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Thunder BBS" ip="149.56.47.118" port="1023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Thunder Storm BBS" ip="thunder-storm.ca" port="10023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Thunder Storm TWGS" ip="thunder-storm.ca" port="52002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Thunder-Line BBS" ip="thunder.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tigernet BBS" ip="tigernet.dewindt.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Timbernet BBS" ip="bbs.timbernetbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Time Air BBS" ip="clients.renebates.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Time Traveler" ip="timetraveler.redirectme.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Time Warp BBS" ip="twb.wrgnbr.com" port="6896" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Time Warp of Future" ip="time.synchro.net" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Timelord BBS" ip="teehill.adirondackpc.com" port="2020" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tingtao (Chinese)" ip="bbs.tingtao.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Titantic BBS Telnet, The" ip="ttb.rgbbs.info" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tobys Pink BBS" ip="tluhtmntkwexale3.myfritz.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tomato Place" ip="bbs.tomato.place" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TOMBBS" ip="bbs4eva.thomasfederico.dev" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tomcat BBS" ip="tomcatbbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Too Lazy BBS" ip="toolazy.synchro.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tool Shed" ip="toolshed.synchro.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tower of Rassilon" ip="bbs.towerofrassilon.net" port="6800" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Toxic Laboratory BBS" ip="toxicbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TQPS" ip="tqps.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Trade Wars Academy TWGS" ip="tradewarsacademy.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Transfer Interruped BBS" ip="news.belchi.org" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TrapDoor BBS" ip="trapdoor.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Trashbyte Research" ip="research.trashbyte.com" port="8888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Triangles Mafia" ip="bbs.trianglesmafia.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Tsinghua Univ. (Fengqiao Stn.)" ip="bbs.cs.nthu.edu.tw" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TuxedoCat Lounge" ip="bbs.tuxedocatbbs.com" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="TW Lounge BBS" ip="bbs.twlounge.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Twilight BBS" ip="129.151.218.124" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Twilight Zone" ip="tzone.nxly.org" port="5000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Twilightnode" ip="twilightnode.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Twist of Shadows" ip="twistofshadows.tel" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Twixed BBS" ip="twixed.net" port="62323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Two Girl BBS" ip="bbs.2girl.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Two Mice (Chinese)" ip="bbs.twomice.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Type-42 BBS" ip="71.194.5.210" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Ultimate World Online BBS" ip="24.3.35.148" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Uncensored!" ip="uncensored.citadel.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Undercurrents BBS" ip="undercurrents.io" port="8088" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Underground BBS, The" ip="www.theunderground.us" port="10023" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Undermine BBS" ip="bbs.undermine.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Undernet BBS" ip="undernet.uy" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Unicyber BBS" ip="bbs.unicyber.co.uk" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Unix-Bit BBS" ip="x-bit.org" port="1336" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Unleashed BBS" ip="www.unleashedinet.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="UORealms BBS" ip="bbs.uorealms.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="US 99 BBS" ip="bbs.quinnnet.org" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="UserClub BBS" ip="userclub-bbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="USS Excelsior BBS" ip="excelsiorbbs.ddns.net" port="2000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Util's Retro BBS" ip="retro.setsuid.net" port="8221" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Uzi Suicide" ip="uzisuicide.servebbs.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="V01d C1ph3r" ip="bbs.canerduh.com" port="23056" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Vague BBS" ip="vague.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Valley BBS (2)" ip="valley64.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Vault BBS" ip="thevaultbbs.ddns.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Veleno BBS" ip="velenobbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Verify-Nebula" ip="verify-nebula.kicks-ass.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Vertrauen" ip="vert.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Video Game Nirvana" ip="bbs.videogamenirvana.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Violeti BBS" ip="violetyggdrasil.live" port="1144" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Viper BBS, The" ip="theviperbbs.ddnsfree.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Viper's Pit TWGS" ip="sk-twgs.com" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Virtual Cove BBS" ip="vcovbbs.synchro.net" port="6818" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="VK7HDM's BBS" ip="workstation.ddmcomputers.com.au" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="VOID BBS" ip="voidbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Vortex BBS (1)" ip="vortexbbs.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Vortex BBS (2)" ip="vortex.redirectme.net" port="3777" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="WABAC Machine BBS" ip="wabac.ccsnet.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="War Ensemble BBS" ip="warensemble.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wastelands BBS" ip="wastelands-bbs.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wastelands BBS II" ip="wastelands-bbs.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Weather Station BBS" ip="bbs.weather-station.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Weather Viewdata" ip="weather.viewdata.no" port="16651" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Weed Net" ip="weednet.synchronetbbs.org" port="513" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Westland BBS" ip="bbs.korenblom.nl" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Westwood BBS" ip="westwoodbbs.net" port="64738" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Whisky Lover's Amateur Radio BBS" ip="wd1cks.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Who Dares Wins Amiga BBS" ip="whodareswinsbbs.uk" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wicked Garden BBS" ip="wgbbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wildcat Demo Server" ip="demo.winserver.com" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wildcat's Castle BBS" ip="bbs.wccastle.net" port="2424" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wildcat's Castle BBS (2)" ip="bbs.wccastle.net" port="2425" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Willamette Apple Connection (WAC) BBS" ip="wacbbs.ddns.net" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Willow Creek BBS" ip="willowcreekbbs.dynu.net" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wintermute BBS" ip="wintermutebbs.ddns.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wizard's Castle" ip="wccastle.synchro.net" port="24" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wizard's Rainbow" ip="wizardsrainbow.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wizzy BBS" ip="wizzybbs.win" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wolf's Lair" ip="bbs.wolfslair.dns2go.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="WORD BBS" ip="wordbbs.hopto.org" port="64128" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Worlds Apart (TWGS)" ip="tw.worldsapart.net" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wormhole II BBS" ip="wh2bbs.us" port="2321" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wreck Hall" ip="bbs.wreckhall.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wretched Beagle BBS" ip="bbs.wretchedbeagle.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wrong Number ][ BBS" ip="wn2.wrgnbr.com" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wrong Number ][ BBS Retro 1993!!" ip="wn6.wrgnbr.com" port="6411" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wrong Number ][ V2.0" ip="cib.dyndns.org" port="6405" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wrong Number ]I[ BBS" ip="wn3.wrgnbr.com" port="6400" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Wrong Number IV BBS" ip="wn4.wrgnbr.com" port="3000" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="X-Bit BBS" ip="x-bit.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="X/84 BBS" ip="1984.ws" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="X65.zone" ip="area51.osiedlowa.org.pl" port="18888" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Xibalba" ip="xibalba.l33t.codes" port="44510" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Yak Station BBS" ip="bbs.mycrowd.ca" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Z80" ip="bbs.probosci.de" port="3339" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zelch BBS" ip="coffeemud.net" port="6502" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ZenBBS" ip="zen.kawasu.wtf" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zenolab" ip="zenolab.synchro.net" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="ZeroShock BBS" ip="zeroshock.us" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zeus BBS" ip="192.243.111.121" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zombie Zone" ip="hcow.dynu.net" port="1923" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zone BBS" ip="zonebbs.net" port="2323" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zoombrau" ip="zoombrau.com" port="9223" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zot TWGS" ip="tw2002.zot.org" port="2002" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+        <BBS name="Zruspa's BBS" ip="bbs.zruspas.org" port="23" protocol="TELNET" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+  
+		
+<BBS name="20 For Beers BBS (ssh)" ip="20forbeers.com" port="1338" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="4 Wheel Ham BBS (ssh)" ip="bbs.4wheelham.com" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="A-Net Online (Mystic) (ssh)" ip="mystic-anet.online" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="A-Net Online (Synchronet) (ssh)" ip="a-net.online" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="A-Net Online ANetBBS (ssh)" ip="bbs.a-net.fyi" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Absinthe BBS (ssh)" ip="absinthebbs.net" port="1941" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="After Hours BBS (ssh)" ip="ah-bbs.com" port="2220" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Agency BBS (ssh)" ip="agency.bbs.nz" port="2024" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Air & Wave BBS (ssh)" ip="bbs.airandwave.net" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Al's Geek Lab BBS (ssh)" ip="bbs.alsgeeklab.com" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Archaic Binary (ssh)" ip="bbs.archaicbinary.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="ARIA CL (ssh)" ip="ariabbs.com" port="1991" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Atavachron BBS (ssh)" ip="atavachronbbs.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Back to the Future (ssh)" ip="bttfbbs.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Barbaria (SSH) (ssh)" ip="barbaria.norbus.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="BBS Gamer (ssh)" ip="bbsgamer.ddns.net" port="2200" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Big Time BBS (ssh)" ip="bigtimebbs.net" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Bitwoods RBBS-PC (ssh)" ip="bitwoods.duckdns.org" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Blood Stone (ssh)" ip="wwiv.bsbbs.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="BodaX BBS (ssh)" ip="bbs.beardy.se" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Bottomless Abyss BBS (ssh)" ip="bbs.bottomlessabyss.net" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Brain Storm BBS (SSH) (ssh)" ip="bbs:bbs@bsbbs.com.br" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="C3BBS (ssh)" ip="c3bbs.retronetworking.org" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Capitol Shrill BBS (ssh)" ip="capitolshrill.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Chatter BBS (ssh)" ip="chatter.pw" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Constructive Chaos BBS (ssh)" ip="conchaos.synchro.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Digital Distortion (ssh)" ip="bbs.digitaldistortionbbs.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Distortion (ssh)" ip="d1st.org" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Down-Lo BBS (ssh)" ip="bbs.winzlo.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Dreamland BBS (ssh)" ip="bbs.dreamlandbbs.org" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Dungeon BBS (1) (ssh)" ip="dungeon.synchro.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="End Of The Line BBS (ssh)" ip="endofthelinebbs.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="FlipperZero BBS (ssh)" ip="bbs.gglab.cloud" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Forze BBS (ssh)" ip="bbs.opicron.eu" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Frontier BBS (ssh)" ip="frontierbbs.co.uk" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Funtopia BBS (ssh)" ip="funtopia.synchro.net" port="3022" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Grinches Realm, The (ssh)" ip="tgr.freeddns.org" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Heights BBS (ssh)" ip="heights@heightsbbs.heightspc.net" port="6822" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="HeXeD  (OBV/2 HXD HQ) (ssh)" ip="hexedbbs.com" port="31337" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Hobby Space (ssh)" ip="hobbyspc.synchro.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="HyNET BBS (ssh)" ip="bbs.hyena.network" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Ice Castle BBS (ssh)" ip="69.178.59.98" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Inconsistency BBS (ssh)" ip="bbs.jsbackus.com" port="2322" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Jersey Jam BBS (ssh)" ip="JerseyJam.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Jupiter (ssh)" ip="jupiter.bbs.io" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="KD3net (ssh)" ip="bbs.kd3.us" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Last Telegraph Office (ssh)" ip="bbs.acornabbey.us" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Lord Jord's Board BBS (ssh)" ip="bbs.lordjord.xyz" port="8889" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Lunatics Unleashed BBS (ssh)" ip="lunaticsunleashed.ddns.net" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Magnum BBS (ssh)" ip="magnumbbs.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Mars Hotel BBS (SSH) (ssh)" ip="mars.ee.msstate.edu.pl" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Mega BBS Public BBS System (ssh)" ip="themegabbs.ddns.net" port="6401" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Midnight Lounge (ssh)" ip="midnightlounge.online" port="2022" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Mind's Eye BBS (ssh)" ip="themindseyebbs.com" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Miskatonic BBS (ssh)" ip="timrouter.dns.army" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Monterey BBS (ssh)" ip="montereybbs.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Muinet (ssh)" ip="muinet.com" port="2233" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Mutiny BBS (1) (ssh)" ip="mutinybbs.com" port="2232" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Never Never Land BBS (ssh)" ip="neverneverlandbbs.com" port="1322" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Noverdu BBS (ssh)" ip="noverdu.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Outwest BBS (ssh)" ip="outwestbbs.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Phoenix BBS (1) (ssh)" ip="phoenix.bnbbbs.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="PhreakNet (ssh)" ip="bbs.phreaknet.org" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Quantum Wormhole, The (ssh)" ip="bbs.erb.pw" port="45022" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Ralser Lab BBS & BBSradio (ssh)" ip="euklid.ddns.net" port="5746" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Revenant BBS (ssh)" ip="revenantbbs.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Shurato's Heavenly Sphere (ssh)" ip="shsbbs.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Silfen Path BBS (ssh)" ip="bbs.silfenpath.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Slackers BBS (ssh)" ip="slackers.ovh" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Slimelite BBS (ssh)" ip="bbs@slimelite.wiredeyes.net" port="6022" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Star Collision BBS (ssh)" ip="scbbs.nsupdate.info" port="61022" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Swifty BBS (ssh)" ip="bbs.swiftycode.ca" port="77" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Taco Pronto (ssh)" ip="tacopronto.bbs.io" port="2022" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Thunder-Line BBS (ssh)" ip="thunder.synchro.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Too Lazy BBS (ssh)" ip="toolazy.synchro.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="TW Lounge BBS (ssh)" ip="bbs.twlounge.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Undercurrents BBS (ssh)" ip="8086" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Underground BBS, The (ssh)" ip="www.theunderground.us" port="7771" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Vague BBS (ssh)" ip="vague.ddns.net" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="War Ensemble BBS (ssh)" ip="warensemble.com" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Westland BBS (ssh)" ip="bbs.korenblom.nl" port="22" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Wintermute BBS (ssh)" ip="new@wintermutebbs.ddns.net" port="2222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="X-Bit BBS (ssh)" ip="x-bit.org" port="22222" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+<BBS name="Xibalba (ssh)" ip="xibalba.l33t.codes" port="44511" protocol="ssh" login="" password="" font="vga8x16.bmp" keyMap="ANSI" />
+		
+    </Phonebook>
+</EtherTerm>

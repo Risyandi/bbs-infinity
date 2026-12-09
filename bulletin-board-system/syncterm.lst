@@ -1,0 +1,5801 @@
+	Port           =23
+	ConnectionType =Telnet
+	DownloadPath   =
+	UploadPath     =
+	Password       =
+	ScreenMode     =80x25
+	NoStatus       =true
+	ANSIMusic      =1
+	Font           =Codepage 437 English
+  
+[0xDECAFBAD BBS]
+        Address        =bbs.decafbad.com
+        Port           =6523
+        ConnectionType =Telnet
+        NoStatus       =true
+[13th Floor BBS]
+        Address        =13th.hoyvision.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[13th Leader BBS]
+        Address        =13leader.net
+        Port           =8023
+        ConnectionType =Telnet
+        NoStatus       =true
+[20 For Beers BBS]
+        Address        =20forbeers.com
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[300 F-ing Baud BBS]
+        Address        =300baud.dynu.net
+        Port           =2525
+        ConnectionType =Telnet
+        NoStatus       =true
+[32-Bit BBS]
+        Address        =x-bit.org
+        Port           =23230
+        ConnectionType =Telnet
+        NoStatus       =true
+[4 Wheel Ham BBS]
+        Address        =bbs.4wheelham.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[4D2 Dot Org]
+        Address        =bbs.4d2.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[64 Vintage BBS]
+        Address        =64vintageremixbbs.dyndns.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[68k Mac Club]
+        Address        =bbs.m68k.club
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[8 Bit Lair BBS]
+        Address        =bbs.8bitlair.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[8-Bit Boyz BBS]
+        Address        =bbs.8bitboyz.com
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[8-Bit Playground]
+        Address        =8bit.hoyvision.com
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[84-24]
+        Address        =telnet.84-24.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[8Bit Club BBS]
+        Address        =bbs.8bitclub.com
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[A Brother to Dragons]
+        Address        =abrotherto.dragons.systems
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online (Droid Matrix)]
+        Address        =droid.a-net.online
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online (Game Server)]
+        Address        =game.a-net-online.lol
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online (Menu)]
+        Address        =x.a-net.online
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online (Mystic)]
+        Address        =mystic-anet.online
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online (Spitfire)]
+        Address        =sf.a-net.online
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online (Synchronet)]
+        Address        =a-net.online
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online (TWGS)]
+        Address        =game.a-net-online.lol
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[A-Net Online ANetBBS]
+        Address        =bbs.a-net.fyi
+        Port           =2233
+        ConnectionType =Telnet
+        NoStatus       =true
+[A1 BBS]
+        Address        =a1bbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Abandoned StarDock TWGS]
+        Address        =abandonedstardock.ddns.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Absinthe BBS]
+        Address        =absinthebbs.net
+        Port           =1940
+        ConnectionType =Telnet
+        NoStatus       =true
+[Abyss BBS]
+        Address        =bbs.abyssnode.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Acid Underworld]
+        Address        =blackflag.acid.org
+        Port           =31337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Adept BBS]
+        Address        =adeptbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Adept TWGS]
+        Address        =eclipsebbs.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Aerodrome]
+        Address        =theaerodromebbs.com
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[After Hours BBS]
+        Address        =ah-bbs.com
+        Port           =2333
+        ConnectionType =Telnet
+        NoStatus       =true
+[Agency BBS]
+        Address        =agency.bbs.nz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Aincrad BBS]
+        Address        =67.205.168.255
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Air & Wave BBS]
+        Address        =bbs.airandwave.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Al's Geek Lab BBS]
+        Address        =bbs.alsgeeklab.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alamo BBS]
+        Address        =alamobbs.mywire.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[AlcaBBS]
+        Address        =bbs.alcatrash.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alcatraz Prison BBS]
+        Address        =alcatrazbbs.ddns.net
+        Port           =9000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alcoholiday BBS (Mystic)]
+        Address        =alcoholidaybbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alcoholiday BBS (Renegade)]
+        Address        =alcoholidaybbs.com
+        Port           =95
+        ConnectionType =Telnet
+        NoStatus       =true
+[Aleco Experience BBS]
+        Address        =bbs.alecoexp.cz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Aleph BBS]
+        Address        =alephbbs.com
+        Port           =2626
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alien Mindbenders BBS]
+        Address        =the.alienmindbenders.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Aliens' Alcove!]
+        Address        =newt.aliens.ph
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alltsk]
+        Address        =fido.alltsk.ru
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alpha Centauri BBS]
+        Address        =acentauribbs.no-ip.org
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[AlphaNet]
+        Address        =2.236.17.38
+        Port           =2888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Altair IV]
+        Address        =altairiv.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Altair Mini BBS]
+        Address        =altairminibbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Altar of Wares]
+        Address        =altarofwaresbbs.hopto.org
+        Port           =6464
+        ConnectionType =Telnet
+        NoStatus       =true
+[Alterant BBS]
+        Address        =alterant.bbs.dege.au
+        Port           =123
+        ConnectionType =Telnet
+        NoStatus       =true
+[American Connection BBS, The]
+        Address        =tacbbs.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amiga CBM BBS]
+        Address        =amiganer.amms-bbs.de
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amiga City]
+        Address        =amigacity.xyz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amiga Retro Brisbane BBS]
+        Address        =www.amigaretro.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amiga Retro V4SA BBS]
+        Address        =amibbs.amigaretro.com
+        Port           =6880
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amiga Underground]
+        Address        =amigaunderground.com
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amiga4Ever]
+        Address        =70.64.80.45
+        Port           =1024
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amis XE]
+        Address        =amis86.ddns.net
+        Port           =9000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Amplicon BBS]
+        Address        =amplicon-bbs.org
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[AMSTRAD BBS]
+        Address        =amstrad.simulant.uk
+        Port           =464
+        ConnectionType =Telnet
+        NoStatus       =true
+[Analog Waffle]
+        Address        =waffle.c4bmore.com
+        Port           =2001
+        ConnectionType =Telnet
+        NoStatus       =true
+[Anduin BBS]
+        Address        =bbs.anduin.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Animation Game Station (Animeyo)]
+        Address        =54.238.90.108
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Another Droid BBS]
+        Address        =andr01d.zapto.org
+        Port           =9999
+        ConnectionType =Telnet
+        NoStatus       =true
+[Another F-ing BBS]
+        Address        =anotherbbs.dynu.net
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[ANSITex]
+        Address        =alterant.bbs.dege.au
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Anti Earth Union Government (Chinese)]
+        Address        =aeug.asuscomm.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Antidote]
+        Address        =antidote.triad.se
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Antikitera]
+        Address        =technotron.asuscomm.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Anybox BBS]
+        Address        =anybox.freedyndns.de
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Aperture Science Employee Mainframe]
+        Address        =rcfeed.concomcompany.com
+        Port           =31810
+        ConnectionType =Telnet
+        NoStatus       =true
+[Apostols]
+        Address        =bbs.apostols.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Arcadia BBS]
+        Address        =bbs.arcadiabbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Arcadia Online!]
+        Address        =bbs.at.com.au
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Archaic Binary]
+        Address        =bbs.archaicbinary.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[ArcticZone Online Entertainment]
+        Address        =bbs.arcticzonebbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Area 52]
+        Address        =area52.tk
+        Port           =5200
+        ConnectionType =Telnet
+        NoStatus       =true
+[Arena BBS]
+        Address        =netasylum.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[ARIA CL]
+        Address        =ariabbs.com
+        Port           =1990
+        ConnectionType =Telnet
+        NoStatus       =true
+[Armageddon BBS]
+        Address        =ArmageddonBBS.net
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[ARTNET]
+        Address        =artnet.studio
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[AT2K Design BBS]
+        Address        =bbs.at2k.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Atari BBS Gateway]
+        Address        =ataribbs.ddns.net
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Atavachron BBS]
+        Address        =atavachronbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Athelstan BBS]
+        Address        =athelstan.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Atlantic Data Images]
+        Address        =adibbs.sytes.net
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Atlantis BBS]
+        Address        =atl.ddns.net
+        Port           =6401
+        ConnectionType =Telnet
+        NoStatus       =true
+[Atmosphere BBS (NTU)]
+        Address        =bbs.as.ntu.edu.tw
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Attic BBS (1)]
+        Address        =theattic.v1cd3m1z3r.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Attic BBS (2)]
+        Address        =bbs.millhill.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Avalon Isle BBS]
+        Address        =atl.ddns.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Avast! BBS]
+        Address        =avastbbs.servegame.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Back In Time]
+        Address        =backintime.ddns.net
+        Port           =6510
+        ConnectionType =Telnet
+        NoStatus       =true
+[Back to the Future]
+        Address        =bttfbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Backwood Realm BBS]
+        Address        =bwrbbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bad Poetry Bulletin Board]
+        Address        =centralontarioremote.net
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bahamut BBS]
+        Address        =bbs.gamer.com.tw
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Barbaria (SSH)]
+        Address        =barbaria.norbus.com
+        Port           =22
+        ConnectionType =Telnet
+        NoStatus       =true
+[Barkley's Place]
+        Address        =150.136.85.172
+        Port           =443
+        ConnectionType =Telnet
+        NoStatus       =true
+[Basement BBS]
+        Address        =basementbbs.ddns.net
+        Port           =9000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bass Planet]
+        Address        =thebassplanet.com
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Baudville]
+        Address        =amis86.ddns.net
+        Port           =9000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bayou BBS]
+        Address        =jayctheriot.com
+        Port           =6401
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS Development]
+        Address        =bbsdev.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS Gamer]
+        Address        =bbsgamer.ddns.net
+        Port           =2600
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS OldChat]
+        Address        =bbs.oldchat.ru
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS Orreli]
+        Address        =bbs.orreli.net
+        Port           =45023
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS Retrocampus]
+        Address        =bbs.retrocampus.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS Telesc.net.br]
+        Address        =bbs.telesc.net.br
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS Tournament Wordle]
+        Address        =bbswordle.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS.JasonWalker.ca]
+        Address        =bbs.jasonwalker.ca
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[BBS.Telearena.us]
+        Address        =bbs.telearena.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BCG-Box]
+        Address        =bbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BCR Games Server]
+        Address        =bcrgames.com
+        Port           =31337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bear's Den]
+        Address        =bbs.bearfather.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Beastie]
+        Address        =bbs.nxeed.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Become Bananas BBS]
+        Address        =bbbbs.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Beiyou Forum]
+        Address        =bbs.byr.cn
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BeOS City]
+        Address        =beos.retro-os.live
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Beryl BBS]
+        Address        =beryl.h-o-soft.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Big Jim's Secret Emporium]
+        Address        =bbs.bigjim.ventures
+        Port           =6969
+        ConnectionType =Telnet
+        NoStatus       =true
+[Big Rabbit BBS]
+        Address        =bunnybbs.tw
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Big Time BBS]
+        Address        =bigtimebbs.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Big5 BBS]
+        Address        =39.106.161.147
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BirdEnuf BBS]
+        Address        =bbs.birdenuf.com
+        Port           =2003
+        ConnectionType =Telnet
+        NoStatus       =true
+[Birmingham DEFCON Group]
+        Address        =34.203.6.182
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BitBandit BBS]
+        Address        =23.95.132.201
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bits & Bytes BBS]
+        Address        =bbs.bnbbbs.net
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bitwoods RBBS-PC]
+        Address        =bitwoods.duckdns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Black Flag BBS]
+        Address        =blackflag.acid.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Black Tower BBS]
+        Address        =blackflag.acid.org
+        Port           =26
+        ConnectionType =Telnet
+        NoStatus       =true
+[BlackICE]
+        Address        =blackice.bbsindex.de
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Blacklight Underground]
+        Address        =acentauribbs.no-ip.org
+        Port           =2424
+        ConnectionType =Telnet
+        NoStatus       =true
+[Blake Zone]
+        Address        =bbs.theblakezone.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Blood Stone]
+        Address        =wwiv.bsbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[BLOODBBS]
+        Address        =blood.bbsn.us
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bluehard BBS]
+        Address        =bbs.bluehard.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Blurred Vision]
+        Address        =bbs.novass.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Boar's Head Tavern]
+        Address        =byob.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[BodaX BBS]
+        Address        =bbs.beardy.se
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Boebertfeet]
+        Address        =66.228.38.176
+        Port           =52270
+        ConnectionType =Telnet
+        NoStatus       =true
+[Boneyard BBS, The]
+        Address        =boneyard-bbs.com
+        Port           =8073
+        ConnectionType =Telnet
+        NoStatus       =true
+[BoobTube]
+        Address        =bbs.wz5bbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Boot Factory 2K+]
+        Address        =bfbbs.no-ip.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Borderline BBS]
+        Address        =borderlinebbs.dyndns.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bottomless Abyss BBS]
+        Address        =bbs.bottomlessabyss.net
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brain Storm BBS (SSH)]
+        Address        =bsbbs.com.br
+        Port           =22
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brazi.net]
+        Address        =brazi.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brett Bender BBS]
+        Address        =207.90.251.241
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brewery BBS]
+        Address        =thebrewery.servebeer.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brian's Blog TWGS]
+        Address        =tw2002.briancmoses.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brigandine]
+        Address        =brigandine.org
+        Port           =9390
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brokedown Palace BBS]
+        Address        =palace.brokedownpalace.online
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Broken Bit Syndicate]
+        Address        =brokenbit.us
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Broken Bubble]
+        Address        =bbs.thebrokenbubble.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Brotherhood Of Groovyness]
+        Address        =bbs.b-o-g.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bucko's Den]
+        Address        =bdn.wrgnbr.com
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[BUEMA BBS]
+        Address        =bbs.buema.ch
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Bumgun Club BBS]
+        Address        =bumgun.club
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[BurbSec BBS]
+        Address        =104.131.160.109
+        Port           =4240
+        ConnectionType =Telnet
+        NoStatus       =true
+[Butterfly BBS]
+        Address        =bbs.byr.cn
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[C128bbs.ddns.net]
+        Address        =c128bbs.ddns.net
+        Port           =6301
+        ConnectionType =Telnet
+        NoStatus       =true
+[C3BBS]
+        Address        =c3bbs.retronetworking.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[C64 Pub]
+        Address        =bbs.c64.pub
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[C64 Ultimate Club]
+        Address        =c64u.club
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cabin BBS, The]
+        Address        =thecabinbbs.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Caliche BBS]
+        Address        =bbs.balaso.net
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Camelot BBS]
+        Address        =camelotbbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Camino TWGS]
+        Address        =reich.familyds.net
+        Port           =203
+        ConnectionType =Telnet
+        NoStatus       =true
+[Canada Remote Systems]
+        Address        =photorm.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Canerduh BBS]
+        Address        =bbs.canerduh.com
+        Port           =23905
+        ConnectionType =Telnet
+        NoStatus       =true
+[Capital Station BBS]
+        Address        =csbbs.dyndns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Capitol City Online BBS]
+        Address        =capitolcityonline.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Capitol Shrill BBS]
+        Address        =capitolshrill.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Captain's Quarters BBS]
+        Address        =cqbbs.ddns.net
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Captain's Quarters BBS II]
+        Address        =cqbbs.ddns.net
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Casbah]
+        Address        =casbah.goip.de
+        Port           =5354
+        ConnectionType =Telnet
+        NoStatus       =true
+[Castle Rock BBS]
+        Address        =63.230.156.110
+        Port           =2424
+        ConnectionType =Telnet
+        NoStatus       =true
+[Catch 22 BBS (Daydream)]
+        Address        =catch22bbs.org
+        Port           =26
+        ConnectionType =Telnet
+        NoStatus       =true
+[Catch 22 BBS (Impulse)]
+        Address        =catch22bbs.org
+        Port           =28
+        ConnectionType =Telnet
+        NoStatus       =true
+[Catch 22 BBS (Renegade)]
+        Address        =catch22bbs.org
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Catch 22 BBS (Synchronet)]
+        Address        =catch22bbs.org
+        Port           =30
+        ConnectionType =Telnet
+        NoStatus       =true
+[Catpit BBS]
+        Address        =bbs.cis92.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Catsweat TWGS]
+        Address        =nx.clintfamily.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cave BBS]
+        Address        =cavebbs.homeip.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[CB2 Micro BBS]
+        Address        =email.qrp.gr
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cbaxyz TWGS]
+        Address        =tdod.org
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[CBBS/TN]
+        Address        =cbbs.mitsaltair.com
+        Port           =8800
+        ConnectionType =Telnet
+        NoStatus       =true
+[CCX BBS]
+        Address        =bbs.ccxbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[CECC]
+        Address        =cecc.everettjamalhall.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[CedarValley BBS]
+        Address        =63.230.156.110
+        Port           =2525
+        ConnectionType =Telnet
+        NoStatus       =true
+[CedarValley BBS 2]
+        Address        =63.230.156.110
+        Port           =2626
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cellfish BBS]
+        Address        =cloud.kanskje.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cement City]
+        Address        =scenewall.bbs.io
+        Port           =4000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Chaotic Factor BBS]
+        Address        =chfbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Chatter BBS]
+        Address        =chatter.pw
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Chick-N-Bone's HumanNip Trap]
+        Address        =game.human-interact.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Chimia BBS]
+        Address        =chimia.se
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Choice Core BBS (1st)]
+        Address        =1stchoicecore.co.nz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Choice Core BBS (2nd)]
+        Address        =2ndchoicecore.nz
+        Port           =1024
+        ConnectionType =Telnet
+        NoStatus       =true
+[Chosenman BBS, The]
+        Address        =chosenman.duckdns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Chris BBS]
+        Address        =cloud.iiot-factory.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Christian Fellowship]
+        Address        =cfbbs.no-ip.com
+        Port           =26
+        ConnectionType =Telnet
+        NoStatus       =true
+[Chrysalis Online Services TBBS BBS]
+        Address        =chrysalisbbs.org
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[CIRCL's BBS]
+        Address        =bbs.circl.lu
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Citadel 64 BBS]
+        Address        =citadel64.thejlab.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Citrick BBS]
+        Address        =citlmbbs.synchro.net
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cittadella BBS]
+        Address        =bbs.cittadellabbs.it
+        Port           =4001
+        ConnectionType =Telnet
+        NoStatus       =true
+[City Of Angels BBS]
+        Address        =houseoftna.xyz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[City on the Edge of Forever]
+        Address        =interzone.annexia.xyz
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[CJ's Place]
+        Address        =cjsplace.thruhere.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Clacker Works]
+        Address        =cw.qc.to
+        Port           =9000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Classic BBS]
+        Address        =board.classicbbs.net
+        Port           =9339
+        ConnectionType =Telnet
+        NoStatus       =true
+[Classic Computing BBS]
+        Address        =bbs.classiccomputing.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Classic Macs BBS]
+        Address        =macos.retro-os.live
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Claude's BBS]
+        Address        =claudes.lovelybits.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Closed Society]
+        Address        =cs-bbs.com
+        Port           =5555
+        ConnectionType =Telnet
+        NoStatus       =true
+[Clover Love (Chinese)]
+        Address        =segaa.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Clube da Insonia BBS]
+        Address        =bbs.conf.eti.br
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Clutch BBS]
+        Address        =clutchbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Coalfields BBS]
+        Address        =coalfields.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[COCONet]
+        Address        =coconet.ddns.net
+        Port           =6809
+        ConnectionType =Telnet
+        NoStatus       =true
+[COE BBS]
+        Address        =bbs.eow.lol
+        Port           =2377
+        ConnectionType =Telnet
+        NoStatus       =true
+[COE/EOW]
+        Address        =eow.lol
+        Port           =2377
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cold Fusion BBS]
+        Address        =cfbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cold Winter Knights]
+        Address        =bbs.coldwinterknights.net
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Colossus BBS]
+        Address        =bbs.qzwx.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Commodore 64 BBS]
+        Address        =commodore64bbs.com
+        Port           =6464
+        ConnectionType =Telnet
+        NoStatus       =true
+[Commodore Archive BBS]
+        Address        =bbs.commodorearchivebbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Commodore Image]
+        Address        =cib.dyndns.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Commodore Image II]
+        Address        =cib.dyndns.org
+        Port           =6401
+        ConnectionType =Telnet
+        NoStatus       =true
+[Commodore Image III]
+        Address        =cib.dyndns.org
+        Port           =6402
+        ConnectionType =Telnet
+        NoStatus       =true
+[Comms Nuts BBS]
+        Address        =workstation.ddmcomputers.com.au
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Compunet Reborn]
+        Address        =vme.compunet.live
+        Port           =6401
+        ConnectionType =Telnet
+        NoStatus       =true
+[Compuserve Simulator]
+        Address        =compuserve-sim.duckdns.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Computer Express]
+        Address        =cebbs.costakis.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Computer God]
+        Address        =cpugod.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Confusion Corner BBS]
+        Address        =confusioncornerbbs.ca
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Constructive Chaos BBS]
+        Address        =conchaos.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Constructive Chaos TWGS]
+        Address        =conchaos.synchro.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Convolution]
+        Address        =convolution.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cottonwood BBS]
+        Address        =cottonwoodbbs.dyndns.org
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[CP/M Den]
+        Address        =cpmden.ddns.net
+        Port           =1024
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cr1mson BBS]
+        Address        =45.134.226.117
+        Port           =23777
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crack In Time BBS]
+        Address        =crackintimebbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[CrappieCracker Online BBS]
+        Address        =www.crappiecracker.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crawford Family Office]
+        Address        =diaspara.ca
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crazy Eric's BBS]
+        Address        =bbs.crazyerics.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crazy Paradise]
+        Address        =cpbbs.de
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crazy Terminal]
+        Address        =crazytermbbs.duckdns.org
+        Port           =6411
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crazy World BBS (Game Server)]
+        Address        =crazyworldbbs.com
+        Port           =888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crazy World BBS (Mystic)]
+        Address        =crazyworldbbs.com
+        Port           =2324
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crazy World BBS (Synchronet)]
+        Address        =crazyworldbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crimson Protocol BBS]
+        Address        =cp-bbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crisis/Line BBS]
+        Address        =crisisbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[CrNet BBS]
+        Address        =bbs.crnet.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crusty Chicken TWGS]
+        Address        =stream.thecrustychicken.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crystal Palace]
+        Address        =cptalker.com
+        Port           =9900
+        ConnectionType =Telnet
+        NoStatus       =true
+[Crystal Set]
+        Address        =zl4kj.nz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Curios]
+        Address        =curios.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[CVCFED]
+        Address        =168.138.77.143
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cyber Sword]
+        Address        =bbs.excalibursheath.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cyberdawg BBS]
+        Address        =kuehlbox.wtf
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cyberdelic BBS]
+        Address        =cyberdelicbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Cyrellia BBS]
+        Address        =bbs.cyrellia.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[D0P3 BBS]
+        Address        =bbs.intersrv.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Danger Bay BBS]
+        Address        =dangerbaybbs.dyndns.org
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dank Domain]
+        Address        =play.ddgame.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dare to think Different]
+        Address        =telnet.dttd.co.uk
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dark Endless]
+        Address        =darkendlessbbs.hopto.org
+        Port           =6510
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dark Game BBS]
+        Address        =darkgame.buanzo.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dark Lord]
+        Address        =24.131.217.184
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dark Matter BBS]
+        Address        =darkmatt.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dark Realms]
+        Address        =bbs.darkrealms.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dark Systems BBS]
+        Address        =bbs.dsbbs.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[DarkAges BBS]
+        Address        =darkagesbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[DarkForce! BBS, The]
+        Address        =darkforce-bbs.dyndns.org
+        Port           =1040
+        ConnectionType =Telnet
+        NoStatus       =true
+[Darklevel]
+        Address        =darklevel.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Darklord BBS]
+        Address        =darksix.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[DarkMatter's TWGS]
+        Address        =twgs.geekm0nkey.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[DarkNavet]
+        Address        =bbs.darknavet.vip
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Darkside BBS]
+        Address        =thedarkside.ath.cx
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[DarkWell BBS, The]
+        Address        =riverstyx.ddns.net
+        Port           =2324
+        ConnectionType =Telnet
+        NoStatus       =true
+[Darkwood BBS]
+        Address        =darkwood.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Datenzwerg's BBS]
+        Address        =cloud.datenzwerg.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dave's BBS]
+        Address        =davesbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dawn of Demise (MajorBBS)]
+        Address        =tdod.org
+        Port           =3000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dawn of Demise (Synchronet)]
+        Address        =tdod.org
+        Port           =5000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dawn of Demise (Worldgroup)]
+        Address        =tdod.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Day Of The Tentacle]
+        Address        =dott.synchro.net
+        Port           =2424
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dead Carrier BBS]
+        Address        =the-rotten-core.strangled.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dead Internet Society]
+        Address        =deadinternet.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dead Lines]
+        Address        =deadlines.ddns.net
+        Port           =6510
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dead Modem Society]
+        Address        =telnet.deadmodemsociety.com
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dead Socket BBS]
+        Address        =deadsocket.church
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dead Zone BBS]
+        Address        =dzbbs.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Deadbeatz BBS]
+        Address        =deadbeatz.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Deadline BBS]
+        Address        =t0x.net
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Death Row BBS]
+        Address        =deathrow.servebbs.org
+        Port           =1001
+        ConnectionType =Telnet
+        NoStatus       =true
+[Decades BBS]
+        Address        =decades.freeddns.org
+        Port           =6401
+        ConnectionType =Telnet
+        NoStatus       =true
+[DeepSkies BBS]
+        Address        =bbs.deepskies.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Delta City BBS]
+        Address        =deltacity.se
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Demigoth BBS]
+        Address        =bbs.demigoth.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Demonsnet BBS]
+        Address        =demonsnet.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Desert Rats Sanctuary BBS]
+        Address        =bbs.kn6q.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Desert Rats Sanctuary TWGS]
+        Address        =bbs.kn6q.org
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Devs42.com BBS]
+        Address        =devs42.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[DHXY]
+        Address        =dhxy.info
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Diamond Mine Online (Synchronet)]
+        Address        =sbbs.dmine.net
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Diamond Mine Online (WWIV)]
+        Address        =wwiv.dmine.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digicom BBS]
+        Address        =bbs.digicombbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Dial BBS]
+        Address        =digitaldial.homeunix.com
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Distortion]
+        Address        =bbs.digitaldistortionbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Dreams]
+        Address        =ddreams.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Highway]
+        Address        =digitalhighway.com.se
+        Port           =1084
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Line BBS]
+        Address        =vorpahl.online
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Rainbow]
+        Address        =bbs.digitalrainbow.info
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Reality BBS]
+        Address        =bbs.digitalrealitybbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Shelter BBS]
+        Address        =digitalshelter.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Warfare]
+        Address        =bbs.digital-warfare.net
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Digital Zone]
+        Address        =5.150.245.20
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dime BBS]
+        Address        =alcoholidaybbs.com
+        Port           =94
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dimension 7]
+        Address        =194.35.12.248
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Disconnected by Peer BBS]
+        Address        =bbs.disconnected-by-peer.at
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Disflux BBS]
+        Address        =disfluxbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Diskbox ][]
+        Address        =tag.diskbox2.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Diskhoppers Palace BBS]
+        Address        =diskhopp.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Distant Empires BBS]
+        Address        =bbs.distantempires.com
+        Port           =8023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Distortion]
+        Address        =d1st.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[DJ Dave BBS]
+        Address        =djdave.uk
+        Port           =8088
+        ConnectionType =Telnet
+        NoStatus       =true
+[DLWX BBS]
+        Address        =107.175.69.10
+        Port           =60023
+        ConnectionType =Telnet
+        NoStatus       =true
+[DniproWave BBS]
+        Address        =bbs.net.ua
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dock Sud]
+        Address        =179.41.23.26
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dogtown BBS]
+        Address        =bbs.kiwi.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Door Games Unlimited]
+        Address        =dgu.strangled.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dove Only]
+        Address        =casper.homeip.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Down-Lo BBS]
+        Address        =bbs.winzlo.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[DownUnder BBS]
+        Address        =downunderbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dragon's Lair BBS]
+        Address        =dragon.vk3heg.net
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dragonstalon BBS]
+        Address        =66.78.141.19
+        Port           =8088
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dragonsweb Labs BBS]
+        Address        =bbs.dragonsweb.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dream Garden]
+        Address        =207.148.108.123
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dream Land BBS]
+        Address        =ccns.cc
+        Port           =3456
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dreamland BBS]
+        Address        =75.82.21.80
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dreamline BBS]
+        Address        =din.asciiattic.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[DUAO BBS]
+        Address        =hermes.okyler.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Duensing Digital]
+        Address        =bbs.duensing.digital
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dumpster Dive]
+        Address        =dumpster.krystalbbs.net
+        Port           =2324
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dundarach BBS]
+        Address        =dundarach.tplinkdns.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dungeon BBS (1)]
+        Address        =dungeon.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dungeon BBS (2)]
+        Address        =dungeon.darkness.services
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dura-Europos]
+        Address        =dura-bbs.net
+        Port           =6359
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dynamite BBS (1)]
+        Address        =dynamite.bbsing.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dynamite BBS (2)]
+        Address        =dynamite.synchronetbbs.org
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Dyslexic Donkey]
+        Address        =dydo.erb.pw
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Eat My Shorts! BBS]
+        Address        =ems-bbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Echo Chamber BBS]
+        Address        =50.116.29.47
+        Port           =3640
+        ConnectionType =Telnet
+        NoStatus       =true
+[EchoBase BBS]
+        Address        =www.eifelaktiv.de
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Echoes BBS]
+        Address        =echoes.120v.ac
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Eclipse BBS]
+        Address        =eclipsebbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Efectolinux]
+        Address        =bbs.efectolinux.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[El Vicio]
+        Address        =52.40.49.152
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Eldritch Clockwork]
+        Address        =eldritchclockwork.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Electronic Chicken BBS]
+        Address        =bbs.electronicchicken.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Elevator BBS]
+        Address        =dxtrlab.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Emerald Valley]
+        Address        =bbs.emeraldvalley.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Empire of the Dragon BBS]
+        Address        =bbs.eotd.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[EMU486]
+        Address        =bbs.emu486.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Enchanted BBS]
+        Address        =chatverse.servehttp.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[End Of The Line BBS]
+        Address        =endofthelinebbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Energy BBS]
+        Address        =bbs.w2jkt.com
+        Port           =2024
+        ConnectionType =Telnet
+        NoStatus       =true
+[ENiAC 2.0 BBS]
+        Address        =eniacv2.net
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Enigma BBS]
+        Address        =enigma-bbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Enterprise BBS]
+        Address        =enterprisebbs.ddns.net
+        Port           =1701
+        ConnectionType =Telnet
+        NoStatus       =true
+[Entropy BBS]
+        Address        =entropybbs.zapto.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Error 1202 BBS]
+        Address        =error1202bbs.ddns.net
+        Port           =1202
+        ConnectionType =Telnet
+        NoStatus       =true
+[Error 200 Tech BBS]
+        Address        =bbs.error200.tech
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Error 404 (TWGS)]
+        Address        =error404bbs.ddns.net
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Error 404 BBS File Server]
+        Address        =error404bbs.ddns.net
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Error 404 BBS Phone Book]
+        Address        =error404bbs.ddns.net
+        Port           =419
+        ConnectionType =Telnet
+        NoStatus       =true
+[Escape To Other Worlds]
+        Address        =etow.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[ESONAT Remote Node]
+        Address        =esonet.esotericallynatured.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Eternal Domain BBS]
+        Address        =bbs.eternaldomain.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Euphoria BBS]
+        Address        =euphoria.mudinfo.net
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Exiled.org TWGS]
+        Address        =borg.exiled.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Exoplanet]
+        Address        =exoplanetbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Extricate BBS]
+        Address        =bbs.extricate.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Eye of the Beholder (1)]
+        Address        =fido.beholderbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Eye Of The Beholder BBS (2)]
+        Address        =bbs.beholderbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Eye of the Storm]
+        Address        =on.the.net.nz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fading Black]
+        Address        =23.95.146.28
+        Port           =8282
+        ConnectionType =Telnet
+        NoStatus       =true
+[Faith Collapsing BBS]
+        Address        =bbs.faithcollapsing.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Falcon BBS]
+        Address        =bbs.falconbbs.nl
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Family BBS]
+        Address        =familybbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fast Reddy's BBS]
+        Address        =99.59.134.130
+        Port           =2222
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fastline]
+        Address        =fastline.nu
+        Port           =1541
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fatalexe.com]
+        Address        =fatalexe.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[FDD1]
+        Address        =fdd.one
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Federation Apocalypse]
+        Address        =fedapoc.tel
+        Port           =2301
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fenglin BBS]
+        Address        =fenglin.info
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fennec BBS]
+        Address        =50.116.41.177
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fiendnet]
+        Address        =www.fiendzine.net
+        Port           =8008
+        ConnectionType =Telnet
+        NoStatus       =true
+[File Bank BBS]
+        Address        =tfb-bbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Files 4 Fun BBS]
+        Address        =bbs.f4fbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fireside BBS]
+        Address        =firesidebbs.com
+        Port           =23231
+        ConnectionType =Telnet
+        NoStatus       =true
+[First Division]
+        Address        =fdiv.amielite.com
+        Port           =1987
+        ConnectionType =Telnet
+        NoStatus       =true
+[FlipperZero BBS]
+        Address        =bbs.gglab.cloud
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[FlupH BBS]
+        Address        =fluph.zapto.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fluxpod Information Exchange]
+        Address        =fix.no
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[FMRL]
+        Address        =fmrl.throwbackbbs.com
+        Port           =2324
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fool's Quarter BBS]
+        Address        =fqbbs.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Forem XE BBS]
+        Address        =foremxebbs.ddns.net
+        Port           =9999
+        ConnectionType =Telnet
+        NoStatus       =true
+[Forze BBS]
+        Address        =bbs.opicron.eu
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fox-BBS]
+        Address        =bbs.home.bernardeau.net
+        Port           =9999
+        ConnectionType =Telnet
+        NoStatus       =true
+[Foxtrot BBS]
+        Address        =foxtrotbbs.hopto.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Free Corner]
+        Address        =bbs.debonne.eu
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Freeside BBS]
+        Address        =freeside.bbs.io
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Freeway BBS]
+        Address        =freeway.vkradio.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[French Connection]
+        Address        =thefrenchconnexion.ca
+        Port           =31023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Frequency Frequency Synchronicity]
+        Address        =bbs.longwoodgeek.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fria Bad BBS]
+        Address        =friabad.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Frontier BBS]
+        Address        =frontierbbs.co.uk
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Frozen Floppy BBS]
+        Address        =bbs.retrohack.se
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[fTelnet Demo Server]
+        Address        =bbs.ftelnet.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fuji Summit]
+        Address        =winnow.1q1.me
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Funtopia BBS]
+        Address        =funtopia.synchro.net
+        Port           =3023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Furmen Services TWGS]
+        Address        =furmenservices.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Furry Refuge]
+        Address        =bbs.furryrefuge.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Fusion BBS]
+        Address        =pruffino.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Future World II]
+        Address        =fw2.cnetbbs.net
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Futureland]
+        Address        =futureland.today
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[FuturePast]
+        Address        =bbs.futurepast.online
+        Port           =1997
+        ConnectionType =Telnet
+        NoStatus       =true
+[Game Master]
+        Address        =bbs.game-master.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gamenet BBS Network]
+        Address        =gamenet.synchronetbbs.org
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gate BBS (Synchronet)]
+        Address        =thegateb.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gate BBS (WWIV)]
+        Address        =thegateb.synchro.net
+        Port           =2424
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gateway BBS]
+        Address        =gatewaybbs.net
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Genetic-PET]
+        Address        =g-point.tunk.org
+        Port           =1025
+        ConnectionType =Telnet
+        NoStatus       =true
+[Genetic-Point BBS]
+        Address        =g-point.tunk.org
+        Port           =500
+        ConnectionType =Telnet
+        NoStatus       =true
+[GeoSync]
+        Address        =geo.synchro.net
+        Port           =223
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ghosts in the Machine]
+        Address        =theunderground.us
+        Port           =1717
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ghosts of the Revolution]
+        Address        =67.223.99.43
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gibson BBS]
+        Address        =giaco.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gloaming BBS]
+        Address        =gloaming.dynv6.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Global Chaos BBS]
+        Address        =globalchaosbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gods69.com BBS]
+        Address        =92.91.25.209
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Golden Temple, The]
+        Address        =bbs.iswix.com
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Goldmine Community Door Game Server]
+        Address        =goldminedoors.com
+        Port           =2513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gone Rogue TWGS]
+        Address        =roguetw.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gongpit, The]
+        Address        =bbs.gongpit.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Goof's Garage]
+        Address        =goofsgarage.com
+        Port           =6464
+        ConnectionType =Telnet
+        NoStatus       =true
+[Goosenet BBS]
+        Address        =bbs.g00r00.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[GP35.org]
+        Address        =gp35.org
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Greenhead BBS]
+        Address        =bbs.greenhead.ca
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Gremax BBS]
+        Address        =bbs.grem.ax
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Greywolf's Den]
+        Address        =greywolf.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Grimoire BBS]
+        Address        =grimoirebbs.sytes.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Grinches Realm, The]
+        Address        =tgr.freeddns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Grognard's Redoubt]
+        Address        =bbs.buckroe.me
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ground Control BBS]
+        Address        =gcbbs.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Guardian of Forever]
+        Address        =guardian.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Guru BBS]
+        Address        =bbs.bajer.cz
+        Port           =32
+        ConnectionType =Telnet
+        NoStatus       =true
+[Haciend El Bananas]
+        Address        =haciend.com
+        Port           =8821
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hackerforce BBS]
+        Address        =bbs.hackerforce.de
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hagar's Helpline]
+        Address        =hagars.org.uk
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Halcyon BBS]
+        Address        =halcyonbbs.scisweb.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Halls of Valhalla BBS]
+        Address        =hovalbbs.com
+        Port           =2333
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hammer BBS]
+        Address        =hammer.pablomurad.com
+        Port           =2324
+        ConnectionType =Telnet
+        NoStatus       =true
+[Happyland]
+        Address        =citadel.dc540.org
+        Port           =23230
+        ConnectionType =Telnet
+        NoStatus       =true
+[Harada Station]
+        Address        =mitsukoharada.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hard Drive Cafe]
+        Address        =hdcbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hated Reality]
+        Address        =hatedreality.homeunix.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Haunted Node]
+        Address        =hauntednode.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hawaii BBS Atari 8 Bit]
+        Address        =atari-bbs.zapto.org
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hax0r's Palace]
+        Address        =telnet.unknownrealm.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Heatwave]
+        Address        =heatwave.ddns.net
+        Port           =9640
+        ConnectionType =Telnet
+        NoStatus       =true
+[Heights BBS]
+        Address        =heightsbbs.heightspc.net
+        Port           =6860
+        ConnectionType =Telnet
+        NoStatus       =true
+[Herbies BBS]
+        Address        =herbies-bbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Herbies BBS II]
+        Address        =herbies-bbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Herbies-BBS III]
+        Address        =herbies-bbs.ddns.net
+        Port           =2424
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hercules Workshop]
+        Address        =bbs.herculesworkshop.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hermsbbs.ddns.net]
+        Address        =hermsbbs.ddns.net
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[HeXeD  (OBV/2 HXD HQ)]
+        Address        =hexedbbs.com
+        Port           =23999
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hidden BBS]
+        Address        =the-hidden.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hidden Paradise]
+        Address        =hpbbs.dyndns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[High Desert BBS]
+        Address        =highdesertbbs.ddns.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[HispaMSX BBS]
+        Address        =bbs.hispamsx.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[HLS BBS C64]
+        Address        =bbs.tokacpt.pro
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hobbit Empire]
+        Address        =bbs.hobbitempire.net
+        Port           =6501
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hobbit Station BBS]
+        Address        =wfido.ru
+        Port           =1234
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hobby Line! BBS]
+        Address        =hobbylinebbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hobby Space]
+        Address        =hobbyspc.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hold Fast BBS]
+        Address        =interzone.annexia.xyz
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hologram Computing BBS]
+        Address        =sbbs.hologramcomputing.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Honey-At-Home]
+        Address        =fido.bajtek.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hook and Rail BBS]
+        Address        =35.208.121.0
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Horizon BBS]
+        Address        =bbs.horizonbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Huanian Xiaoji]
+        Address        =literature.twbbs.io
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[HyNET BBS]
+        Address        =bbs.hyena.network
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Hysteria BBS]
+        Address        =bbs.retrorewind.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[IB-BBS]
+        Address        =bbs.ibbs.be
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ice Castle BBS]
+        Address        =ice-castle-bbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Image64bbs.ddns.net]
+        Address        =image64bbs.ddns.net
+        Port           =6300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Imzadi Box]
+        Address        =box.imzadi.de
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Inconsistency BBS]
+        Address        =bbs.jsbackus.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Infonet BBS]
+        Address        =bbs.rclabs.com.br
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Inner Fire]
+        Address        =bbs.innerfire.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Insane Asylum BBS (1)]
+        Address        =tiabbs.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Insane Asylum BBS (2)]
+        Address        =75.86.99.33
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Insight BBS]
+        Address        =bbs.ihlau.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[INTAA]
+        Address        =bbs.intaa.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Integrated Telecommunications Centre]
+        Address        =itcbbs.ddns.net
+        Port           =23000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Intergalactic Loading Dock TWGS]
+        Address        =ild-tw.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Internal Dimension (AmiExpress)]
+        Address        =bbs.idbbs.ca
+        Port           =1581
+        ConnectionType =Telnet
+        NoStatus       =true
+[Internal Dimension BBS (Mystic)]
+        Address        =bbs.idbbs.ca
+        Port           =59
+        ConnectionType =Telnet
+        NoStatus       =true
+[Internetking's TWGS server]
+        Address        =home.internetking.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Interstellar Scout Service]
+        Address        =107.174.246.213
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Interstellar TWGS]
+        Address        =70.122.245.201
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Interzone]
+        Address        =bbs.interzone.cloud
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[IntraNIC]
+        Address        =mx2.mexside.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[IntraServe]
+        Address        =138.197.146.22
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Iowa Student Assc. BBS (ISCA)]
+        Address        =bbs.iscabbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[IPTIA BBS (Synchronet)]
+        Address        =bbs2.ipingthereforeiam.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[ISIS Unveiled]
+        Address        =70.116.73.77
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Itchy Butt BBS (Color 64)]
+        Address        =itchybutt.org
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Jacen BBS]
+        Address        =bbs.jacen.moe
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Jacob's Hideout BBS]
+        Address        =bbs.jacobcat.app
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[JayDawg BBS]
+        Address        =offthehook.sytes.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Jersey Jam BBS]
+        Address        =jerseyjam.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[JLR BBS]
+        Address        =104.189.133.180
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Joe's Computer BBS]
+        Address        =joesbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Jolly Roger BBS, The]
+        Address        =bbs.thejollyrogerbbs.com
+        Port           =8023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Jungle BBS (1)]
+        Address        =junglebbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Jupiter]
+        Address        =jupiter.bbs.io
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[K4JTT BBS]
+        Address        =k4jttbbs.ddns.net
+        Port           =2424
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kalgoorlie Retro BBS]
+        Address        =bbs.theiguru.au
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kats Alley]
+        Address        =tka.8bitboyz.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kaypro-BBS]
+        Address        =kayprobbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[KC7STW]
+        Address        =phantomrage.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[KCM BBS System]
+        Address        =zahrl.ddns.net
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[KD3net]
+        Address        =bbs.kd3.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[KD8HFX]
+        Address        =bbs.kd8hfx.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[KEEP BBS]
+        Address        =thekeep.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kernel Fortress]
+        Address        =kernelfortress.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kingdom's End BBS (Mystic)]
+        Address        =bbs.kingdomsendbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kingdom's End BBS (Synchronet)]
+        Address        =sbbs.kingdomsendbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kirika BBS]
+        Address        =andcycle.idv.tw
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[KiwiMates]
+        Address        =96.231.233.47
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[KK4QBN BBS]
+        Address        =kk4qbn.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Korenblom]
+        Address        =bbs.korenblom.nl
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[KR4KPA's Corner]
+        Address        =bbs.kr4kpa.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kraaby Gamer BBS]
+        Address        =kraaby.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Kuehlbox]
+        Address        =kuehlbox.wtf
+        Port           =23033
+        ConnectionType =Telnet
+        NoStatus       =true
+[L.O.R.D. Town]
+        Address        =telnet.lord.town
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[L33TEST]
+        Address        =bbs.l33test.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lab BBS, The]
+        Address        =bbs.dicksonlabs.net
+        Port           =2325
+        ConnectionType =Telnet
+        NoStatus       =true
+[Land of the Lost]
+        Address        =landofthelost.ca
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Landover BBS]
+        Address        =landover.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Last Rangers' BBS]
+        Address        =lastrangers.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Last Telegraph Office]
+        Address        =bbs.acornabbey.us
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[LateNight DiversiDial]
+        Address        =latenight.diversidial.com
+        Port           =313
+        ConnectionType =Telnet
+        NoStatus       =true
+[Legends of Yesteryear]
+        Address        =furmenservices.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lehigh Valley Vintage Computer Club]
+        Address        =bbs.lightly-salted.com
+        Port           =8023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Leisure Time BBS]
+        Address        =bbs.riddells.net
+        Port           =10023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Level 29]
+        Address        =bbs.fozztexx.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lexicon BBS (Image BBS)]
+        Address        =lexiconbbs.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Liane BBS]
+        Address        =bbs.vslib.cz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[LinuxMC BBS]
+        Address        =bbs.linuxmc.root64.de
+        Port           =53924
+        ConnectionType =Telnet
+        NoStatus       =true
+[Liquid Digital]
+        Address        =107.220.168.189
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Live Wire BBS]
+        Address        =livewirebbs.com
+        Port           =1025
+        ConnectionType =Telnet
+        NoStatus       =true
+[LNRC-IN Boards]
+        Address        =board.lnrcbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Local Yocal BBS]
+        Address        =localyocalbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lodge BBS]
+        Address        =hcow.dynu.net
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Looney Bin BBS!]
+        Address        =looneybinbbs.com
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lord Jord's Board BBS]
+        Address        =bbs.lordjord.xyz
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lord Raptor's Domain]
+        Address        =150.221.218.212
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lord.stabs.org]
+        Address        =lord.stabs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lost Caverns BBS]
+        Address        =tlcbbs.dynu.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lost Chord BBS (Commodore BBS)]
+        Address        =tlcbbs.synchro.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lost Chord BBS (Searchlight BBS)]
+        Address        =tlcbbs.synchro.net
+        Port           =6023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lost Crypt BBS]
+        Address        =bbs.lostcrypt.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lostways BBS]
+        Address        =98.144.7.205
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Love Of Net Endless (Chinese)]
+        Address        =bbs.qeeai.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[LowCrash DEV BBS]
+        Address        =bbs.lowcrash.dev
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lunar Outpost]
+        Address        =lunarout.synchro.net
+        Port           =8023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lunatics Unleashed BBS]
+        Address        =lunaticsunleashed.ddns.net
+        Port           =2333
+        ConnectionType =Telnet
+        NoStatus       =true
+[Lytical HackFund BBS]
+        Address        =134.209.40.1
+        Port           =31337
+        ConnectionType =Telnet
+        NoStatus       =true
+[M. Station]
+        Address        =mstation.servebbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[M0n.de BBS]
+        Address        =172.105.27.143
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Machdyne BBS]
+        Address        =206.189.226.31
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mad Hatters BBS]
+        Address        =bbs.canerduh.com
+        Port           =23903
+        ConnectionType =Telnet
+        NoStatus       =true
+[Madman with a Blue Box]
+        Address        =madmanbbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MadWorld BBS]
+        Address        =www.madworldbbs.com
+        Port           =52146
+        ConnectionType =Telnet
+        NoStatus       =true
+[Magic Systems]
+        Address        =bbs.magicbbs.eu
+        Port           =6323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Magnum BBS]
+        Address        =magnumbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Maiks Place BBS]
+        Address        =bbs.maik.ch
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[MajorBBS Official Demo BBS]
+        Address        =bbs.themajorbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Malte]
+        Address        =bbs.swedishchef.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[ManetherenWG]
+        Address        =24.3.154.248
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Maniac Zone]
+        Address        =tmz.synchronetbbs.org
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Manic Modem]
+        Address        =manic-modem.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mark Van Daele's TWGS]
+        Address        =game.tw2002.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Master Boot Record]
+        Address        =mbrserver.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mastodon]
+        Address        =mastodon.uy
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MaxBBS]
+        Address        =maxbbs.ddns.net
+        Port           =24023
+        ConnectionType =Telnet
+        NoStatus       =true
+[MBBS.dev]
+        Address        =mbbs.dev
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mbpeikert]
+        Address        =mbpeikert.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MBSE Professional Dev BBS]
+        Address        =phoenix.bnbbbs.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Medusa BBS]
+        Address        =medusagaming.ca
+        Port           =230
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mega BBS Public BBS System]
+        Address        =themegabbs.ddns.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Megadodo Publications]
+        Address        =megadodo.online
+        Port           =4242
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mel's Diner]
+        Address        =199.195.254.241
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Memphis TW BBS]
+        Address        =bbs.memphistw.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Metal Zone]
+        Address        =tmzbbs01.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Metro Olografix]
+        Address        =bbs.olografix.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MeuLab BBS]
+        Address        =bbs.meulab.fun
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MicroBlaster TWGS]
+        Address        =microblaster.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Microtown BBS]
+        Address        =microtownbbs.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Midnight Lounge]
+        Address        =midnightlounge.online
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mimac Rebirth]
+        Address        =mimac.bizzi.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mind's Eye BBS]
+        Address        =themindseyebbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Miskatonic BBS]
+        Address        =timrouter.dns.army
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Missing Links]
+        Address        =bbs.mlinks.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Miya Net]
+        Address        =miyanet.moe
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mizuki Community (Newsmth BBS)]
+        Address        =bbs.newsmth.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MMN]
+        Address        =web.mmn.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Modemo Tider]
+        Address        =modematider.selstam.nu
+        Port           =50023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Modern Retro, The]
+        Address        =higgshightech.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Moe's Tavern]
+        Address        =moetiki.ddns.net
+        Port           =27
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mojo's World BBS]
+        Address        =mojo.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Monochrome]
+        Address        =mono.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Monterey BBS]
+        Address        =montereybbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Montreal Greek Times BBS]
+        Address        =bbs.greektimes.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Moon Base Alpha (TWGS)]
+        Address        =mba.dnsalias.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Moon Base Alpha (VADV)]
+        Address        =mba.dnsalias.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MorningSide Mortuary]
+        Address        =mortuary.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mouth of Hell BBS]
+        Address        =mouthofhell.duckdns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mozy's Swamp and Red Dwarf BBS]
+        Address        =bbs.mozysswamp.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mozy's Swamp and Red Dwarf TWGS]
+        Address        =bbs.mozysswamp.org
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[MtlGeek (Synchronet)]
+        Address        =mtlgeek.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[MtlGeek (TWGS)]
+        Address        =mtlgeek.synchro.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Muffkin's Palace]
+        Address        =hcow.dynu.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Muinet]
+        Address        =muinet.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Multi Nube Internet Services]
+        Address        =multinube.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Murphy BBS]
+        Address        =meteo.leopedone.it
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Music Station]
+        Address        =home.bsrealm.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mutiny BBS (1)]
+        Address        =mutinybbs.com
+        Port           =2332
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mutiny BBS (2)]
+        Address        =mutiny.cigdangle.com
+        Port           =65023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mutiny Brazil]
+        Address        =bbs.retronet.com.br
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mutiny Community]
+        Address        =mutinybbs.com
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Myndgame BBS]
+        Address        =bbs.themyndgame.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mysmth BBS]
+        Address        =bbs.mysmth.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mysteria Majicka BBS]
+        Address        =majicka.at2k.org
+        Port           =1955
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mystic Hobbies]
+        Address        =mystic-hobbies.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mystic Night BBS]
+        Address        =68.36.73.125
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mystic Realms]
+        Address        =mysticrealms.ddns.net
+        Port           =11000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mystic Rhythms BBS]
+        Address        =mystic.wwivbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mystical Realm BBS]
+        Address        =mysticalrealmbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mythical Kingdom Tech BBS]
+        Address        =bbs.mythicalkingdom.com
+        Port           =3000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mythical Kingdom Tech SBBS]
+        Address        =bbs.mythicalkingdom.com
+        Port           =5023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Mythology BBS]
+        Address        =mythologybbs.com
+        Port           =6984
+        ConnectionType =Telnet
+        NoStatus       =true
+[Naclcon BBS]
+        Address        =naclconbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nanyang Inn]
+        Address        =bbs.nykz.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nate's TWGS Server]
+        Address        =140.177.205.6
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[NCKU CCNS]
+        Address        =bbs.ccns.ncku.edu.tw
+        Port           =3456
+        ConnectionType =Telnet
+        NoStatus       =true
+[NE BBS]
+        Address        =nebbs.servehttp.com
+        Port           =9223
+        ConnectionType =Telnet
+        NoStatus       =true
+[Necro-Cyber]
+        Address        =bbs.abraxas.wtf
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Needspace BBS]
+        Address        =needspace.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nemethsphere BBS]
+        Address        =nemethsphere.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Neo-Vintage BBS]
+        Address        =bbs.delorted.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Neonet]
+        Address        =broperators.com
+        Port           =1025
+        ConnectionType =Telnet
+        NoStatus       =true
+[NerdRage BBS]
+        Address        =nerdragebbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Netlink]
+        Address        =netlink.africa
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Netpoint BBS]
+        Address        =netpoint.webhop.me
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Netpoint TWGS]
+        Address        =netpoint.webhop.me
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nettwerked BBS]
+        Address        =nettwerked.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[NetVillage Sysop Community]
+        Address        =96.231.233.50
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Neutral Zone TWGS]
+        Address        =countsflix.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Never Never Land BBS]
+        Address        =neverneverlandbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[New World of the Internet]
+        Address        =209.141.35.127
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[News BBS]
+        Address        =bbs.dosnetz.de
+        Port           =3232
+        ConnectionType =Telnet
+        NoStatus       =true
+[NewsNetOnline.org]
+        Address        =47.32.85.161
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Newton City]
+        Address        =bbs.newtoncity.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nexus BBS]
+        Address        =nexus.aefinity.io
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nieltown BBS]
+        Address        =nieltown.dyndns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Night Owl BBS]
+        Address        =nightowlbbs.ddns.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nightbite BBS]
+        Address        =nightbite.redirectme.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nightfall]
+        Address        =bbs.coppens.family
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[NightFox BBS]
+        Address        =bbs.nightfox818.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nightwire BBS]
+        Address        =144.91.91.30
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nikom BBS]
+        Address        =bbs.nikom.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nimbus BBS]
+        Address        =nimbus.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nite Eyes BBS (Mystic)]
+        Address        =bbs.lizardmaster.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nite Eyes BBS (Synchronet)]
+        Address        =107.152.35.11
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[NiteLite BBS]
+        Address        =nitelite.ddns.net
+        Port           =9000
+        ConnectionType =Telnet
+        NoStatus       =true
+[No Carrier BBS]
+        Address        =bbs.wehack.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[No Signal BBS]
+        Address        =217.154.107.144
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Noise Forest BBS]
+        Address        =tnf-bbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Non-Existant BBS]
+        Address        =184.99.42.197
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[NORE BBS]
+        Address        =vetromac.dyndns-ip.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Northern BBS]
+        Address        =bbs.thediamonds.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Northern Lights BBS]
+        Address        =194.163.226.118
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Northern Palace]
+        Address        =thenorthernpalace.com
+        Port           =2020
+        ConnectionType =Telnet
+        NoStatus       =true
+[NostalMania]
+        Address        =nostalmania.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Novanet BBS]
+        Address        =novanetbbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Noverdu BBS]
+        Address        =noverdu.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[NoWhere TWGS]
+        Address        =joestavern.ddns.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nuage BBS Computer System]
+        Address        =bbs.nuageinfo.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Nuclear Club]
+        Address        =nuke.club
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Oasis BBS]
+        Address        =oasisbbs.hopto.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[OETELX BBS]
+        Address        =oetelx.nl
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Off The Wall]
+        Address        =offthewall.dmxrob.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Offgrid Holdout BBS]
+        Address        =bbs.offgridholdout.org
+        Port           =2524
+        ConnectionType =Telnet
+        NoStatus       =true
+[Oiran Alien Museum]
+        Address        =libido.cx
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Old Highland Borg]
+        Address        =ohb.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Old Time's Sake BBS]
+        Address        =otsbbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Oldest Future Object]
+        Address        =ofo.tw
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Olympus BBS]
+        Address        =olympus.hermesbbs.com
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Omniverse BBS]
+        Address        =omniversebbs.com
+        Port           =3237
+        ConnectionType =Telnet
+        NoStatus       =true
+[ON3PLZ BBS]
+        Address        =bbs.on3plz.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Onix BBS]
+        Address        =onixbbs.servebbs.com
+        Port           =2525
+        ConnectionType =Telnet
+        NoStatus       =true
+[Open TW Server]
+        Address        =games.opentw.org
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Operation Ivy BBS]
+        Address        =opivy-bbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Optical Illusion BBS]
+        Address        =optical.c64bbs.nu
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Orchestra BBS]
+        Address        =sacrebase.mywire.org
+        Port           =486
+        ConnectionType =Telnet
+        NoStatus       =true
+[Oshaboy BBS]
+        Address        =top-swadba.de
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Oubliette BBS]
+        Address        =matrix.silaseacret.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Outer Limits, The]
+        Address        =outerlimitsbbs.duckdns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Outpost 9 BBS]
+        Address        =bbs.outpost9.co
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Outpost BBS]
+        Address        =bbs.outpostbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Outwest BBS]
+        Address        =outwestbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Over The Brink]
+        Address        =brinkbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[OWCES]
+        Address        =47.166.101.67
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[P2i Lab]
+        Address        =bbs.p2i-lab.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Palantir BBS]
+        Address        =palantirbbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Paradox BBS (1)]
+        Address        =paradoxbbs.synchronetbbs.org
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Parasite]
+        Address        =www.kimmoviitanen.fi
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Part-Time BBS]
+        Address        =ptbbs.ddns.net
+        Port           =8000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Particles! BBS]
+        Address        =particlesbbs.dyndns.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Party Bowl BBS]
+        Address        =partybowlbbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Path Unknown BBS]
+        Address        =pathunknown.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Pebkac.lol]
+        Address        =pebkac.lol
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Penalty Box BBS]
+        Address        =thepenaltybox.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[PepsiCola]
+        Address        =23.118.36.39
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Pesto BBS]
+        Address        =bbs.pewp.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Petit Caillou BBS]
+        Address        =bbs.jayscafe.net
+        Port           =6402
+        ConnectionType =Telnet
+        NoStatus       =true
+[PETSCII.NW]
+        Address        =petscii.neuraweb.io
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phantasm]
+        Address        =phantasm.bbs.io
+        Port           =4489
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phantom BBS]
+        Address        =bbs.phantombbs.info
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Pharcyde BBS]
+        Address        =bbs.pharcyde.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phaseshift]
+        Address        =174.1.49.147
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phatstar Teleporter]
+        Address        =198.71.48.13
+        Port           =7777
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phoenix BBS (1)]
+        Address        =phoenix.bnbbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phoenix BBS (2)]
+        Address        =hello.phoenixbbs.uk
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phoenix BBS (3)]
+        Address        =76.180.235.16
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[PhoneNet BBS]
+        Address        =bbs.phonenet.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Phospher BBS]
+        Address        =bbs.phospher.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[PhreakNet]
+        Address        =bbs.phreaknet.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Piranha BBS]
+        Address        =blackflag.acid.org
+        Port           =27
+        ConnectionType =Telnet
+        NoStatus       =true
+[Pixelgrounds BBS (Enigma 1/2)]
+        Address        =bbs.pixelgrounds.net
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Pixelgrounds BBS (Worldgroup)]
+        Address        =bbs.pixelgrounds.net
+        Port           =8887
+        ConnectionType =Telnet
+        NoStatus       =true
+[Plasma Sphere BBS]
+        Address        =bbs.halium.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Play LORD]
+        Address        =playlord.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[PlayMM_dev]
+        Address        =157.250.206.117
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[PlayPen BBS]
+        Address        =playpenbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Plop Shop]
+        Address        =plopshop.top
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[PMF BBS]
+        Address        =bbs.venerandi.it
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Poignant Beacon (Pharos BBS)]
+        Address        =bbs.pharos.rocks
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Port of Call BBS (Image)]
+        Address        =pocbbs.duckdns.org
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Port of Call BBS (Renegade)]
+        Address        =pocbbs.duckdns.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Port of Call BBS (Synchronet)]
+        Address        =pocbbs.duckdns.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Portfolio BBS (Atari Portfolio)]
+        Address        =pofobbs.ddns.net
+        Port           =992
+        ConnectionType =Telnet
+        NoStatus       =true
+[Power BBS]
+        Address        =bbs.powerbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Private Heaven II]
+        Address        =bbs.sydbolton.ca
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Pro-Kegs]
+        Address        =proline.ksherlock.com
+        Port           =6523
+        ConnectionType =Telnet
+        NoStatus       =true
+[Project Luminiferous Aether]
+        Address        =luminiferousaether.tel
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Protectorate BBS, The]
+        Address        =73.252.135.162
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Protoweb BBS]
+        Address        =warpstream.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[PSC]
+        Address        =psc.servebeer.com
+        Port           =6870
+        ConnectionType =Telnet
+        NoStatus       =true
+[Psych Ward]
+        Address        =3.19.240.72
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Public Electronic Net Info System]
+        Address        =penisys.online
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Pweck's Retreat]
+        Address        =bbs.pwecksretreat.com
+        Port           =2332
+        ConnectionType =Telnet
+        NoStatus       =true
+[QL Dump]
+        Address        =86.12.24.168
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Quantum Wormhole, The]
+        Address        =bbs.erb.pw
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Quazar BBS Door Game Server]
+        Address        =quazarbbs.dynu.net
+        Port           =2523
+        ConnectionType =Telnet
+        NoStatus       =true
+[Quest TWGS]
+        Address        =thequesttwgs.game-host.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ragnarok's BBS]
+        Address        =crm.bertonmoreno.com.ar
+        Port           =23021
+        ConnectionType =Telnet
+        NoStatus       =true
+[Rainbow's End]
+        Address        =therainbowsendgs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ralser Lab BBS & BBSradio]
+        Address        =euklid.ddns.net
+        Port           =5745
+        ConnectionType =Telnet
+        NoStatus       =true
+[RapidFire]
+        Address        =rapidfire.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Rats Den BBS]
+        Address        =bbs.catracing.org
+        Port           =6840
+        ConnectionType =Telnet
+        NoStatus       =true
+[Raven of the Storm]
+        Address        =50.20.127.213
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Raveolution]
+        Address        =raveolution.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[RayzerNET BBS]
+        Address        =connect.rayzer.net
+        Port           =2112
+        ConnectionType =Telnet
+        NoStatus       =true
+[Razzpie BBS]
+        Address        =razzpie.ddns.net
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[RBB Systems Int'l]
+        Address        =rbb.fidonet.fi
+        Port           =32
+        ConnectionType =Telnet
+        NoStatus       =true
+[RC-BOX]
+        Address        =rc2014.ddns.net
+        Port           =2014
+        ConnectionType =Telnet
+        NoStatus       =true
+[React BBS]
+        Address        =react-bbs.nikoh.it
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Realitycheck BBS]
+        Address        =realitycheckbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Realm BBS]
+        Address        =therealm.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Realm of Darkness]
+        Address        =bbs.trod.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Realm of Serion]
+        Address        =connect.serionbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Red Ghost BBS]
+        Address        =87.106.7.15
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[ReichBBS]
+        Address        =reich.familyds.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Reign of Fire]
+        Address        =call.rofbbs.com
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Reign of Fire II]
+        Address        =call.rofbbs.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Reign of Fire III]
+        Address        =call.rofbbs.com
+        Port           =8502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Reliable Link]
+        Address        =relink.netbbs.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro Archive]
+        Address        =bbs.retroarchive.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro BBS]
+        Address        =retro.nedmr.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro Running BBS]
+        Address        =retrorunning.ddns.net
+        Port           =8880
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro Tech Haus]
+        Address        =bbs.retrotech.haus
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro Unboxers]
+        Address        =flashbackbbs.sytes.net
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro Varese]
+        Address        =bbs.alecama.link
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro16 BBS]
+        Address        =mail.drf-solutions.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retro32 BBS]
+        Address        =bbs.retro32.com
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retroaktiv BBS]
+        Address        =retr0aktiv.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[RetroBoard BBS]
+        Address        =bbs.retroboardbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retrocampus BBS]
+        Address        =bbs.retrocampus.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retroconnect.org]
+        Address        =retroconnect.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[RetroDigital BBS]
+        Address        =rdnetbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retrogaming Activities]
+        Address        =react-bbs.nikoh.it
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retrograde BBS]
+        Address        =rtg.dyndns.biz
+        Port           =6428
+        ConnectionType =Telnet
+        NoStatus       =true
+[Retrograde II BBS]
+        Address        =cib.dyndns.org
+        Port           =6404
+        ConnectionType =Telnet
+        NoStatus       =true
+[RetroLair BBS]
+        Address        =retrolair.amigaretro.net
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[RetroSwim BBS]
+        Address        =ezycom.retroswim.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Revenant BBS]
+        Address        =revenantbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Reverse Polarity]
+        Address        =revpol.lovelybits.org
+        Port           =1337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Revertive Pulse]
+        Address        =revertivepulse.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ricks BBS]
+        Address        =ricksbbs.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Rise N' Shine]
+        Address        =rns.risenshinebbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[RMSBBS]
+        Address        =187.61.237.55
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Rolling BBS]
+        Address        =rollingbbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Roon's BBS]
+        Address        =bbs.roonsbbs.hu
+        Port           =1212
+        ConnectionType =Telnet
+        NoStatus       =true
+[RougeNet BBS]
+        Address        =bbs.roguenet.work
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Rougue BBS (Chinese)]
+        Address        =35.201.128.35
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Roysdon.net TWGS]
+        Address        =tw2002.roysdon.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Rusty Mailbox]
+        Address        =trmb.ca
+        Port           =2030
+        ConnectionType =Telnet
+        NoStatus       =true
+[S.W.A.T.S. BBS]
+        Address        =swatsbbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sanctuary BBS]
+        Address        =sanctuary.zapto.org
+        Port           =1541
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sanctum II BBS (1)]
+        Address        =sanctumbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sanctum II BBS (2)]
+        Address        =sanctumbbs.com
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sandnes BBS]
+        Address        =stokmarknes.org
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sands of Time]
+        Address        =rayyeargin.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Santronics R&D Beta Site]
+        Address        =update.winserver.com
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Santronics Software]
+        Address        =online.winserver.com
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Satellite4]
+        Address        =satellite4.dynu.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Saturn 5]
+        Address        =bbs.saturn5bbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[SBB Systems]
+        Address        =bbs.sbbsystems.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[SBDS]
+        Address        =bbs.sbdsdev.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[ScanNet BBS]
+        Address        =scannetbbs.myddns.me
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Scene List (1)]
+        Address        =scenelist.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Scene List (2)]
+        Address        =ftp.scenelist.org
+        Port           =4000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Scratched Reality]
+        Address        =reality.throwbackbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[SD2IEC Test BBS]
+        Address        =cib.dyndns.org
+        Port           =6403
+        ConnectionType =Telnet
+        NoStatus       =true
+[SDF-1 BBS]
+        Address        =bbs.sdf1.net
+        Port           =5023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sea Breeze Gaming Network (TWGS)]
+        Address        =seabreeze.servegame.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sea Breeze Gaming Network (Worldgroup)]
+        Address        =seabreeze.servegame.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Second Reality Telnet]
+        Address        =20forbeers.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sector 697]
+        Address        =73.101.88.26
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Shadow BBS]
+        Address        =shadowbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Shadowland BBS]
+        Address        =shadowlandbbs.eu
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[ShadoWorks BBS]
+        Address        =bbs.shadoworks.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Shadowscope]
+        Address        =shadowscope.noip.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Shift-Bits BBS]
+        Address        =bbs.shift-bits.com
+        Port           =2000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Shipwrecks & Shibboleths]
+        Address        =shibboleths.org
+        Port           =800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Shurato's Heavenly Sphere]
+        Address        =shsbbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sidir's BBS]
+        Address        =www.sirdir.ch
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Silent Node BBS]
+        Address        =silentnode.ddns.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Silfen Path BBS]
+        Address        =bbs.silfenpath.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[SiliconUnderground]
+        Address        =siliconu.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Silvermere]
+        Address        =silvermerebbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sim Lives]
+        Address        =simlives.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sinclair Retro BBS]
+        Address        =retrobbs.sinclair.homepc.it
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sinner's Heaven]
+        Address        =207.246.74.70
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sinusoid]
+        Address        =188.61.246.69
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Skara Brea]
+        Address        =80.7.90.17
+        Port           =31337
+        ConnectionType =Telnet
+        NoStatus       =true
+[Skynet Access Node]
+        Address        =ligand.su
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Slackers BBS]
+        Address        =slackers.ovh
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Slime City BBS]
+        Address        =bbs.retrohack.se
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Slimelite BBS]
+        Address        =slimelite.wiredeyes.net
+        Port           =6023
+        ConnectionType =Telnet
+        NoStatus       =true
+[SlipStream BBS]
+        Address        =slipstreambbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Slumberland]
+        Address        =bbs.slumberland.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sneezless' BBS]
+        Address        =bbs.sneezless.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Snobsoft BBS]
+        Address        =snobsoft.de
+        Port           =6401
+        ConnectionType =Telnet
+        NoStatus       =true
+[Soft Solutions]
+        Address        =bbs.softsolutions.net.br
+        Port           =2023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Solarflow BBS]
+        Address        =solarflow.dynu.net
+        Port           =2300
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sotano MSX BBS]
+        Address        =sotanomsxbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sounds of Silence BBS]
+        Address        =sos-bbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[South Central]
+        Address        =southcentral.se
+        Port           =1023
+        ConnectionType =Telnet
+        NoStatus       =true
+[SouthEast Star]
+        Address        =sestar.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Southern Amis]
+        Address        =southernamis.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Spaghetti Hut]
+        Address        =spaghettihut.amigaretro.net
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Spectrum Next BBS]
+        Address        =bbs.zxnext.uk
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Spectrum Syntax]
+        Address        =tactic.emindtek.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Splatter Haus]
+        Address        =splatter.haus
+        Port           =666
+        ConnectionType =Telnet
+        NoStatus       =true
+[Squared Circle BBS]
+        Address        =45.79.93.198
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Star Collision BBS]
+        Address        =scbbs.nsupdate.info
+        Port           =61023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Star Flight BBS]
+        Address        =stateoftheark.ca
+        Port           =1990
+        ConnectionType =Telnet
+        NoStatus       =true
+[Star Killer's TWGS]
+        Address        =sk-twgs.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Star Mansion Returns]
+        Address        =viewneye.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Starbase 11 BBS]
+        Address        =bbs.starbase11.de
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Starbase 21]
+        Address        =bbs.starbase21.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Starship Junkyard]
+        Address        =bbs.starshipjunkyard.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Starship Junkyard (Mystic)]
+        Address        =bbs.starshipjunkyard.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Steven's Hive BBS]
+        Address        =stevensbbs.stevenshive.xyz
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Storm BBS]
+        Address        =telnet.stormbbs.com 
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Stormgate BBS]
+        Address        =stormgate.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Strange Planet BBS]
+        Address        =strangeplanet.org
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Street Corner BBS]
+        Address        =streetcorner.ddns.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Strip It To Ride]
+        Address        =stripittoride.club
+        Port           =9000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Subcarrier BBS]
+        Address        =subcarrier.ignorelist.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Subhuman]
+        Address        =subhuman.ddns.net
+        Port           =1338
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sunset City]
+        Address        =178.105.20.174
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Super Dimension Fortress (SDF-1)]
+        Address        =sdf.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Surf Shop BBS (1)]
+        Address        =ssbbs.ddns.net
+        Port           =6510
+        ConnectionType =Telnet
+        NoStatus       =true
+[Surf Shop BBS (2)]
+        Address        =ssbbs.ddns.net
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sursum Corda TWGS]
+        Address        =sursum-corda.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sursum Corda! BBS]
+        Address        =sursum-corda.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Swap BBS]
+        Address        =dose.0wnz.at
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[SWATS BBS]
+        Address        =swatsbbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Swedish User Group Of Amiga]
+        Address        =suga.se
+        Port           =42512
+        ConnectionType =Telnet
+        NoStatus       =true
+[SWIBBS]
+        Address        =swibbs.swiowa.tech
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Swifty BBS]
+        Address        =bbs.swiftycode.ca
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[SwissIRC BBS]
+        Address        =bbs.swissirc.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Swords Of Chaos Forever BBS]
+        Address        =bbs.soc4ever.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Synaptic Recluse BBS]
+        Address        =75.164.252.57
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[SynchroGeek]
+        Address        =home.echristopherson.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Synchronix]
+        Address        =nix.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Synerchat]
+        Address        =synerchat.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Sysop Solaris Dot Com (Menu)]
+        Address        =sysopsolaris.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[System One BBS]
+        Address        =cib.dyndns.org
+        Port           =6491
+        ConnectionType =Telnet
+        NoStatus       =true
+[Taco Pronto]
+        Address        =tacopronto.bbs.io
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tails1154 BBS]
+        Address        =bbs.tails1154.com
+        Port           =9998
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tandem Labs BBS]
+        Address        =tandemlabs.jp
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[TARDIS BBS]
+        Address        =bbs.cortex-media.info
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tartarus BBS]
+        Address        =bbs.martincanto.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tassie Bob BBS]
+        Address        =bbs.tassiebob.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Techrono BBS]
+        Address        =techrono.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Techware]
+        Address        =bbs.techware2k.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[TelBox]
+        Address        =telbox.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Telehack]
+        Address        =telehack.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Telephreak BBS]
+        Address        =bbs.telephreak.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Teletype BBS]
+        Address        =teletypegames.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[TelnetBible.com]
+        Address        =telnetbible.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tempest Fury BBS]
+        Address        =tempestfury.d2g.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Terra Brasilis]
+        Address        =tbrasilis.ddns.net
+        Port           =23000
+        ConnectionType =Telnet
+        NoStatus       =true
+[The Cellar BBS]
+        Address        =thecell.ar
+        Port           =1040
+        ConnectionType =Telnet
+        NoStatus       =true
+[Theoretically BBS]
+        Address        =97.238.247.81
+        Port           =60723
+        ConnectionType =Telnet
+        NoStatus       =true
+[Third Age TWGS]
+        Address        =3rdagetwgs.freeddns.org
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[This Old Cabin (English)]
+        Address        =bbs.thisoldcabin.net
+        Port           =6464
+        ConnectionType =Telnet
+        NoStatus       =true
+[This Old Cabin (Swedish)]
+        Address        =bbs.thisoldcabin.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Three Blind Mice]
+        Address        =threeblindmice.synchronetbbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Throwback BBS]
+        Address        =bbs.throwbackbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Thunder BBS]
+        Address        =149.56.47.118
+        Port           =1023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Thunder Storm BBS]
+        Address        =thunder-storm.ca
+        Port           =10023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Thunder Storm TWGS]
+        Address        =thunder-storm.ca
+        Port           =52002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Thunder-Line BBS]
+        Address        =thunder.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tigernet BBS]
+        Address        =tigernet.dewindt.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Timbernet BBS]
+        Address        =bbs.timbernetbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Time Air BBS]
+        Address        =clients.renebates.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Time Traveler]
+        Address        =timetraveler.redirectme.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Time Warp BBS]
+        Address        =twb.wrgnbr.com
+        Port           =6896
+        ConnectionType =Telnet
+        NoStatus       =true
+[Time Warp of Future]
+        Address        =time.synchro.net
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Timelord BBS]
+        Address        =teehill.adirondackpc.com
+        Port           =2020
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tingtao (Chinese)]
+        Address        =bbs.tingtao.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Titantic BBS Telnet, The]
+        Address        =ttb.rgbbs.info
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tobys Pink BBS]
+        Address        =tluhtmntkwexale3.myfritz.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tomato Place]
+        Address        =bbs.tomato.place
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[TOMBBS]
+        Address        =bbs4eva.thomasfederico.dev
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tomcat BBS]
+        Address        =tomcatbbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Too Lazy BBS]
+        Address        =toolazy.synchro.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tool Shed]
+        Address        =toolshed.synchro.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tower of Rassilon]
+        Address        =bbs.towerofrassilon.net
+        Port           =6800
+        ConnectionType =Telnet
+        NoStatus       =true
+[Toxic Laboratory BBS]
+        Address        =toxicbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[TQPS]
+        Address        =tqps.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Trade Wars Academy TWGS]
+        Address        =tradewarsacademy.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Transfer Interruped BBS]
+        Address        =news.belchi.org
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[TrapDoor BBS]
+        Address        =trapdoor.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Trashbyte Research]
+        Address        =research.trashbyte.com
+        Port           =8888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Triangles Mafia]
+        Address        =bbs.trianglesmafia.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Tsinghua Univ. (Fengqiao Stn.)]
+        Address        =bbs.cs.nthu.edu.tw
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[TuxedoCat Lounge]
+        Address        =bbs.tuxedocatbbs.com
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[TW Lounge BBS]
+        Address        =bbs.twlounge.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Twilight BBS]
+        Address        =129.151.218.124
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Twilight Zone]
+        Address        =tzone.nxly.org
+        Port           =5000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Twilightnode]
+        Address        =twilightnode.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Twist of Shadows]
+        Address        =twistofshadows.tel
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Twixed BBS]
+        Address        =twixed.net
+        Port           =62323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Two Girl BBS]
+        Address        =bbs.2girl.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Two Mice (Chinese)]
+        Address        =bbs.twomice.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Type-42 BBS]
+        Address        =71.194.5.210
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Ultimate World Online BBS]
+        Address        =24.3.35.148
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Uncensored!]
+        Address        =uncensored.citadel.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Undercurrents BBS]
+        Address        =undercurrents.io
+        Port           =8088
+        ConnectionType =Telnet
+        NoStatus       =true
+[Underground BBS, The]
+        Address        =www.theunderground.us
+        Port           =10023
+        ConnectionType =Telnet
+        NoStatus       =true
+[Undermine BBS]
+        Address        =bbs.undermine.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Undernet BBS]
+        Address        =undernet.uy
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Unicyber BBS]
+        Address        =bbs.unicyber.co.uk
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Unix-Bit BBS]
+        Address        =x-bit.org
+        Port           =1336
+        ConnectionType =Telnet
+        NoStatus       =true
+[Unleashed BBS]
+        Address        =www.unleashedinet.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[UORealms BBS]
+        Address        =bbs.uorealms.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[US 99 BBS]
+        Address        =bbs.quinnnet.org
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[UserClub BBS]
+        Address        =userclub-bbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[USS Excelsior BBS]
+        Address        =excelsiorbbs.ddns.net
+        Port           =2000
+        ConnectionType =Telnet
+        NoStatus       =true
+[Util's Retro BBS]
+        Address        =retro.setsuid.net
+        Port           =8221
+        ConnectionType =Telnet
+        NoStatus       =true
+[Uzi Suicide]
+        Address        =uzisuicide.servebbs.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[V01d C1ph3r]
+        Address        =bbs.canerduh.com
+        Port           =23056
+        ConnectionType =Telnet
+        NoStatus       =true
+[Vague BBS]
+        Address        =vague.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Valley BBS (2)]
+        Address        =valley64.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Vault BBS]
+        Address        =thevaultbbs.ddns.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Veleno BBS]
+        Address        =velenobbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Verify-Nebula]
+        Address        =verify-nebula.kicks-ass.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Vertrauen]
+        Address        =vert.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Video Game Nirvana]
+        Address        =bbs.videogamenirvana.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Violeti BBS]
+        Address        =violetyggdrasil.live
+        Port           =1144
+        ConnectionType =Telnet
+        NoStatus       =true
+[Viper BBS, The]
+        Address        =theviperbbs.ddnsfree.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Viper's Pit TWGS]
+        Address        =sk-twgs.com
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Virtual Cove BBS]
+        Address        =vcovbbs.synchro.net
+        Port           =6818
+        ConnectionType =Telnet
+        NoStatus       =true
+[VK7HDM's BBS]
+        Address        =workstation.ddmcomputers.com.au
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[VOID BBS]
+        Address        =voidbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Vortex BBS (1)]
+        Address        =vortexbbs.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Vortex BBS (2)]
+        Address        =vortex.redirectme.net
+        Port           =3777
+        ConnectionType =Telnet
+        NoStatus       =true
+[WABAC Machine BBS]
+        Address        =wabac.ccsnet.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[War Ensemble BBS]
+        Address        =warensemble.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wastelands BBS]
+        Address        =wastelands-bbs.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wastelands BBS II]
+        Address        =wastelands-bbs.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Weather Station BBS]
+        Address        =bbs.weather-station.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Weather Viewdata]
+        Address        =weather.viewdata.no
+        Port           =16651
+        ConnectionType =Telnet
+        NoStatus       =true
+[Weed Net]
+        Address        =weednet.synchronetbbs.org
+        Port           =513
+        ConnectionType =Telnet
+        NoStatus       =true
+[Westland BBS]
+        Address        =bbs.korenblom.nl
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Westwood BBS]
+        Address        =westwoodbbs.net
+        Port           =64738
+        ConnectionType =Telnet
+        NoStatus       =true
+[Whisky Lover's Amateur Radio BBS]
+        Address        =wd1cks.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Who Dares Wins Amiga BBS]
+        Address        =whodareswinsbbs.uk
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wicked Garden BBS]
+        Address        =wgbbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wildcat Demo Server]
+        Address        =demo.winserver.com
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wildcat's Castle BBS]
+        Address        =bbs.wccastle.net
+        Port           =2424
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wildcat's Castle BBS (2)]
+        Address        =bbs.wccastle.net
+        Port           =2425
+        ConnectionType =Telnet
+        NoStatus       =true
+[Willamette Apple Connection (WAC) BBS]
+        Address        =wacbbs.ddns.net
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[Willow Creek BBS]
+        Address        =willowcreekbbs.dynu.net
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wintermute BBS]
+        Address        =wintermutebbs.ddns.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wizard's Castle]
+        Address        =wccastle.synchro.net
+        Port           =24
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wizard's Rainbow]
+        Address        =wizardsrainbow.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wizzy BBS]
+        Address        =wizzybbs.win
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wolf's Lair]
+        Address        =bbs.wolfslair.dns2go.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[WORD BBS]
+        Address        =wordbbs.hopto.org
+        Port           =64128
+        ConnectionType =Telnet
+        NoStatus       =true
+[Worlds Apart (TWGS)]
+        Address        =tw.worldsapart.net
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wormhole II BBS]
+        Address        =wh2bbs.us
+        Port           =2321
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wreck Hall]
+        Address        =bbs.wreckhall.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wretched Beagle BBS]
+        Address        =bbs.wretchedbeagle.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wrong Number ][ BBS]
+        Address        =wn2.wrgnbr.com
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wrong Number ][ BBS Retro 1993!!]
+        Address        =wn6.wrgnbr.com
+        Port           =6411
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wrong Number ][ V2.0]
+        Address        =cib.dyndns.org
+        Port           =6405
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wrong Number ]I[ BBS]
+        Address        =wn3.wrgnbr.com
+        Port           =6400
+        ConnectionType =Telnet
+        NoStatus       =true
+[Wrong Number IV BBS]
+        Address        =wn4.wrgnbr.com
+        Port           =3000
+        ConnectionType =Telnet
+        NoStatus       =true
+[X-Bit BBS]
+        Address        =x-bit.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[X/84 BBS]
+        Address        =1984.ws
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[X65.zone]
+        Address        =area51.osiedlowa.org.pl
+        Port           =18888
+        ConnectionType =Telnet
+        NoStatus       =true
+[Xibalba]
+        Address        =xibalba.l33t.codes
+        Port           =44510
+        ConnectionType =Telnet
+        NoStatus       =true
+[Yak Station BBS]
+        Address        =bbs.mycrowd.ca
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Z80]
+        Address        =bbs.probosci.de
+        Port           =3339
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zelch BBS]
+        Address        =coffeemud.net
+        Port           =6502
+        ConnectionType =Telnet
+        NoStatus       =true
+[ZenBBS]
+        Address        =zen.kawasu.wtf
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zenolab]
+        Address        =zenolab.synchro.net
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[ZeroShock BBS]
+        Address        =zeroshock.us
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zeus BBS]
+        Address        =192.243.111.121
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zombie Zone]
+        Address        =hcow.dynu.net
+        Port           =1923
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zone BBS]
+        Address        =zonebbs.net
+        Port           =2323
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zoombrau]
+        Address        =zoombrau.com
+        Port           =9223
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zot TWGS]
+        Address        =tw2002.zot.org
+        Port           =2002
+        ConnectionType =Telnet
+        NoStatus       =true
+[Zruspa's BBS]
+        Address        =bbs.zruspas.org
+        Port           =23
+        ConnectionType =Telnet
+        NoStatus       =true
+  
+[20 For Beers BBS (SSH)]
+        Address        =20forbeers.com
+        Port           =1338
+        ConnectionType =SSH
+        NoStatus       =true
+[4 Wheel Ham BBS (SSH)]
+        Address        =bbs.4wheelham.com
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[A-Net Online (Mystic) (SSH)]
+        Address        =mystic-anet.online
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[A-Net Online (Synchronet) (SSH)]
+        Address        =a-net.online
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[A-Net Online ANetBBS (SSH)]
+        Address        =bbs.a-net.fyi
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Absinthe BBS (SSH)]
+        Address        =absinthebbs.net
+        Port           =1941
+        ConnectionType =SSH
+        NoStatus       =true
+[After Hours BBS (SSH)]
+        Address        =ah-bbs.com
+        Port           =2220
+        ConnectionType =SSH
+        NoStatus       =true
+[Agency BBS (SSH)]
+        Address        =agency.bbs.nz
+        Port           =2024
+        ConnectionType =SSH
+        NoStatus       =true
+[Air & Wave BBS (SSH)]
+        Address        =bbs.airandwave.net
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Al's Geek Lab BBS (SSH)]
+        Address        =bbs.alsgeeklab.com
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Archaic Binary (SSH)]
+        Address        =bbs.archaicbinary.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[ARIA CL (SSH)]
+        Address        =ariabbs.com
+        Port           =1991
+        ConnectionType =SSH
+        NoStatus       =true
+[Atavachron BBS (SSH)]
+        Address        =atavachronbbs.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Back to the Future (SSH)]
+        Address        =bttfbbs.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Barbaria (SSH) (SSH)]
+        Address        =barbaria.norbus.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[BBS Gamer (SSH)]
+        Address        =bbsgamer.ddns.net
+        Port           =2200
+        ConnectionType =SSH
+        NoStatus       =true
+[Big Time BBS (SSH)]
+        Address        =bigtimebbs.net
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Bitwoods RBBS-PC (SSH)]
+        Address        =bitwoods.duckdns.org
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Blood Stone (SSH)]
+        Address        =wwiv.bsbbs.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[BodaX BBS (SSH)]
+        Address        =bbs.beardy.se
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Bottomless Abyss BBS (SSH)]
+        Address        =bbs.bottomlessabyss.net
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Brain Storm BBS (SSH) (SSH)]
+        Address        =bbs:bbs@bsbbs.com.br
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[C3BBS (SSH)]
+        Address        =c3bbs.retronetworking.org
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Capitol Shrill BBS (SSH)]
+        Address        =capitolshrill.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Chatter BBS (SSH)]
+        Address        =chatter.pw
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Constructive Chaos BBS (SSH)]
+        Address        =conchaos.synchro.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Digital Distortion (SSH)]
+        Address        =bbs.digitaldistortionbbs.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Distortion (SSH)]
+        Address        =d1st.org
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Down-Lo BBS (SSH)]
+        Address        =bbs.winzlo.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Dreamland BBS (SSH)]
+        Address        =bbs.dreamlandbbs.org
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Dungeon BBS (1) (SSH)]
+        Address        =dungeon.synchro.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[End Of The Line BBS (SSH)]
+        Address        =endofthelinebbs.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[FlipperZero BBS (SSH)]
+        Address        =bbs.gglab.cloud
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Forze BBS (SSH)]
+        Address        =bbs.opicron.eu
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Frontier BBS (SSH)]
+        Address        =frontierbbs.co.uk
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Funtopia BBS (SSH)]
+        Address        =funtopia.synchro.net
+        Port           =3022
+        ConnectionType =SSH
+        NoStatus       =true
+[Grinches Realm, The (SSH)]
+        Address        =tgr.freeddns.org
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Heights BBS (SSH)]
+        Address        =heights@heightsbbs.heightspc.net
+        Port           =6822
+        ConnectionType =SSH
+        NoStatus       =true
+[HeXeD  (OBV/2 HXD HQ) (SSH)]
+        Address        =hexedbbs.com
+        Port           =31337
+        ConnectionType =SSH
+        NoStatus       =true
+[Hobby Space (SSH)]
+        Address        =hobbyspc.synchro.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[HyNET BBS (SSH)]
+        Address        =bbs.hyena.network
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Ice Castle BBS (SSH)]
+        Address        =69.178.59.98
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Inconsistency BBS (SSH)]
+        Address        =bbs.jsbackus.com
+        Port           =2322
+        ConnectionType =SSH
+        NoStatus       =true
+[Jersey Jam BBS (SSH)]
+        Address        =JerseyJam.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Jupiter (SSH)]
+        Address        =jupiter.bbs.io
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[KD3net (SSH)]
+        Address        =bbs.kd3.us
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Last Telegraph Office (SSH)]
+        Address        =bbs.acornabbey.us
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Lord Jord's Board BBS (SSH)]
+        Address        =bbs.lordjord.xyz
+        Port           =8889
+        ConnectionType =SSH
+        NoStatus       =true
+[Lunatics Unleashed BBS (SSH)]
+        Address        =lunaticsunleashed.ddns.net
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Magnum BBS (SSH)]
+        Address        =magnumbbs.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Mars Hotel BBS (SSH) (SSH)]
+        Address        =mars.ee.msstate.edu.pl
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Mega BBS Public BBS System (SSH)]
+        Address        =themegabbs.ddns.net
+        Port           =6401
+        ConnectionType =SSH
+        NoStatus       =true
+[Midnight Lounge (SSH)]
+        Address        =midnightlounge.online
+        Port           =2022
+        ConnectionType =SSH
+        NoStatus       =true
+[Mind's Eye BBS (SSH)]
+        Address        =themindseyebbs.com
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Miskatonic BBS (SSH)]
+        Address        =timrouter.dns.army
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Monterey BBS (SSH)]
+        Address        =montereybbs.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Muinet (SSH)]
+        Address        =muinet.com
+        Port           =2233
+        ConnectionType =SSH
+        NoStatus       =true
+[Mutiny BBS (1) (SSH)]
+        Address        =mutinybbs.com
+        Port           =2232
+        ConnectionType =SSH
+        NoStatus       =true
+[Never Never Land BBS (SSH)]
+        Address        =neverneverlandbbs.com
+        Port           =1322
+        ConnectionType =SSH
+        NoStatus       =true
+[Noverdu BBS (SSH)]
+        Address        =noverdu.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Outwest BBS (SSH)]
+        Address        =outwestbbs.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Phoenix BBS (1) (SSH)]
+        Address        =phoenix.bnbbbs.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[PhreakNet (SSH)]
+        Address        =bbs.phreaknet.org
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Quantum Wormhole, The (SSH)]
+        Address        =bbs.erb.pw
+        Port           =45022
+        ConnectionType =SSH
+        NoStatus       =true
+[Ralser Lab BBS & BBSradio (SSH)]
+        Address        =euklid.ddns.net
+        Port           =5746
+        ConnectionType =SSH
+        NoStatus       =true
+[Revenant BBS (SSH)]
+        Address        =revenantbbs.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Shurato's Heavenly Sphere (SSH)]
+        Address        =shsbbs.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Silfen Path BBS (SSH)]
+        Address        =bbs.silfenpath.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Slackers BBS (SSH)]
+        Address        =slackers.ovh
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[Slimelite BBS (SSH)]
+        Address        =bbs@slimelite.wiredeyes.net
+        Port           =6022
+        ConnectionType =SSH
+        NoStatus       =true
+[Star Collision BBS (SSH)]
+        Address        =scbbs.nsupdate.info
+        Port           =61022
+        ConnectionType =SSH
+        NoStatus       =true
+[Swifty BBS (SSH)]
+        Address        =bbs.swiftycode.ca
+        Port           =77
+        ConnectionType =SSH
+        NoStatus       =true
+[Taco Pronto (SSH)]
+        Address        =tacopronto.bbs.io
+        Port           =2022
+        ConnectionType =SSH
+        NoStatus       =true
+[Thunder-Line BBS (SSH)]
+        Address        =thunder.synchro.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Too Lazy BBS (SSH)]
+        Address        =toolazy.synchro.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[TW Lounge BBS (SSH)]
+        Address        =bbs.twlounge.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Undercurrents BBS (SSH)]
+        Address        =8086
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Underground BBS, The (SSH)]
+        Address        =www.theunderground.us
+        Port           =7771
+        ConnectionType =SSH
+        NoStatus       =true
+[Vague BBS (SSH)]
+        Address        =vague.ddns.net
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[War Ensemble BBS (SSH)]
+        Address        =warensemble.com
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Westland BBS (SSH)]
+        Address        =bbs.korenblom.nl
+        Port           =22
+        ConnectionType =SSH
+        NoStatus       =true
+[Wintermute BBS (SSH)]
+        Address        =new@wintermutebbs.ddns.net
+        Port           =2222
+        ConnectionType =SSH
+        NoStatus       =true
+[X-Bit BBS (SSH)]
+        Address        =x-bit.org
+        Port           =22222
+        ConnectionType =SSH
+        NoStatus       =true
+[Xibalba (SSH)]
+        Address        =xibalba.l33t.codes
+        Port           =44511
+        ConnectionType =SSH
+        NoStatus       =true

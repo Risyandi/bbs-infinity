@@ -1,0 +1,715 @@
+                          The Telnet BBS Guide's
+                      US & Canada Dial-Up BBS Guide
+                              November 2026
+                --------------------------------------------
+                    Copyright by the Telnet BBS Guide
+
+                  Web: https://www.telnetbbsguide.com
+                E-mail: info at telnetbbsguide dot com
+
+                           THIS IS A FREE LIST
+            PLEASE DISTRIBUTE THIS LIST EVERYWHERE YOU SEE FIT!
+
+===========================================================================
+WHERE TO FIND THE BBS CORNER Dial-Up BBS GUIDE:
+
+WEB: https://www.telnetbbguide.com
+
+BBS: Diamond Mine Online BBS
+Web:    http://www.dmine.com
+Telnet: sbbs.dmine.net:24
+
+EMAIL: info at telnetbbsguide dot com
+
+NOTE:
+
+All Dial-Up BBS system listed are checked and verified
+every 30 days. If a BBS is down for more than 30 days after that,
+it will be removed from the list.
+
+============================================================================
+   
+--------------------------------------------------------------------------
+
+   A-NET ONLINE ANETBBS
+   Last Updated: April 22, 2026 
+
+   Telnet: bbs.a-net.fyi:2233
+      WEB: bbs.a-net.fyi
+    Email: 
+ Location: Woodstock, GA, USA
+  Dial-Up: 404-282-0600
+ Software: ANetBBS             Total Nodes: 20    Login: New User
+
+ANetBBS is a modern reimagining of a 1990s bulletin board system.
+Web-modern in the parts that should be (HTTPS, real-time chat, mobile
+layout, user UI, admin UI), and old-school in the parts that should be
+(telnet/SSH/rlogin access,
+ANSI art, FidoNet echomail, door games, &amp; much more) 🖥️
+
+Doom and Duke Nukem playable via web access
+
+&nbsp;
+
+
+--------------------------------------------------------------------------
+
+   ABSOLUTE OLDSCHOOL BBS
+   Last Updated: September 3, 2026 
+
+   Telnet: 
+      WEB: 
+    Email: 
+ Location: North Palm Beach, FL, USA
+  Dial-Up: 561-899-6663
+ Software: Synchronet          Total Nodes: 1     Login: 
+
+📟 ABSOLUTE OLDSCHOOL BBS 📟
+
+🚨 THE INTERNET WAS MORE FUN BEFORE IT NEEDED AN APP! 🚨
+
+Step back into the good old days of dial-up BBSing — where the modem
+screams, ANSI art rules, and logging on actually feels like an adventure!
+
+🔥 Absolute Oldschool BBS brings the classic BBS experience into 2026
+with doors, games, files, message boards, ANSI graphics, online chat, and
+plenty of old-school surprises.
+
+🎮 Play the games.
+💬 Meet other retro enthusiasts.
+📁 Browse the files.
+🖥️ Explore the menus.
+📡 Hear that modem connect and remember what the early online world was
+all about!
+
+No algorithms. No influencers. No endless scrolling. Just you, your modem,
+and a BBS waiting to be explored.
+
+☎️ DIAL IN. LOG ON. GET OLD SCHOOL.
+
+Absolute Oldschool BBS — Keeping the BBS spirit alive in 2026!
+--------------------------------------------------------------------------
+
+   BASEMENT BBS
+   Last Updated: July 4, 2017 
+
+   Telnet: basementbbs.ddns.net:9000
+      WEB: basementbbs.ddns.net:7000/
+    Email: 
+ Location: Portland, OR, USA
+  Dial-Up: 503-245-5416
+ Software: BBS Express Pro     Total Nodes: 1     Login: 
+
+The Basement BBS was originally online from 1986 - 1998. The version that
+you can now telnet to was pieced together with backup floppy disks from
+1990-1993. The BBS includes restored messages/message bases from 1990-1993,
+some restored file sections, 21 online games, and lots of customization.
+For best results, log in with an Atari 8-bit or a telnet client that
+supports ATASCII (Atari Mode). One such client is Syncterm. Syncterm is
+available for Windows, Linux, Mac OS/X, etc. You can download Syncterm
+here.
+
+The Basement's telnet address is: basementbbs.ddns.net port: 9000.
+
+If you rather not use a telnet client, then you can log in using a web
+client available at: www.sfhqbbs.org/telnet-basement.php
+
+Note: The web client below does not work with The Basement. You  need to
+use the aforementioned web client.
+
+Update: Our web page is now available
+at http://basementbbs.ddns.net:7000/.
+--------------------------------------------------------------------------
+
+   BORDERLINE BBS
+   Last Updated: March 13, 2014 
+
+   Telnet: borderlinebbs.dyndns.org:6400
+      WEB: borderlinebbs.dyndns.org
+    Email: 
+ Location: Hemet, CA, USA
+  Dial-Up: 951-652-1690
+ Software: All American        Total Nodes: 1     Login: Press Return/Enter
+
+Borderline BBS was brought online in January 2014 as a dial-up only BBS.
+Telnet-accessibility has been added, making it the first BBS running on a
+C64 with a "hybrid setup" allowing both dial-up and Telnet calls. Running
+on AA BBS v11.6b on a Commodore 64c with 7 floppy drives. This is a truly
+authentic Commodore bulletin board system from the late 80s!
+--------------------------------------------------------------------------
+
+   C64 PUB
+   Last Updated: August 1, 2025 
+
+   Telnet: bbs.c64.pub
+      WEB: 
+    Email: 
+ Location: Guntersville, AL, USA
+  Dial-Up: 929-643-1173
+ Software: Synchronet          Total Nodes:       Login: NEW
+
+
+--------------------------------------------------------------------------
+
+   COTTONWOOD BBS
+   Last Updated: March 21, 2016 
+
+   Telnet: cottonwoodbbs.dyndns.org:6502
+      WEB: http://cottonwoodbbs.dyndns.org
+    Email: 
+ Location: Hemet, CA, USA
+  Dial-Up: 951-652-1690 
+ Software: Color 64            Total Nodes: 1     Login: 
+
+Cottonwood BBS is running on a Commodore 64 computer with a 4 GB hard drive
+at 2400 baud. Message boards, file transfers, online games, and more!
+--------------------------------------------------------------------------
+
+   DARK REALMS
+   Last Updated: October 30, 2014 
+
+   Telnet: bbs.darkrealms.ca
+      WEB: www.darkrealms.ca
+    Email: 
+ Location: Toronto, ON, Canada
+  Dial-Up: 647-847-2083
+ Software: Renegade            Total Nodes: 4     Login: NEW
+
+Since 1994, Darkrealms has served as an on-line roleplaying community for
+the Greater Toronto Area and is one of the worlds largest Renegade BBS's
+still remaining. LORD, TradeWars 2002, Usurper, and more. Full Fidonet
+backbone and thousands of Usenet groups on-line, as well as Internet Email.
+--------------------------------------------------------------------------
+
+   DIAMOND MINE ONLINE (SYNCHRONET)
+   Last Updated: March 10, 2012 
+
+   Telnet: sbbs.dmine.net:24
+      WEB: www.dmine.com
+    Email: 
+ Location: Fredericksburg, VA, USA
+  Dial-Up: 540-369-2900 / 833-473-5400
+ Software: Synchronet          Total Nodes: 10    Login: NEW
+
+We are the home of The BBS Corner and The Telnet BBS Guide!The Diamond Mine
+Online has been providing the best in online services since 1993. We have a
+very large number of active message forums (local, Fidonet, FSXNet, and
+DOVE-Net), TONS of shareware files including programs, games and utilities
+for Windows, DOS and OS/2. We also have a VERY large MIDI music file
+collection. We also have TONS of BBS support files for Synchronet, Virtual
+BBS/Virtual Advanced BBS, WWIV BBS and many MANY more! Stop by today and
+see why we are one of the leaders in the online entertainment business!
+Suggestions for new features are welcome! Our backup telnet address is
+dmine.ddns.net:24.
+
+New for 2022: We're back on dial-up! Call us at (540) 369-2900, or our
+BRAND NEW TOLL FREE line at (833) 473-5400 (US only)
+
+Also check out our new WWIV companion BBS. Going back to the original
+Diamond Mine BBS from 1993. Visit wwiv.dmine.net:2323
+--------------------------------------------------------------------------
+
+   DIAMOND MINE ONLINE (WWIV)
+   Last Updated: March 9, 2021 
+
+   Telnet: wwiv.dmine.net:2323
+      WEB: 
+    Email: 
+ Location: Fredericksburg, VA, USA
+  Dial-Up: 540-369-2900 / 833-473-5400
+ Software: WWIV                Total Nodes:       Login: NEW
+
+The old WWIV version of the Diamond Mine Online is back! This is based upon
+the original Diamond Mine BBS from 1993. A brand new BBS, but done in the
+old school way.
+
+This is the companion BBS to the Synchronet based Diamond Mine Online
+that's been in operation since 2000. (And before that as VBBS and Virtual
+Advanced.)
+
+New for 2022: We're back on dial-up! Call us at (540) 369-2900, or our
+BRAND NEW TOLL FREE line at (833) 473-5400 (US only)
+
+&nbsp;
+--------------------------------------------------------------------------
+
+   DIGITAL DISTORTION
+   Last Updated: April 6, 2009 
+
+   Telnet: bbs.digitaldistortionbbs.com
+      WEB: www.digitaldistortionbbs.com
+    Email: 
+ Location: Beaverton, OR, USA
+  Dial-Up: 971-910-4722
+ Software: Synchronet          Total Nodes: 12    Login: NEW
+
+This BBS originally ran from 1994-2000 as a hobby for fun.  This is a
+customized BBS that features games (Legend of the Red Dragon, TW2002, Land
+of Devastation, and others), files (many 1990s and older BBS-related files
+as well as some new files), message boards (DOVE-Net, FSXNet FidoNet, and
+others).
+--------------------------------------------------------------------------
+
+   EMPIRE OF THE DRAGON BBS
+   Last Updated: July 7, 2008 
+
+   Telnet: bbs.eotd.com
+      WEB: 
+    Email: 
+ Location: Evergreen, CO, USA
+  Dial-Up: 303-679-0161
+ Software: Worldgroup          Total Nodes: 30    Login: NEW
+
+Online since 1992, and still dialup (56k!) as well as telnet. EOTD BBS has
+been a big part of the 303 BBS scene for over 15 years. Worldgroup with
+Worldlink, forums, retro file libraries, and door games such as LORD and
+TW2002.
+--------------------------------------------------------------------------
+
+   END OF THE LINE BBS
+   Last Updated: October 24, 2017 
+
+   Telnet: endofthelinebbs.com
+      WEB: www.endofthelinebbs.com
+    Email: 
+ Location: Plano, TX, USA
+  Dial-Up: 469-200-3550
+ Software: Synchronet          Total Nodes: 10    Login: NEW
+
+Direct Dialup numbers:
++1 469 200 3550 (Dallas, USA)
++44 33 0117 1548 (UK Local Rate)
+
+Dial Up Gateway Numbers (Login as "eotl")
+
++44 1484 320007 (Huddersfield, UK)
++44 1484 280168 (Huddersfield, UK)
++44 208 077 3185 (London, UK)
++44 56 0023 3132 (Sipgate, UK)
++46 81 211 1814 (Stockholm, Sweden)
++1 415 839 5099 (San Francisco, USA)
++1 773 541 4390 (Chicago, USA)
++1 917 391 2777 (New York, USA)
++1 647 498 6669 (Toronto, Canada)
++61 2 8880 0290 (Sydney, Australia)
++64 9 977 9964 (Auckland, New Zealand)
+--------------------------------------------------------------------------
+
+   ENIAC 2.0 BBS
+   Last Updated: May 27, 2023 
+
+   Telnet: eniacv2.net:1337
+      WEB: 
+    Email: 
+ Location: Salt Lake City, UT, USA
+  Dial-Up: 385-202-2120
+ Software: Mystic              Total Nodes: 4     Login: Desired Handle
+
+
+--------------------------------------------------------------------------
+
+   HEIGHTS BBS
+   Last Updated: September 22, 2024 
+
+   Telnet: heightsbbs.heightspc.net:6860
+      WEB: tinyurl.com/HeightsBBS
+    Email: 
+ Location: Casas Adobes, AZ, USA
+  Dial-Up: 800-258-4660 | 520-303-7894 | 520-462-0111
+ Software: C-Net, Trapdoor     Total Nodes: 7     Login: NEW
+
+This is an Amiga BBS running on an Amiga 4000T with 3TB of online storage.
+Our board offers Pfiles/Doors (Online Games), BBSLink Games (Multiplayer
+Games). We also offer a message base and file section. The Board is up 24/7
+via telnet heightsbbs.heightspc.net 6860, dial-up modem toll free
+800-258-4660, Local 520-303-7894, 520-462-0111 or via your favorite web
+browser or via your favorite web browser HeightsBBS
+Don't have a mode to dial-out to those dial-up only BBS's?  No problem
+login to the Heights, punch int "TERM" at the main menu and you can
+dial-out to any dial-up only BBS without having to worry or hassle with
+having a 56k modem and analog/SIP phone line.  Dial-up BBS not on the
+list?  No problem, just simply drop us some feedback and with the name of
+the BBS and telephone number and we'll get it added!!
+
+Stop on by and check out all of the 2026 new Pfiles/Doors and live weather
+for your location!!
+
+Tons of other games also available like Murder Motel, Tradewars, Hack
+N'Slash, Global Wars, and many other famous titles!! The newest additon of
+The Crimson Wyrm 2026, daily news and Heights IQ, the first ever AI powered
+BBS Wall, Heights WOPR (AI Chat), Heights Stocks, Heights Sportsbook,
+Heights Weather, IRC Chat, Zoltar, Lady Sage fortune tellers and many other
+new games and features.
+
+Our logon screens are fully automated!! The BBS will throw you a new login
+sequence each and every time you login, swing on by and join the Heights
+BBS's Amiga family!
+--------------------------------------------------------------------------
+
+   KEEP BBS
+   Last Updated: December 9, 2008 
+
+   Telnet: thekeep.net
+      WEB: web2.thekeep.net/wp
+    Email: 
+ Location: Carlton, OR, USA
+  Dial-Up: 503-852-3170
+ Software: Worldgroup          Total Nodes: 32    Login: NEW
+
+The KEEP BBS has been online and operational since 1983, now we are a
+32-channel MULTI-USER system. The KEEP is still here. And we will endeavor
+to remain here for you, regardless as to what new trends the Internet may
+follow. online multi-user games including Tele-arena MajorMUD Galactic
+Empire
+--------------------------------------------------------------------------
+
+   LAST TELEGRAPH OFFICE
+   Last Updated: May 8, 2026 
+
+   Telnet: bbs.acornabbey.us:2323
+      WEB: 
+    Email: 
+ Location: Nuremberg, , Germany
+  Dial-Up: 917-259-1391
+ Software: Mystic              Total Nodes:       Login: Desired Handle
+
+
+--------------------------------------------------------------------------
+
+   LEVEL 29
+   Last Updated: April 10, 2016 
+
+   Telnet: bbs.fozztexx.com
+      WEB: www.fozztexx.com
+    Email: 
+ Location: Fair oaks, CA, USA
+  Dial-Up: 916-965-1701
+ Software: Custom              Total Nodes: 6     Login: 
+
+
+--------------------------------------------------------------------------
+
+   MOE'S TAVERN
+   Last Updated: June 10, 2017 
+
+   Telnet: moetiki.ddns.net:27
+      WEB: 
+    Email: 
+ Location: Frankfort, KY, USA
+  Dial-Up: 502-875-8938
+ Software: GT-2000             Total Nodes: -     Login: 
+
+
+--------------------------------------------------------------------------
+
+   NEO-VINTAGE BBS
+   Last Updated: July 9, 2026 
+
+   Telnet: bbs.delorted.com
+      WEB: 
+    Email: 
+ Location: Grand Junction, CO, USA
+  Dial-Up: 970-960-1970
+ Software: Mystic              Total Nodes: 10    Login: Desired Handle
+
+It's back! This BBS is dedicated to vintage computing discussion and file
+downloads.
+
+If you previously had an account, it should still work.
+
+&nbsp;
+
+UPDATE July 13, 2026 - Modem access is now available. Theoretically it is
+56k capable but I wouldn't expect those speeds since it's on a VoIP
+connection.
+--------------------------------------------------------------------------
+
+   NEVER NEVER LAND BBS
+   Last Updated: January 11, 2021 
+
+   Telnet: neverneverlandbbs.com:2323
+      WEB: 
+    Email: 
+ Location: Toledo, OH, USA
+  Dial-Up: 567-304-4098
+ Software: Mystic              Total Nodes: 32    Login: Desired Handle
+
+419's oldest BBS running. Since 1988! Online games, messages and files 
+Old legacy hideout for those who lived in the area now opened to the world
+via telnet / ssh in 2001!  We are a Mystic BBS and have support files as
+they come out.  We are a regular at the Vintage Computer Festival Mid
+West... See us and stop by our booth!!
+
+BBS moved to a new location. Faster more stable fiber connection.  ** 
+PORT change due to severe rogue attacks to port 2323 for Telnet and 1322
+SSH
+
+&nbsp;
+--------------------------------------------------------------------------
+
+   NORTHERN BBS
+   Last Updated: May 22, 2026 
+
+   Telnet: bbs.thediamonds.org:2323
+      WEB: thediamonds.org
+    Email: 
+ Location: Truro, NS, Canada
+  Dial-Up: 902-893-1022
+ Software: PowerBBS            Total Nodes: 16    Login: Your Real Name
+
+Once again trying to get the old Power BBS software to run on an newer
+box... hackers tho make it difficult...
+
+Anyone know a better way to block them better than ANSI login only?
+
+&nbsp;
+
+So I made a change and set my port to 2323 to see how this goes...  IP
+134.41.210.204 (dynamic from provider and it changes!) and trying to
+subdomain bbs.thediamonds.org  might take a bit ?
+
+Try the telnet to bbs.thediamonds.org and let me know if I got it right.
+
+and dial up at 902-893-1022
+
+Lets try again to make this work... again... just like back in the 90's era
+when a BBS was a powerful tool!
+
+Thanks!
+
+CruisinNewfie
+--------------------------------------------------------------------------
+
+   PARTICLES! BBS
+   Last Updated: April 27, 2014 
+
+   Telnet: particlesbbs.dyndns.org:6400
+      WEB: www.particles.org
+    Email: 
+ Location: Bella Vista, AR, USA
+  Dial-Up: 479-553-8122
+ Software: Centipede 128 BBS   Total Nodes: 1     Login: New
+
+Particles! BBS is a retro-themed BBS, running on retro-themed hardware.
+ However, when we started in 1992, we weren't retro... the world has just
+started catching up to us now :)  We're running on a Commodore 128D with
+640K of RAM (which should be enough for anyone....).  Also:
+
+ 	50,000+ Commodore 64, 128, CP/M, Vic-20, Plus/4 files (PAL and NTSC),
+GEOS, MODs and more!
+ 	Retro Usenet - read messages like it's 1985!
+ 	Doors  doors doors..  Everything from Empire to ... wait, there's other
+stuff besides Empire?
+ 	Active!  That's a rarity.  Since we re-rolled the board in August 2014,
+we just rolled over 82,000 calls, 100,000 messages and much more.
+ 	Dual 4GB CMD drives for all your 8 bit downloads.
+
+--------------------------------------------------------------------------
+
+   PARTY BOWL BBS
+   Last Updated: February 8, 2025 
+
+   Telnet: partybowlbbs.ddns.net:2323
+      WEB: partybowlbbs.ddns.net:8080
+    Email: 
+ Location: Cleveland, OH, USA
+  Dial-Up: 440-318-1575
+ Software: Synchronet          Total Nodes: 8     Login: NEW
+
+This is the official BBS of the World's Greatest Super Bowl Party (hosted
+since 1998), and so much more! Open all year, and not just about
+football... discussion, door games, contests, downloads, prizes in all
+subject matters and so much more! Stop by and check it out! You'll be glad
+you did!
+--------------------------------------------------------------------------
+
+   PHOENIX BBS (1)
+   Last Updated: October 20, 2016 
+
+   Telnet: phoenix.bnbbbs.net
+      WEB: phoenix.bnbbbs.net
+    Email: 
+ Location: Groton, CT, USA
+  Dial-Up: 860-446-6118
+ Software: MBSE                Total Nodes: 6     Login: bbs
+
+FidoNet New England Regional Coordinator. Micronet Assistant Zone
+Coordinator. Full FidoNet backbone echomail feed and FileGate file feed.
+Registered doors running under DOSEMU.
+--------------------------------------------------------------------------
+
+   REIGN OF FIRE
+   Last Updated: March 6, 2017 
+
+   Telnet: call.rofbbs.com:6800
+      WEB: www.rofbbs.com
+    Email: 
+ Location: Chattanooga, TN, USA
+  Dial-Up: 423-541-8271
+ Software: C-Net               Total Nodes: 7     Login: New
+
+
+REIGN OF FIRE
+The longest running C-Net Amiga BBS still online today.
+Real hardware. Real modem. Real community.
+
+
+ 	7 Full FTN Networks: AmigaNet, ArakNet, CommodoreNet, DiscipleNet,
+FidoNet, PiNet, RetroNet
+ 	100+ Online Games ready to play
+ 	Elite File Bases: Phenom Productions archives, Dotoran BETA files, C-Net
+test releases
+ 	Active message networks and classic BBS culture
+
+Connect and light the fire.
+Telnet:
+telnet://call.rofbbs.com:6800
+Dial-Up:
+423-541-8271
+Website:
+rofbbs.com
+Facebook:
+https://www.facebook.com/groups/rofbbs
+
+
+--------------------------------------------------------------------------
+
+   SHURATO'S HEAVENLY SPHERE
+   Last Updated: January 5, 2022 
+
+   Telnet: shsbbs.net
+      WEB: shsbbs.net
+    Email: 
+ Location: Boise, ID, USA
+  Dial-Up: 986-303-1430
+ Software: EleBBS              Total Nodes: 20    Login: 
+
+Shurato's Heavenly Sphere Anime Telnet BBS
+
+&nbsp;
+
+Sporting a new Port to Go!  There may still be some bugs,
+
+so just report them if anything isn't working right!
+
+&nbsp;
+
+Looking for an easy to navigate non-stock system? Here's your
+chance!
+
+EleBBS Win/32 Running 20130208.d Binaries 20 Nodes. SSH, Telnet,
+FTP, NNTP, HTTPS.
+
+Around 100 Door Games, including but not limited to:
+
+Local Games: Shadow Board, Leech, Virtual Sysop, BBS Simulator, Hack
+'n Attack, Usurper, Door MUD, Dungeon Master, LORD, LORD2, For Honour,
+Planets TEOS, Mechwars, Netrunner, Operation Overkill II (10 Maps!),
+The Pit, Virtual Hunt, Legion, Wordle, Lands of Devastation, Sudoku,
+Magislots, TitanSlots, Darkness 2.0, Horoscopes and Tarot, Galactic
+Dynasty 1&amp;2, SpaceQuest 2112 GameServer, Tradewars 2002, Stack 'em
+and Funky Jewel Master as well as a few adult titles.
+
+League10 Games (10:3/18): Falcons Eye, The Arcadian Legends, Barren
+Realms Elite, InterLORD, LORDNet, Tournament Wahoo!, Tournament
+Blackjack, Internet Blackjack, Tournament Freecell, Video Bandit, Poker
+Bandit, Tri-Bingo, Megaslots, 8wayslots, Zombieslots, Lore, Arrow
+Bridge, Arrow Bridge II and Clans.
+
+Micronet Games (618:300/50): Falcons Eye, The Arcadian Legends, Barren
+Realms Elite, InterLORD, LORDNet, Tournament Wahoo! Blackjack and
+Freecell, Global War as well as Mega, 8ways and Zombie Slots.
+
+FSXNet Games (21:2/148): For Honour, Galactic Dynasty and Barren Realm
+Elite.
+
+Local messages, anime and BBS related. NNTP Message access, FSXNet,
+League10, Fidonet, USENET and Micronet messages.
+
+Anime and BBS files areas available via FTP for best experience, with
+existing BBS account.
+
+telnet to shsbbs.net
+ssh shsbbs.net
+https://shsbbs.net
+nntps://shsbbs.net ftps://shsbbs.net (ftp access requires a
+BBS account, USENET access is open, but without binaries.)
+
+Anime radio stations at:
+http://shsbbs.net:8888 https://shsbbs.net:8443/stream
+SpaceQuest 2112 Game Server: telnet://shsbbs.ddns.net:2112
+--------------------------------------------------------------------------
+
+   SURSUM CORDA! BBS
+   Last Updated: September 5, 2012 
+
+   Telnet: sursum-corda.com
+      WEB: 
+    Email: 
+ Location: Huntsville, AL, USA
+  Dial-Up: 256-895-4786
+ Software: Maximus             Total Nodes: 4     Login: 
+
+On line as a general BBS since 1994. Telnetable since 1999. Dialable since
+the start. Family safe. FidoNet (1:396/45). Running on eCS2 (OS/2).Internet
+Access to everyone including those who dial-in (outbound telnet, text mode
+web browser, etc.) This is a free BBS - no subscription of any kind. Games
+including TradeWars and others also available to everyone. Part of FidoNet
+Region 19. Responsive SysOp ... No auto-reply robots here! Maintainig the
+BBS tradition!
+--------------------------------------------------------------------------
+
+   TUXEDOCAT LOUNGE
+   Last Updated: September 29, 2023 
+
+   Telnet: bbs.tuxedocatbbs.com:2323
+      WEB: 
+    Email: 
+ Location: Fremont, CA, USA
+  Dial-Up: 341-221-4808 or 844-227-4979
+ Software: Wildcat             Total Nodes: 10    Login: Real Name
+
+Reliving the 90s! Old and new door games. Dial-in with real modems! 3
+lines, USR Courier V.34 at 341-221-4808, toll-free 844-227-4979. Telnet
+access. Internet email via UUCP. Wildcat! 4.20
+--------------------------------------------------------------------------
+
+   VIDEO GAME NIRVANA
+   Last Updated: November 20, 2025 
+
+   Telnet: bbs.videogamenirvana.com
+      WEB: 
+    Email: 
+ Location: Strongsville, OH, USA
+  Dial-Up: 440-638-4209
+ Software: Synchronet          Total Nodes:       Login: NEW
+
+
+--------------------------------------------------------------------------
+
+   WIZARD'S RAINBOW
+   Last Updated: September 19, 2015 
+
+   Telnet: wizardsrainbow.com
+      WEB: wizardsrainbow.com
+    Email: 
+ Location: Los Angeles, CA, USA
+  Dial-Up: 323-436-5249
+ Software: Wildcat             Total Nodes: 12    Login: Desired Handle
+
+Formerly Bit Sunrise BBS, Wizard's Rainbow has been online since 2014. We
+provide a unique experience with an completely original BBS format complete
+with custom BCR games &amp; chances to win real prizes! We also host a
+large, original file base online, active caller base and multiple message
+networks.
+
+&nbsp;
+
+&nbsp; 
+ 
+--------------------------------------------------------------------------
+ 
+Added in the past 30 days: 0
+TOTAL SYSTEMS LISTED     : 30
+ 
+[END OF LIST]

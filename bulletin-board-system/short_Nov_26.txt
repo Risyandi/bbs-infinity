@@ -1,0 +1,1132 @@
+              The BBS Corner TELNET BBS GUIDE - November 2026
+            --------------------------------------------------
+            Copyright by The BBS Corner & The Telnet BBS Guide
+                    A service of the Diamond Mine Online
+                          Fredericksburg, VA USA
+ 
+                    Web: https://www.telnetbbsguide.com
+                          Telnet: sbbs.dmine.net:24
+                   E-mail: info at telnetbbsguide dot com
+ 
+                           THIS IS A FREE LIST
+            PLEASE DISTRIBUTE THIS LIST EVERYWHERE YOU SEE FIT!
+ 
+ 
+===========================================================================
+WHERE TO FIND THE BBS CORNER'S TELNET BBS GUIDE:
+ 
+WEB: https://www.telnetbbsguide.com
+ 
+BBS: Diamond Mine Online BBS
+ 
+Web:    http://www.dmine.com
+Telnet: sbbs.dmine.net:24
+ 
+EMAIL:
+ 
+E-mail inquiries: info (at) telnetbbsguide (dot) com
+ 
+DISTRIBUTION LIST:
+ 
+If you want a copy of this list sent to you automatically once a
+month, subscribe to our distribution list. For details go to:
+https://groups.io/g/telnetbbsguide/
+ 
+NOTE:
+ 
+All Telnet BBS system listed are checked and verified
+every 30-60 days. If a BBS is down for more than 30 days,
+it will be removed from the list.
+ 
+If you find a BBS no longer in operation, please send an E-mail
+to the address listed above.
+ 
+This file can be downloaded from our website or
+your favorite BBS. File name for this month is IBBS1126.ZIP
+============================================================================
+ 
+* = NEW listing since last edition
+ 
+============================================================================
+   
+  0xDECAFBAD BBS                           bbs.decafbad.com:6523
+  13th Floor BBS                           13th.hoyvision.com:6400
+  13th Leader BBS                          13leader.net:8023
+  20 For Beers BBS                         20forbeers.com:1337
+  300 F-ing Baud BBS                       300baud.dynu.net:2525
+  32-Bit BBS                               x-bit.org:23230
+  4 Wheel Ham BBS                          bbs.4wheelham.com
+  4D2 Dot Org                              bbs.4d2.org
+  64 Vintage BBS                           64vintageremixbbs.dyndns.org:6400
+  68k Mac Club                             bbs.m68k.club
+  8 Bit Lair BBS                           bbs.8bitlair.net:6400
+  8-Bit Boyz BBS                           bbs.8bitboyz.com:6502
+  8-Bit Playground                         8bit.hoyvision.com:6502
+  84-24                                    telnet.84-24.org
+  8Bit Club BBS                            bbs.8bitclub.com:6502
+  A Brother to Dragons                     abrotherto.dragons.systems
+  A-Net Online (Droid Matrix)              droid.a-net.online:2323
+  A-Net Online (Game Server)               game.a-net-online.lol:513
+  A-Net Online (Menu)                      x.a-net.online:1337
+  A-Net Online (Mystic)                    mystic-anet.online
+  A-Net Online (Spitfire)                  sf.a-net.online:2323
+  A-Net Online (Synchronet)                a-net.online
+  A-Net Online (TWGS)                      game.a-net-online.lol:2002
+  A-Net Online ANetBBS                     bbs.a-net.fyi:2233
+  A1 BBS                                   a1bbs.ddns.net
+  Abandoned StarDock TWGS                  abandonedstardock.ddns.net:2002
+  Absinthe BBS                             absinthebbs.net:1940
+  Abyss BBS                                bbs.abyssnode.net
+  Acid Underworld                          blackflag.acid.org:31337
+  Adept BBS                                adeptbbs.com
+  Adept TWGS                               eclipsebbs.com:2002
+  Aerodrome                                theaerodromebbs.com:6502
+  After Hours BBS                          ah-bbs.com:2333
+  Agency BBS                               agency.bbs.nz
+  Aincrad BBS                              67.205.168.255:2323
+  Air & Wave BBS                           bbs.airandwave.net:2323
+  Al's Geek Lab BBS                        bbs.alsgeeklab.com:2323
+  Alamo BBS                                alamobbs.mywire.org:6400
+  AlcaBBS                                  bbs.alcatrash.org
+  Alcatraz Prison BBS                      alcatrazbbs.ddns.net:9000
+  Alcoholiday BBS (Mystic)                 alcoholidaybbs.com
+  Alcoholiday BBS (Renegade)               alcoholidaybbs.com:95
+  Aleco Experience BBS                     bbs.alecoexp.cz
+  Aleph BBS                                alephbbs.com:2626
+  Alien Mindbenders BBS                    the.alienmindbenders.net
+  Aliens' Alcove!                          newt.aliens.ph
+  Alltsk                                   fido.alltsk.ru
+  Alpha Centauri BBS                       acentauribbs.no-ip.org:2002
+  AlphaNet                                 2.236.17.38:2888
+  Altair IV                                altairiv.ddns.net:2323
+  Altair Mini BBS                          altairminibbs.net
+  Altar of Wares                           altarofwaresbbs.hopto.org:6464
+  Alterant BBS                             alterant.bbs.dege.au:123
+  American Connection BBS, The             tacbbs.synchro.net
+  Amiga CBM BBS                            amiganer.amms-bbs.de
+  Amiga City                               amigacity.xyz
+  Amiga Retro Brisbane BBS                 www.amigaretro.com
+  Amiga Retro V4SA BBS                     amibbs.amigaretro.com:6880
+  Amiga Underground                        amigaunderground.com:2300
+  Amiga4Ever                               70.64.80.45:1024
+  Amis XE                                  amis86.ddns.net:9000
+  Amplicon BBS                             amplicon-bbs.org:8888
+  AMSTRAD BBS                              amstrad.simulant.uk:464
+  Analog Waffle                            waffle.c4bmore.com:2001
+  Anduin BBS                               bbs.anduin.net
+  Animation Game Station (Animeyo)         54.238.90.108
+  Another Droid BBS                        andr01d.zapto.org:9999
+  Another F-ing BBS                        anotherbbs.dynu.net:1337
+  ANSITex                                  alterant.bbs.dege.au
+  Anti Earth Union Government (Chinese)    aeug.asuscomm.com:8888
+  Antidote                                 antidote.triad.se:64128
+  Antikitera                               technotron.asuscomm.com
+  Anybox BBS                               anybox.freedyndns.de
+  Aperture Science Employee Mainframe      rcfeed.concomcompany.com:31810
+  Apostols                                 bbs.apostols.org
+  Arcadia BBS                              bbs.arcadiabbs.com
+* Arcadia Online!                          bbs.at.com.au
+  Archaic Binary                           bbs.archaicbinary.net
+  ArcticZone Online Entertainment          bbs.arcticzonebbs.net
+  Area 52                                  area52.tk:5200
+  Arena BBS                                netasylum.com:2323
+  ARIA CL                                  ariabbs.com:1990
+* Armageddon BBS                           ArmageddonBBS.net:2300
+  ARTNET                                   artnet.studio:513
+  AT2K Design BBS                          bbs.at2k.org
+  Atari BBS Gateway                        ataribbs.ddns.net:6502
+  Atavachron BBS                           atavachronbbs.net
+  Athelstan BBS                            athelstan.org
+  Atlantic Data Images                     adibbs.sytes.net:6800
+  Atlantis BBS                             atl.ddns.net:6401
+  Atmosphere BBS (NTU)                     bbs.as.ntu.edu.tw
+  Attic BBS (1)                            theattic.v1cd3m1z3r.net
+  Attic BBS (2)                            bbs.millhill.org:2323
+  Avalon Isle BBS                          atl.ddns.net:6400
+  Avast! BBS                               avastbbs.servegame.com
+  Back In Time                             backintime.ddns.net:6510
+  Back to the Future                       bttfbbs.com
+  Backwood Realm BBS                       bwrbbs.ddns.net
+  Bad Poetry Bulletin Board                centralontarioremote.net:2300
+  Bahamut BBS                              bbs.gamer.com.tw
+  Barbaria (SSH)                           barbaria.norbus.com:22
+  Barkley's Place                          150.136.85.172:443
+  Basement BBS                             basementbbs.ddns.net:9000
+  Bass Planet                              thebassplanet.com:64128
+  Baudville                                amis86.ddns.net:9000
+  Bayou BBS                                jayctheriot.com:6401
+  BBS Development                          bbsdev.net
+  BBS Gamer                                bbsgamer.ddns.net:2600
+  BBS OldChat                              bbs.oldchat.ru
+  BBS Orreli                               bbs.orreli.net:45023
+  BBS Retrocampus                          bbs.retrocampus.com
+  BBS Telesc.net.br                        bbs.telesc.net.br
+  BBS Tournament Wordle                    bbswordle.com
+  BBS.JasonWalker.ca                       bbs.jasonwalker.ca:2323
+  BBS.Telearena.us                         bbs.telearena.us
+  BCG-Box                                  bbbs.net
+  BCR Games Server                         bcrgames.com:31337
+  Bear's Den                               bbs.bearfather.net
+  Beastie                                  bbs.nxeed.com
+* Become Bananas BBS                       bbbbs.synchronetbbs.org
+  Beiyou Forum                             bbs.byr.cn
+  BeOS City                                beos.retro-os.live
+  Beryl BBS                                beryl.h-o-soft.com:2323
+  Big Jim's Secret Emporium                bbs.bigjim.ventures:6969
+  Big Rabbit BBS                           bunnybbs.tw
+  Big Time BBS                             bigtimebbs.net:2323
+  Big5 BBS                                 39.106.161.147
+  BirdEnuf BBS                             bbs.birdenuf.com:2003
+  Birmingham DEFCON Group                  34.203.6.182
+  BitBandit BBS                            23.95.132.201
+  Bits & Bytes BBS                         bbs.bnbbbs.net:2023
+  Bitwoods RBBS-PC                         bitwoods.duckdns.org
+  Black Flag BBS                           blackflag.acid.org
+  Black Tower BBS                          blackflag.acid.org:26
+  BlackICE                                 blackice.bbsindex.de
+  Blacklight Underground                   acentauribbs.no-ip.org:2424
+* Blake Zone                               bbs.theblakezone.net
+  Blood Stone                              wwiv.bsbbs.com:2323
+  BLOODBBS                                 blood.bbsn.us:2323
+  Bluehard BBS                             bbs.bluehard.com
+  Blurred Vision                           bbs.novass.net:2323
+  Boar's Head Tavern                       byob.hopto.org:64128
+  BodaX BBS                                bbs.beardy.se
+  Boebertfeet                              66.228.38.176:52270
+  Boneyard BBS, The                        boneyard-bbs.com:8073
+  BoobTube                                 bbs.wz5bbs.com
+  Boot Factory 2K+                         bfbbs.no-ip.com:8888
+  Borderline BBS                           borderlinebbs.dyndns.org:6400
+  Bottomless Abyss BBS                     bbs.bottomlessabyss.net:2023
+  Brain Storm BBS (SSH)                    bsbbs.com.br:22
+  Brazi.net                                brazi.net
+  Brett Bender BBS                         207.90.251.241:2323
+  Brewery BBS                              thebrewery.servebeer.com:6400
+  Brian's Blog TWGS                        tw2002.briancmoses.com
+  Brigandine                               brigandine.org:9390
+  Brokedown Palace BBS                     palace.brokedownpalace.online:2323
+  Broken Bit Syndicate                     brokenbit.us:2323
+  Broken Bubble                            bbs.thebrokenbubble.com
+  Brotherhood Of Groovyness                bbs.b-o-g.org
+  Bucko's Den                              bdn.wrgnbr.com:6800
+  BUEMA BBS                                bbs.buema.ch:2300
+* Bumgun Club BBS                          bumgun.club
+  BurbSec BBS                              104.131.160.109:4240
+  Butterfly BBS                            bbs.byr.cn
+  C128bbs.ddns.net                         c128bbs.ddns.net:6301
+  C3BBS                                    c3bbs.retronetworking.org
+  C64 Pub                                  bbs.c64.pub
+  C64 Ultimate Club                        c64u.club:6400
+  Cabin BBS, The                           thecabinbbs.com:6400
+  Caliche BBS                              bbs.balaso.net:8888
+  Camelot BBS                              camelotbbs.ddns.net:2323
+* Camino TWGS                              reich.familyds.net:203
+  Canada Remote Systems                    photorm.net
+  Canerduh BBS                             bbs.canerduh.com:23905
+  Capital Station BBS                      csbbs.dyndns.org
+  Capitol City Online BBS                  capitolcityonline.net
+  Capitol Shrill BBS                       capitolshrill.com
+  Captain's Quarters BBS                   cqbbs.ddns.net:6502
+  Captain's Quarters BBS II                cqbbs.ddns.net:6800
+  Casbah                                   casbah.goip.de:5354
+  Castle Rock BBS                          63.230.156.110:2424
+  Catch 22 BBS (Daydream)                  catch22bbs.org:26
+  Catch 22 BBS (Impulse)                   catch22bbs.org:28
+  Catch 22 BBS (Renegade)                  catch22bbs.org:24
+  Catch 22 BBS (Synchronet)                catch22bbs.org:30
+  Catpit BBS                               bbs.cis92.net
+  Catsweat TWGS                            nx.clintfamily.com
+  Cave BBS                                 cavebbs.homeip.net
+  CB2 Micro BBS                            email.qrp.gr:2323
+  Cbaxyz TWGS                              tdod.org:2002
+  CBBS/TN                                  cbbs.mitsaltair.com:8800
+  CCX BBS                                  bbs.ccxbbs.net
+  CECC                                     cecc.everettjamalhall.com:8888
+  CedarValley BBS                          63.230.156.110:2525
+  CedarValley BBS 2                        63.230.156.110:2626
+  Cellfish BBS                             cloud.kanskje.com
+  Cement City                              scenewall.bbs.io:4000
+  Chaotic Factor BBS                       chfbbs.net
+  Chatter BBS                              chatter.pw:2323
+  Chick-N-Bone's HumanNip Trap             game.human-interact.com
+  Chimia BBS                               chimia.se:2323
+  Choice Core BBS (1st)                    1stchoicecore.co.nz
+  Choice Core BBS (2nd)                    2ndchoicecore.nz:1024
+  Chosenman BBS, The                       chosenman.duckdns.org
+  Chris BBS                                cloud.iiot-factory.com
+  Christian Fellowship                     cfbbs.no-ip.com:26
+  Chrysalis Online Services TBBS BBS       chrysalisbbs.org:8888
+  CIRCL's BBS                              bbs.circl.lu
+  Citadel 64 BBS                           citadel64.thejlab.com:6400
+  Citrick BBS                              citlmbbs.synchro.net:2300
+  Cittadella BBS                           bbs.cittadellabbs.it:4001
+  City Of Angels BBS                       houseoftna.xyz
+  City on the Edge of Forever              interzone.annexia.xyz:2002
+  CJ's Place                               cjsplace.thruhere.net
+  Clacker Works                            cw.qc.to:9000
+  Classic BBS                              board.classicbbs.net:9339
+  Classic Computing BBS                    bbs.classiccomputing.net
+  Classic Macs BBS                         macos.retro-os.live
+  Claude's BBS                             claudes.lovelybits.org:2323
+* Closed Society                           cs-bbs.com:5555
+  Clover Love (Chinese)                    segaa.net
+  Clube da Insonia BBS                     bbs.conf.eti.br
+  Clutch BBS                               clutchbbs.com
+  Coalfields BBS                           coalfields.synchronetbbs.org
+  COCONet                                  coconet.ddns.net:6809
+  COE BBS                                  bbs.eow.lol:2377
+  COE/EOW                                  eow.lol:2377
+  Cold Fusion BBS                          cfbbs.net
+  Cold Winter Knights                      bbs.coldwinterknights.net:8888
+  Colossus BBS                             bbs.qzwx.com
+  Commodore 64 BBS                         commodore64bbs.com:6464
+  Commodore Archive BBS                    bbs.commodorearchivebbs.com
+  Commodore Image                          cib.dyndns.org:6400
+  Commodore Image II                       cib.dyndns.org:6401
+  Commodore Image III                      cib.dyndns.org:6402
+  Comms Nuts BBS                           workstation.ddmcomputers.com.au:2323
+  Compunet Reborn                          vme.compunet.live:6401
+  Compuserve Simulator                     compuserve-sim.duckdns.org:2323
+  Computer Express                         cebbs.costakis.org
+  Computer God                             cpugod.net
+  Confusion Corner BBS                     confusioncornerbbs.ca:6400
+  Constructive Chaos BBS                   conchaos.synchro.net
+  Constructive Chaos TWGS                  conchaos.synchro.net:2002
+  Convolution                              convolution.us
+  Cottonwood BBS                           cottonwoodbbs.dyndns.org:6502
+  CP/M Den                                 cpmden.ddns.net:1024
+  Cr1mson BBS                              45.134.226.117:23777
+  Crack In Time BBS                        crackintimebbs.ddns.net:2323
+  CrappieCracker Online BBS                www.crappiecracker.com:2323
+  Crawford Family Office                   diaspara.ca:2323
+  Crazy Eric's BBS                         bbs.crazyerics.com
+  Crazy Paradise                           cpbbs.de:2323
+  Crazy Terminal                           crazytermbbs.duckdns.org:6411
+  Crazy World BBS (Game Server)            crazyworldbbs.com:888
+  Crazy World BBS (Mystic)                 crazyworldbbs.com:2324
+  Crazy World BBS (Synchronet)             crazyworldbbs.com:2323
+  Crimson Protocol BBS                     cp-bbs.com
+  Crisis/Line BBS                          crisisbbs.net
+  CrNet BBS                                bbs.crnet.net:2323
+  Crusty Chicken TWGS                      stream.thecrustychicken.com
+  Crystal Palace                           cptalker.com:9900
+  Crystal Set                              zl4kj.nz
+  Curios                                   curios.synchronetbbs.org
+  CVCFED                                   168.138.77.143
+  Cyber Sword                              bbs.excalibursheath.com
+  Cyberdawg BBS                            kuehlbox.wtf:1337
+  Cyberdelic BBS                           cyberdelicbbs.com:2323
+  Cyrellia BBS                             bbs.cyrellia.com
+  D0P3 BBS                                 bbs.intersrv.net
+  Danger Bay BBS                           dangerbaybbs.dyndns.org:1337
+  Dank Domain                              play.ddgame.us
+  Dare to think Different                  telnet.dttd.co.uk:2323
+  Dark Endless                             darkendlessbbs.hopto.org:6510
+  Dark Game BBS                            darkgame.buanzo.org
+  Dark Lord                                24.131.217.184
+  Dark Matter BBS                          darkmatt.synchro.net
+  Dark Realms                              bbs.darkrealms.ca
+  Dark Systems BBS                         bbs.dsbbs.ca
+  DarkAges BBS                             darkagesbbs.com
+  DarkForce! BBS, The                      darkforce-bbs.dyndns.org:1040
+  Darklevel                                darklevel.hopto.org:64128
+* Darklord BBS                             darksix.org
+  DarkMatter's TWGS                        twgs.geekm0nkey.com
+* DarkNavet                                bbs.darknavet.vip
+  Darkside BBS                             thedarkside.ath.cx:64128
+  DarkWell BBS, The                        riverstyx.ddns.net:2324
+  Darkwood BBS                             darkwood.ddns.net
+* Datenzwerg's BBS                         cloud.datenzwerg.com:2323
+  Dave's BBS                               davesbbs.com
+  Dawn of Demise (MajorBBS)                tdod.org:3000
+  Dawn of Demise (Synchronet)              tdod.org:5000
+  Dawn of Demise (Worldgroup)              tdod.org
+  Day Of The Tentacle                      dott.synchro.net:2424
+  Dead Carrier BBS                         the-rotten-core.strangled.net:2323
+  Dead Internet Society                    deadinternet.synchronetbbs.org
+  Dead Lines                               deadlines.ddns.net:6510
+  Dead Modem Society                       telnet.deadmodemsociety.com:1337
+  Dead Socket BBS                          deadsocket.church
+  Dead Zone BBS                            dzbbs.hopto.org:64128
+  Deadbeatz BBS                            deadbeatz.org
+  Deadline BBS                             t0x.net:1337
+  Death Row BBS                            deathrow.servebbs.org:1001
+  Decades BBS                              decades.freeddns.org:6401
+  DeepSkies BBS                            bbs.deepskies.com:6400
+  Delta City BBS                           deltacity.se
+  Demigoth BBS                             bbs.demigoth.com
+  Demonsnet BBS                            demonsnet.com
+  Desert Rats Sanctuary BBS                bbs.kn6q.org
+  Desert Rats Sanctuary TWGS               bbs.kn6q.org:2002
+  Devs42.com BBS                           devs42.com:2323
+  DHXY                                     dhxy.info
+  Diamond Mine Online (Synchronet)         sbbs.dmine.net:24
+  Diamond Mine Online (WWIV)               wwiv.dmine.net:2323
+  Digicom BBS                              bbs.digicombbs.com:2323
+  Digital Dial BBS                         digitaldial.homeunix.com:2300
+  Digital Distortion                       bbs.digitaldistortionbbs.com
+  Digital Dreams                           ddreams.synchro.net
+  Digital Highway                          digitalhighway.com.se:1084
+  Digital Line BBS                         vorpahl.online
+  Digital Rainbow                          bbs.digitalrainbow.info
+* Digital Reality BBS                      bbs.digitalrealitybbs.com
+  Digital Shelter BBS                      digitalshelter.net
+  Digital Warfare                          bbs.digital-warfare.net:1337
+* Digital Zone                             5.150.245.20:2323
+  Dime BBS                                 alcoholidaybbs.com:94
+  Dimension 7                              194.35.12.248:8888
+  Disconnected by Peer BBS                 bbs.disconnected-by-peer.at
+  Disflux BBS                              disfluxbbs.com
+  Diskbox ][                               tag.diskbox2.net
+  Diskhoppers Palace BBS                   diskhopp.synchro.net
+  Distant Empires BBS                      bbs.distantempires.com:8023
+  Distortion                               d1st.org
+  DJ Dave BBS                              djdave.uk:8088
+  DLWX BBS                                 107.175.69.10:60023
+  DniproWave BBS                           bbs.net.ua
+  Dock Sud                                 179.41.23.26
+  Dogtown BBS                              bbs.kiwi.net
+  Door Games Unlimited                     dgu.strangled.net
+  Dove Only                                casper.homeip.net
+  Down-Lo BBS                              bbs.winzlo.com
+  DownUnder BBS                            downunderbbs.com
+  Dragon's Lair BBS                        dragon.vk3heg.net:6800
+  Dragonstalon BBS                         66.78.141.19:8088
+  Dragonsweb Labs BBS                      bbs.dragonsweb.org
+  Dream Garden                             207.148.108.123
+  Dream Land BBS                           ccns.cc:3456
+  Dreamland BBS                            75.82.21.80
+  Dreamline BBS                            din.asciiattic.com
+  DUAO BBS                                 hermes.okyler.com
+  Duensing Digital                         bbs.duensing.digital
+* Dumpster Dive                            dumpster.krystalbbs.net:2324
+  Dundarach BBS                            dundarach.tplinkdns.com
+  Dungeon BBS (1)                          dungeon.synchro.net
+  Dungeon BBS (2)                          dungeon.darkness.services:2323
+  Dura-Europos                             dura-bbs.net:6359
+  Dynamite BBS (1)                         dynamite.bbsing.com
+  Dynamite BBS (2)                         dynamite.synchronetbbs.org:513
+  Dyslexic Donkey                          dydo.erb.pw:1337
+  Eat My Shorts! BBS                       ems-bbs.com
+  Echo Chamber BBS                         50.116.29.47:3640
+  EchoBase BBS                             www.eifelaktiv.de
+  Echoes BBS                               echoes.120v.ac
+  Eclipse BBS                              eclipsebbs.com:2323
+  Efectolinux                              bbs.efectolinux.com
+  El Vicio                                 52.40.49.152
+  Eldritch Clockwork                       eldritchclockwork.net
+  Electronic Chicken BBS                   bbs.electronicchicken.com
+  Elevator BBS                             dxtrlab.org
+  Emerald Valley                           bbs.emeraldvalley.net
+  Empire of the Dragon BBS                 bbs.eotd.com
+  EMU486                                   bbs.emu486.net
+  Enchanted BBS                            chatverse.servehttp.com
+  End Of The Line BBS                      endofthelinebbs.com
+  Energy BBS                               bbs.w2jkt.com:2024
+  ENiAC 2.0 BBS                            eniacv2.net:1337
+  Enigma BBS                               enigma-bbs.com
+  Enterprise BBS                           enterprisebbs.ddns.net:1701
+  Entropy BBS                              entropybbs.zapto.org
+  Error 1202 BBS                           error1202bbs.ddns.net:1202
+  Error 200 Tech BBS                       bbs.error200.tech:1337
+  Error 404 (TWGS)                         error404bbs.ddns.net:24
+  Error 404 BBS File Server                error404bbs.ddns.net:513
+  Error 404 BBS Phone Book                 error404bbs.ddns.net:419
+  Escape To Other Worlds                   etow.synchro.net
+  ESONAT Remote Node                       esonet.esotericallynatured.com:8888
+* Eternal Domain BBS                       bbs.eternaldomain.net
+  Euphoria BBS                             euphoria.mudinfo.net:8888
+  Exiled.org TWGS                          borg.exiled.org
+  Exoplanet                                exoplanetbbs.net
+  Extricate BBS                            bbs.extricate.org
+  Eye of the Beholder (1)                  fido.beholderbbs.org
+  Eye Of The Beholder BBS (2)              bbs.beholderbbs.org
+  Eye of the Storm                         on.the.net.nz
+  Fading Black                             23.95.146.28:8282
+* Faith Collapsing BBS                     bbs.faithcollapsing.com:2323
+  Falcon BBS                               bbs.falconbbs.nl
+  Family BBS                               familybbs.ddns.net
+* Fast Reddy's BBS                         99.59.134.130:2222
+  Fastline                                 fastline.nu:1541
+  Fatalexe.com                             fatalexe.com:8888
+  FDD1                                     fdd.one
+  Federation Apocalypse                    fedapoc.tel:2301
+  Fenglin BBS                              fenglin.info:2323
+  Fennec BBS                               50.116.41.177
+  Fiendnet                                 www.fiendzine.net:8008
+  File Bank BBS                            tfb-bbs.org
+  Files 4 Fun BBS                          bbs.f4fbbs.com:2323
+  Fireside BBS                             firesidebbs.com:23231
+  First Division                           fdiv.amielite.com:1987
+  FlipperZero BBS                          bbs.gglab.cloud:2323
+  FlupH BBS                                fluph.zapto.org
+  Fluxpod Information Exchange             fix.no:24
+  FMRL                                     fmrl.throwbackbbs.com:2324
+  Fool's Quarter BBS                       fqbbs.synchro.net
+  Forem XE BBS                             foremxebbs.ddns.net:9999
+  Forze BBS                                bbs.opicron.eu
+  Fox-BBS                                  bbs.home.bernardeau.net:9999
+  Foxtrot BBS                              foxtrotbbs.hopto.org:6400
+  Free Corner                              bbs.debonne.eu
+* Freeside BBS                             freeside.bbs.io
+  Freeway BBS                              freeway.vkradio.com
+  French Connection                        thefrenchconnexion.ca:31023
+  Frequency Frequency Synchronicity        bbs.longwoodgeek.net
+  Fria Bad BBS                             friabad.hopto.org:64128
+  Frontier BBS                             frontierbbs.co.uk
+  Frozen Floppy BBS                        bbs.retrohack.se:64128
+  fTelnet Demo Server                      bbs.ftelnet.ca
+  Fuji Summit                              winnow.1q1.me
+  Funtopia BBS                             funtopia.synchro.net:3023
+  Furmen Services TWGS                     furmenservices.net:2002
+  Furry Refuge                             bbs.furryrefuge.com
+  Fusion BBS                               pruffino.com
+  Future World II                          fw2.cnetbbs.net:6800
+  Futureland                               futureland.today
+  FuturePast                               bbs.futurepast.online:1997
+  Game Master                              bbs.game-master.com
+  Gamenet BBS Network                      gamenet.synchronetbbs.org:513
+  Gate BBS (Synchronet)                    thegateb.synchro.net
+  Gate BBS (WWIV)                          thegateb.synchro.net:2424
+  Gateway BBS                              gatewaybbs.net:2023
+  Genetic-PET                              g-point.tunk.org:1025
+  Genetic-Point BBS                        g-point.tunk.org:500
+  GeoSync                                  geo.synchro.net:223
+  Ghosts in the Machine                    theunderground.us:1717
+  Ghosts of the Revolution                 67.223.99.43
+  Gibson BBS                               giaco.net:2323
+  Gloaming BBS                             gloaming.dynv6.net
+  Global Chaos BBS                         globalchaosbbs.com
+  Gods69.com BBS                           92.91.25.209:2323
+  Golden Temple, The                       bbs.iswix.com:6800
+  Goldmine Community Door Game Server      goldminedoors.com:2513
+  Gone Rogue TWGS                          roguetw.net:2002
+  Gongpit, The                             bbs.gongpit.com:2323
+  Goof's Garage                            goofsgarage.com:6464
+  Goosenet BBS                             bbs.g00r00.com
+  GP35.org                                 gp35.org:2300
+  Greenhead BBS                            bbs.greenhead.ca:2323
+  Gremax BBS                               bbs.grem.ax
+  Greywolf's Den                           greywolf.synchro.net
+  Grimoire BBS                             grimoirebbs.sytes.net
+  Grinches Realm, The                      tgr.freeddns.org
+  Grognard's Redoubt                       bbs.buckroe.me
+  Ground Control BBS                       gcbbs.net:2323
+  Guardian of Forever                      guardian.synchro.net
+  Guru BBS                                 bbs.bajer.cz:32
+  Haciend El Bananas                       haciend.com:8821
+  Hackerforce BBS                          bbs.hackerforce.de:2323
+  Hagar's Helpline                         hagars.org.uk:24
+  Halcyon BBS                              halcyonbbs.scisweb.org
+  Halls of Valhalla BBS                    hovalbbs.com:2333
+* Hammer BBS                               hammer.pablomurad.com:2324
+  Happyland                                citadel.dc540.org:23230
+  Harada Station                           mitsukoharada.com:2323
+  Hard Drive Cafe                          hdcbbs.com
+  Hated Reality                            hatedreality.homeunix.net
+  Haunted Node                             hauntednode.com
+  Hawaii BBS Atari 8 Bit                   atari-bbs.zapto.org:8888
+  Hax0r's Palace                           telnet.unknownrealm.org
+  Heatwave                                 heatwave.ddns.net:9640
+  Heights BBS                              heightsbbs.heightspc.net:6860
+  Herbies BBS                              herbies-bbs.ddns.net:2323
+  Herbies BBS II                           herbies-bbs.ddns.net
+  Herbies-BBS III                          herbies-bbs.ddns.net:2424
+* Hercules Workshop                        bbs.herculesworkshop.net
+  Hermsbbs.ddns.net                        hermsbbs.ddns.net:2300
+  HeXeD  (OBV/2 HXD HQ)                    hexedbbs.com:23999
+  Hidden BBS                               the-hidden.hopto.org:64128
+  Hidden Paradise                          hpbbs.dyndns.org
+  High Desert BBS                          highdesertbbs.ddns.net:6400
+  HispaMSX BBS                             bbs.hispamsx.org
+* HLS BBS C64                              bbs.tokacpt.pro:6400
+  Hobbit Empire                            bbs.hobbitempire.net:6501
+  Hobbit Station BBS                       wfido.ru:1234
+  Hobby Line! BBS                          hobbylinebbs.com
+  Hobby Space                              hobbyspc.synchro.net
+  Hold Fast BBS                            interzone.annexia.xyz:2323
+  Hologram Computing BBS                   sbbs.hologramcomputing.net
+  Honey-At-Home                            fido.bajtek.org
+  Hook and Rail BBS                        35.208.121.0
+  Horizon BBS                              bbs.horizonbbs.org
+  Huanian Xiaoji                           literature.twbbs.io
+  HyNET BBS                                bbs.hyena.network
+  Hysteria BBS                             bbs.retrorewind.ca
+  IB-BBS                                   bbs.ibbs.be
+  Ice Castle BBS                           ice-castle-bbs.net
+  Image64bbs.ddns.net                      image64bbs.ddns.net:6300
+  Imzadi Box                               box.imzadi.de
+  Inconsistency BBS                        bbs.jsbackus.com:2323
+  Infonet BBS                              bbs.rclabs.com.br:2323
+* Inner Fire                               bbs.innerfire.net
+  Insane Asylum BBS (1)                    tiabbs.synchro.net
+  Insane Asylum BBS (2)                    75.86.99.33
+  Insight BBS                              bbs.ihlau.net:2323
+  INTAA                                    bbs.intaa.net
+  Integrated Telecommunications Centre     itcbbs.ddns.net:23000
+  Intergalactic Loading Dock TWGS          ild-tw.com:2002
+  Internal Dimension (AmiExpress)          bbs.idbbs.ca:1581
+  Internal Dimension BBS (Mystic)          bbs.idbbs.ca:59
+  Internetking's TWGS server               home.internetking.us
+  Interstellar Scout Service               107.174.246.213:2323
+  Interstellar TWGS                        70.122.245.201:2002
+  Interzone                                bbs.interzone.cloud
+  IntraNIC                                 mx2.mexside.net:2323
+  IntraServe                               138.197.146.22
+  Iowa Student Assc. BBS (ISCA)            bbs.iscabbs.com
+  IPTIA BBS (Synchronet)                   bbs2.ipingthereforeiam.com:2323
+  ISIS Unveiled                            70.116.73.77
+  Itchy Butt BBS (Color 64)                itchybutt.org:6502
+  Jacen BBS                                bbs.jacen.moe
+  Jacob's Hideout BBS                      bbs.jacobcat.app
+* JayDawg BBS                              offthehook.sytes.net:2323
+  Jersey Jam BBS                           jerseyjam.com
+  JLR BBS                                  104.189.133.180:8888
+  Joe's Computer BBS                       joesbbs.com
+  Jolly Roger BBS, The                     bbs.thejollyrogerbbs.com:8023
+  Jungle BBS (1)                           junglebbs.com
+  Jupiter                                  jupiter.bbs.io
+  K4JTT BBS                                k4jttbbs.ddns.net:2424
+  Kalgoorlie Retro BBS                     bbs.theiguru.au:2323
+  Kats Alley                               tka.8bitboyz.com:6400
+  Kaypro-BBS                               kayprobbs.org
+  KC7STW                                   phantomrage.ddns.net
+  KCM BBS System                           zahrl.ddns.net:2023
+  KD3net                                   bbs.kd3.us
+  KD8HFX                                   bbs.kd8hfx.net
+  KEEP BBS                                 thekeep.net
+  Kernel Fortress                          kernelfortress.org
+  Kingdom's End BBS (Mystic)               bbs.kingdomsendbbs.net
+  Kingdom's End BBS (Synchronet)           sbbs.kingdomsendbbs.net
+  Kirika BBS                               andcycle.idv.tw
+  KiwiMates                                96.231.233.47
+  KK4QBN BBS                               kk4qbn.synchro.net
+  Korenblom                                bbs.korenblom.nl
+  KR4KPA's Corner                          bbs.kr4kpa.com
+  Kraaby Gamer BBS                         kraaby.synchro.net
+  Kuehlbox                                 kuehlbox.wtf:23033
+  L.O.R.D. Town                            telnet.lord.town:2323
+  L33TEST                                  bbs.l33test.com
+  Lab BBS, The                             bbs.dicksonlabs.net:2325
+  Land of the Lost                         landofthelost.ca:2300
+  Landover BBS                             landover.synchronetbbs.org
+  Last Rangers' BBS                        lastrangers.com
+  Last Telegraph Office                    bbs.acornabbey.us:2323
+  LateNight DiversiDial                    latenight.diversidial.com:313
+  Legends of Yesteryear                    furmenservices.net:2323
+  Lehigh Valley Vintage Computer Club      bbs.lightly-salted.com:8023
+  Leisure Time BBS                         bbs.riddells.net:10023
+  Level 29                                 bbs.fozztexx.com
+  Lexicon BBS (Image BBS)                  lexiconbbs.com:6400
+  Liane BBS                                bbs.vslib.cz
+  LinuxMC BBS                              bbs.linuxmc.root64.de:53924
+  Liquid Digital                           107.220.168.189
+  Live Wire BBS                            livewirebbs.com:1025
+  LNRC-IN Boards                           board.lnrcbbs.net
+  Local Yocal BBS                          localyocalbbs.com
+  Lodge BBS                                hcow.dynu.net:8888
+  Looney Bin BBS!                          looneybinbbs.com:2023
+  Lord Jord's Board BBS                    bbs.lordjord.xyz:8888
+  Lord Raptor's Domain                     150.221.218.212
+  Lord.stabs.org                           lord.stabs.org
+  Lost Caverns BBS                         tlcbbs.dynu.net:6400
+  Lost Chord BBS (Commodore BBS)           tlcbbs.synchro.net:6400
+  Lost Chord BBS (Searchlight BBS)         tlcbbs.synchro.net:6023
+  Lost Crypt BBS                           bbs.lostcrypt.com
+  Lostways BBS                             98.144.7.205
+  Love Of Net Endless (Chinese)            bbs.qeeai.com
+  LowCrash DEV BBS                         bbs.lowcrash.dev:8888
+  Lunar Outpost                            lunarout.synchro.net:8023
+  Lunatics Unleashed BBS                   lunaticsunleashed.ddns.net:2333
+  Lytical HackFund BBS                     134.209.40.1:31337
+  M. Station                               mstation.servebbs.com
+  M0n.de BBS                               172.105.27.143
+  Machdyne BBS                             206.189.226.31
+  Mad Hatters BBS                          bbs.canerduh.com:23903
+  Madman with a Blue Box                   madmanbbs.ddns.net
+  MadWorld BBS                             www.madworldbbs.com:52146
+  Magic Systems                            bbs.magicbbs.eu:6323
+  Magnum BBS                               magnumbbs.net
+  Maiks Place BBS                          bbs.maik.ch:2323
+  MajorBBS Official Demo BBS               bbs.themajorbbs.com
+  Malte                                    bbs.swedishchef.org
+  ManetherenWG                             24.3.154.248
+  Maniac Zone                              tmz.synchronetbbs.org:513
+  Manic Modem                              manic-modem.com
+  Mark Van Daele's TWGS                    game.tw2002.net
+  Master Boot Record                       mbrserver.com
+  Mastodon                                 mastodon.uy
+  MaxBBS                                   maxbbs.ddns.net:24023
+  MBBS.dev                                 mbbs.dev
+  Mbpeikert                                mbpeikert.ddns.net
+  MBSE Professional Dev BBS                phoenix.bnbbbs.net:2323
+  Medusa BBS                               medusagaming.ca:230
+  Mega BBS Public BBS System               themegabbs.ddns.net:6400
+  Megadodo Publications                    megadodo.online:4242
+  Mel's Diner                              199.195.254.241:6800
+  Memphis TW BBS                           bbs.memphistw.org
+  Metal Zone                               tmzbbs01.synchro.net
+  Metro Olografix                          bbs.olografix.org
+  MeuLab BBS                               bbs.meulab.fun
+  MicroBlaster TWGS                        microblaster.net:2002
+  Microtown BBS                            microtownbbs.com:6400
+  Midnight Lounge                          midnightlounge.online
+  Mimac Rebirth                            mimac.bizzi.org:2323
+* Mind's Eye BBS                           themindseyebbs.com:2323
+  Miskatonic BBS                           timrouter.dns.army:2323
+* Missing Links                            bbs.mlinks.com
+  Miya Net                                 miyanet.moe
+  Mizuki Community (Newsmth BBS)           bbs.newsmth.net
+  MMN                                      web.mmn.ca
+  Modemo Tider                             modematider.selstam.nu:50023
+  Modern Retro, The                        higgshightech.org:2323
+  Moe's Tavern                             moetiki.ddns.net:27
+  Mojo's World BBS                         mojo.synchro.net
+  Monochrome                               mono.org
+  Monterey BBS                             montereybbs.com
+  Montreal Greek Times BBS                 bbs.greektimes.ca
+  Moon Base Alpha (TWGS)                   mba.dnsalias.com:2002
+  Moon Base Alpha (VADV)                   mba.dnsalias.com
+  MorningSide Mortuary                     mortuary.ddns.net
+  Mouth of Hell BBS                        mouthofhell.duckdns.org
+  Mozy's Swamp and Red Dwarf BBS           bbs.mozysswamp.org
+  Mozy's Swamp and Red Dwarf TWGS          bbs.mozysswamp.org:24
+  MtlGeek (Synchronet)                     mtlgeek.synchro.net
+  MtlGeek (TWGS)                           mtlgeek.synchro.net:2002
+  Muffkin's Palace                         hcow.dynu.net:2323
+  Muinet                                   muinet.com:2323
+  Multi Nube Internet Services             multinube.net
+  Murphy BBS                               meteo.leopedone.it:2023
+  Music Station                            home.bsrealm.net
+  Mutiny BBS (1)                           mutinybbs.com:2332
+  Mutiny BBS (2)                           mutiny.cigdangle.com:65023
+* Mutiny Brazil                            bbs.retronet.com.br:2323
+  Mutiny Community                         mutinybbs.com:2300
+  Myndgame BBS                             bbs.themyndgame.com
+  Mysmth BBS                               bbs.mysmth.net
+  Mysteria Majicka BBS                     majicka.at2k.org:1955
+  Mystic Hobbies                           mystic-hobbies.com
+  Mystic Night BBS                         68.36.73.125
+  Mystic Realms                            mysticrealms.ddns.net:11000
+  Mystic Rhythms BBS                       mystic.wwivbbs.org
+  Mystical Realm BBS                       mysticalrealmbbs.com
+  Mythical Kingdom Tech BBS                bbs.mythicalkingdom.com:3000
+  Mythical Kingdom Tech SBBS               bbs.mythicalkingdom.com:5023
+  Mythology BBS                            mythologybbs.com:6984
+  Naclcon BBS                              naclconbbs.net
+  Nanyang Inn                              bbs.nykz.net
+  Nate's TWGS Server                       140.177.205.6:2002
+  NCKU CCNS                                bbs.ccns.ncku.edu.tw:3456
+  NE BBS                                   nebbs.servehttp.com:9223
+  Necro-Cyber                              bbs.abraxas.wtf
+  Needspace BBS                            needspace.us
+  Nemethsphere BBS                         nemethsphere.ddns.net
+  Neo-Vintage BBS                          bbs.delorted.com
+  Neonet                                   broperators.com:1025
+  NerdRage BBS                             nerdragebbs.ddns.net
+* Netlink                                  netlink.africa
+  Netpoint BBS                             netpoint.webhop.me
+  Netpoint TWGS                            netpoint.webhop.me:2002
+  Nettwerked BBS                           nettwerked.synchronetbbs.org
+  NetVillage Sysop Community               96.231.233.50
+  Neutral Zone TWGS                        countsflix.com:2002
+  Never Never Land BBS                     neverneverlandbbs.com:2323
+  New World of the Internet                209.141.35.127
+  News BBS                                 bbs.dosnetz.de:3232
+  NewsNetOnline.org                        47.32.85.161
+  Newton City                              bbs.newtoncity.org
+  Nexus BBS                                nexus.aefinity.io
+  Nieltown BBS                             nieltown.dyndns.org
+  Night Owl BBS                            nightowlbbs.ddns.net:6400
+  Nightbite BBS                            nightbite.redirectme.net:2323
+  Nightfall                                bbs.coppens.family
+  NightFox BBS                             bbs.nightfox818.com
+  Nightwire BBS                            144.91.91.30:8888
+  Nikom BBS                                bbs.nikom.org:2323
+* Nimbus BBS                               nimbus.synchronetbbs.org
+  Nite Eyes BBS (Mystic)                   bbs.lizardmaster.com
+  Nite Eyes BBS (Synchronet)               107.152.35.11
+  NiteLite BBS                             nitelite.ddns.net:9000
+  No Carrier BBS                           bbs.wehack.net
+  No Signal BBS                            217.154.107.144
+  Noise Forest BBS                         tnf-bbs.net
+  Non-Existant BBS                         184.99.42.197
+  NORE BBS                                 vetromac.dyndns-ip.com:2323
+  Northern BBS                             bbs.thediamonds.org:2323
+* Northern Lights BBS                      194.163.226.118
+  Northern Palace                          thenorthernpalace.com:2020
+  NostalMania                              nostalmania.com
+  Novanet BBS                              novanetbbs.ddns.net
+  Noverdu BBS                              noverdu.com
+  NoWhere TWGS                             joestavern.ddns.net:2002
+  Nuage BBS Computer System                bbs.nuageinfo.com
+  Nuclear Club                             nuke.club:513
+  Oasis BBS                                oasisbbs.hopto.org:6400
+  OETELX BBS                               oetelx.nl
+  Off The Wall                             offthewall.dmxrob.net
+  Offgrid Holdout BBS                      bbs.offgridholdout.org:2524
+  Oiran Alien Museum                       libido.cx
+  Old Highland Borg                        ohb.synchronetbbs.org
+  Old Time's Sake BBS                      otsbbs.ddns.net:2323
+  Oldest Future Object                     ofo.tw
+  Olympus BBS                              olympus.hermesbbs.com:2300
+  Omniverse BBS                            omniversebbs.com:3237
+  ON3PLZ BBS                               bbs.on3plz.net
+  Onix BBS                                 onixbbs.servebbs.com:2525
+  Open TW Server                           games.opentw.org:2002
+  Operation Ivy BBS                        opivy-bbs.com
+  Optical Illusion BBS                     optical.c64bbs.nu:64128
+  Orchestra BBS                            sacrebase.mywire.org:486
+  Oshaboy BBS                              top-swadba.de:2323
+  Oubliette BBS                            matrix.silaseacret.com:8888
+  Outer Limits, The                        outerlimitsbbs.duckdns.org
+  Outpost 9 BBS                            bbs.outpost9.co:2023
+  Outpost BBS                              bbs.outpostbbs.net
+  Outwest BBS                              outwestbbs.com
+  Over The Brink                           brinkbbs.org
+  OWCES                                    47.166.101.67:2323
+* P2i Lab                                  bbs.p2i-lab.com:6400
+  Palantir BBS                             palantirbbs.ddns.net
+  Paradox BBS (1)                          paradoxbbs.synchronetbbs.org:513
+  Parasite                                 www.kimmoviitanen.fi:2323
+  Part-Time BBS                            ptbbs.ddns.net:8000
+  Particles! BBS                           particlesbbs.dyndns.org:6400
+  Party Bowl BBS                           partybowlbbs.ddns.net:2323
+  Path Unknown BBS                         pathunknown.net
+  Pebkac.lol                               pebkac.lol
+  Penalty Box BBS                          thepenaltybox.org
+  PepsiCola                                23.118.36.39:2023
+  Pesto BBS                                bbs.pewp.us
+  Petit Caillou BBS                        bbs.jayscafe.net:6402
+  PETSCII.NW                               petscii.neuraweb.io:6400
+  Phantasm                                 phantasm.bbs.io:4489
+  Phantom BBS                              bbs.phantombbs.info:2323
+  Pharcyde BBS                             bbs.pharcyde.org
+  Phaseshift                               174.1.49.147:2323
+  Phatstar Teleporter                      198.71.48.13:7777
+  Phoenix BBS (1)                          phoenix.bnbbbs.net
+  Phoenix BBS (2)                          hello.phoenixbbs.uk:6502
+  Phoenix BBS (3)                          76.180.235.16
+* PhoneNet BBS                             bbs.phonenet.net
+  Phospher BBS                             bbs.phospher.com
+  PhreakNet                                bbs.phreaknet.org
+  Piranha BBS                              blackflag.acid.org:27
+  Pixelgrounds BBS (Enigma 1/2)            bbs.pixelgrounds.net:8888
+  Pixelgrounds BBS (Worldgroup)            bbs.pixelgrounds.net:8887
+  Plasma Sphere BBS                        bbs.halium.com
+  Play LORD                                playlord.org
+  PlayMM_dev                               157.250.206.117:2323
+  PlayPen BBS                              playpenbbs.com
+  Plop Shop                                plopshop.top:8888
+  PMF BBS                                  bbs.venerandi.it
+  Poignant Beacon (Pharos BBS)             bbs.pharos.rocks
+  Port of Call BBS (Image)                 pocbbs.duckdns.org:6400
+  Port of Call BBS (Renegade)              pocbbs.duckdns.org
+  Port of Call BBS (Synchronet)            pocbbs.duckdns.org:2323
+  Portfolio BBS (Atari Portfolio)          pofobbs.ddns.net:992
+  Power BBS                                bbs.powerbbs.com
+  Private Heaven II                        bbs.sydbolton.ca:6502
+  Pro-Kegs                                 proline.ksherlock.com:6523
+  Project Luminiferous Aether              luminiferousaether.tel
+  Protectorate BBS, The                    73.252.135.162
+  Protoweb BBS                             warpstream.org
+  PSC                                      psc.servebeer.com:6870
+  Psych Ward                               3.19.240.72
+  Public Electronic Net Info System        penisys.online:6502
+  Pweck's Retreat                          bbs.pwecksretreat.com:2332
+  QL Dump                                  86.12.24.168
+  Quantum Wormhole, The                    bbs.erb.pw
+  Quazar BBS Door Game Server              quazarbbs.dynu.net:2523
+  Quest TWGS                               thequesttwgs.game-host.org
+  Ragnarok's BBS                           crm.bertonmoreno.com.ar:23021
+* Rainbow's End                            therainbowsendgs.ddns.net
+  Ralser Lab BBS & BBSradio                euklid.ddns.net:5745
+  RapidFire                                rapidfire.hopto.org:64128
+  Rats Den BBS                             bbs.catracing.org:6840
+  Raven of the Storm                       50.20.127.213
+  Raveolution                              raveolution.hopto.org:64128
+  RayzerNET BBS                            connect.rayzer.net:2112
+  Razzpie BBS                              razzpie.ddns.net:2300
+  RBB Systems Int'l                        rbb.fidonet.fi:32
+  RC-BOX                                   rc2014.ddns.net:2014
+  React BBS                                react-bbs.nikoh.it:2323
+  Realitycheck BBS                         realitycheckbbs.org
+  Realm BBS                                therealm.synchro.net
+  Realm of Darkness                        bbs.trod.org
+  Realm of Serion                          connect.serionbbs.com
+  Red Ghost BBS                            87.106.7.15
+  ReichBBS                                 reich.familyds.net
+  Reign of Fire                            call.rofbbs.com:6800
+  Reign of Fire II                         call.rofbbs.com:6400
+  Reign of Fire III                        call.rofbbs.com:8502
+  Reliable Link                            relink.netbbs.org:2323
+  Retro Archive                            bbs.retroarchive.org
+  Retro BBS                                retro.nedmr.com:2323
+  Retro Running BBS                        retrorunning.ddns.net:8880
+  Retro Tech Haus                          bbs.retrotech.haus
+  Retro Unboxers                           flashbackbbs.sytes.net:6502
+* Retro Varese                             bbs.alecama.link
+  Retro16 BBS                              mail.drf-solutions.net
+  Retro32 BBS                              bbs.retro32.com:1337
+  Retroaktiv BBS                           retr0aktiv.com
+  RetroBoard BBS                           bbs.retroboardbbs.com:2323
+  Retrocampus BBS                          bbs.retrocampus.com
+  Retroconnect.org                         retroconnect.org
+  RetroDigital BBS                         rdnetbbs.com
+  Retrogaming Activities                   react-bbs.nikoh.it:2323
+  Retrograde BBS                           rtg.dyndns.biz:6428
+  Retrograde II BBS                        cib.dyndns.org:6404
+  RetroLair BBS                            retrolair.amigaretro.net:6800
+  RetroSwim BBS                            ezycom.retroswim.net:2323
+  Revenant BBS                             revenantbbs.com
+  Reverse Polarity                         revpol.lovelybits.org:1337
+  Revertive Pulse                          revertivepulse.net
+  Ricks BBS                                ricksbbs.synchro.net
+  Rise N' Shine                            rns.risenshinebbs.com
+  RMSBBS                                   187.61.237.55
+  Rolling BBS                              rollingbbs.ddns.net
+  Roon's BBS                               bbs.roonsbbs.hu:1212
+  RougeNet BBS                             bbs.roguenet.work:8888
+  Rougue BBS (Chinese)                     35.201.128.35
+  Roysdon.net TWGS                         tw2002.roysdon.net:2002
+  Rusty Mailbox                            trmb.ca:2030
+  S.W.A.T.S. BBS                           swatsbbs.ddns.net:2323
+  Sanctuary BBS                            sanctuary.zapto.org:1541
+  Sanctum II BBS (1)                       sanctumbbs.com
+  Sanctum II BBS (2)                       sanctumbbs.com:6502
+  Sandnes BBS                              stokmarknes.org:24
+  Sands of Time                            rayyeargin.com
+  Santronics R&D Beta Site                 update.winserver.com:24
+  Santronics Software                      online.winserver.com:24
+  Satellite4                               satellite4.dynu.net:6400
+  Saturn 5                                 bbs.saturn5bbs.com
+  SBB Systems                              bbs.sbbsystems.com:8888
+  SBDS                                     bbs.sbdsdev.com
+  ScanNet BBS                              scannetbbs.myddns.me:6400
+  Scene List (1)                           scenelist.org
+  Scene List (2)                           ftp.scenelist.org:4000
+  Scratched Reality                        reality.throwbackbbs.com:2323
+  SD2IEC Test BBS                          cib.dyndns.org:6403
+  SDF-1 BBS                                bbs.sdf1.net:5023
+  Sea Breeze Gaming Network (TWGS)         seabreeze.servegame.com:2002
+  Sea Breeze Gaming Network (Worldgroup)   seabreeze.servegame.com
+  Second Reality Telnet                    20forbeers.com
+* Sector 697                               73.101.88.26:2323
+  Shadow BBS                               shadowbbs.com
+  Shadowland BBS                           shadowlandbbs.eu
+  ShadoWorks BBS                           bbs.shadoworks.net
+  Shadowscope                              shadowscope.noip.us
+  Shift-Bits BBS                           bbs.shift-bits.com:2000
+  Shipwrecks & Shibboleths                 shibboleths.org:800
+  Shurato's Heavenly Sphere                shsbbs.net
+  Sidir's BBS                              www.sirdir.ch:8888
+  Silent Node BBS                          silentnode.ddns.net:6400
+  Silfen Path BBS                          bbs.silfenpath.com
+  SiliconUnderground                       siliconu.com
+  Silvermere                               silvermerebbs.org
+* Sim Lives                                simlives.net
+  Sinclair Retro BBS                       retrobbs.sinclair.homepc.it
+  Sinner's Heaven                          207.246.74.70
+  Sinusoid                                 188.61.246.69:2323
+  Skara Brea                               80.7.90.17:31337
+  Skynet Access Node                       ligand.su:2323
+  Slackers BBS                             slackers.ovh:2323
+  Slime City BBS                           bbs.retrohack.se
+  Slimelite BBS                            slimelite.wiredeyes.net:6023
+  SlipStream BBS                           slipstreambbs.net
+  Slumberland                              bbs.slumberland.org
+  Sneezless' BBS                           bbs.sneezless.com
+  Snobsoft BBS                             snobsoft.de:6401
+  Soft Solutions                           bbs.softsolutions.net.br:2023
+  Solarflow BBS                            solarflow.dynu.net:2300
+  Sotano MSX BBS                           sotanomsxbbs.org
+  Sounds of Silence BBS                    sos-bbs.net
+  South Central                            southcentral.se:1023
+  SouthEast Star                           sestar.synchro.net
+  Southern Amis                            southernamis.ddns.net
+  Spaghetti Hut                            spaghettihut.amigaretro.net:6800
+  Spectrum Next BBS                        bbs.zxnext.uk:2323
+  Spectrum Syntax                          tactic.emindtek.com
+  Splatter Haus                            splatter.haus:666
+  Squared Circle BBS                       45.79.93.198
+  Star Collision BBS                       scbbs.nsupdate.info:61023
+  Star Flight BBS                          stateoftheark.ca:1990
+  Star Killer's TWGS                       sk-twgs.com:2002
+  Star Mansion Returns                     viewneye.net:2323
+  Starbase 11 BBS                          bbs.starbase11.de:2323
+  Starbase 21                              bbs.starbase21.net
+  Starship Junkyard                        bbs.starshipjunkyard.com
+  Starship Junkyard (Mystic)               bbs.starshipjunkyard.com:2323
+  Steven's Hive BBS                        stevensbbs.stevenshive.xyz
+  Storm BBS                                telnet.stormbbs.com 
+  Stormgate BBS                            stormgate.synchronetbbs.org
+  Strange Planet BBS                       strangeplanet.org:6800
+  Street Corner BBS                        streetcorner.ddns.net:6400
+  Strip It To Ride                         stripittoride.club:9000
+  Subcarrier BBS                           subcarrier.ignorelist.com:2323
+  Subhuman                                 subhuman.ddns.net:1338
+  Sunset City                              178.105.20.174
+  Super Dimension Fortress (SDF-1)         sdf.org
+  Surf Shop BBS (1)                        ssbbs.ddns.net:6510
+  Surf Shop BBS (2)                        ssbbs.ddns.net:6502
+  Sursum Corda TWGS                        sursum-corda.com:2002
+  Sursum Corda! BBS                        sursum-corda.com
+  Swap BBS                                 dose.0wnz.at
+  SWATS BBS                                swatsbbs.ddns.net:2323
+  Swedish User Group Of Amiga              suga.se:42512
+  SWIBBS                                   swibbs.swiowa.tech
+  Swifty BBS                               bbs.swiftycode.ca:2323
+  SwissIRC BBS                             bbs.swissirc.net
+  Swords Of Chaos Forever BBS              bbs.soc4ever.com
+  Synaptic Recluse BBS                     75.164.252.57:8888
+  SynchroGeek                              home.echristopherson.com
+  Synchronix                               nix.synchro.net
+  Synerchat                                synerchat.com
+  Sysop Solaris Dot Com (Menu)             sysopsolaris.ddns.net:2323
+  System One BBS                           cib.dyndns.org:6491
+  Taco Pronto                              tacopronto.bbs.io
+  Tails1154 BBS                            bbs.tails1154.com:9998
+  Tandem Labs BBS                          tandemlabs.jp
+  TARDIS BBS                               bbs.cortex-media.info
+  Tartarus BBS                             bbs.martincanto.com
+  Tassie Bob BBS                           bbs.tassiebob.com:2323
+  Techrono BBS                             techrono.synchro.net
+  Techware                                 bbs.techware2k.com
+  TelBox                                   telbox.net
+  Telehack                                 telehack.com
+  Telephreak BBS                           bbs.telephreak.org
+  Teletype BBS                             teletypegames.org:2323
+  TelnetBible.com                          telnetbible.com:6400
+  Tempest Fury BBS                         tempestfury.d2g.com
+  Terra Brasilis                           tbrasilis.ddns.net:23000
+  The Cellar BBS                           thecell.ar:1040
+  Theoretically BBS                        97.238.247.81:60723
+  Third Age TWGS                           3rdagetwgs.freeddns.org:2002
+  This Old Cabin (English)                 bbs.thisoldcabin.net:6464
+  This Old Cabin (Swedish)                 bbs.thisoldcabin.net:2323
+  Three Blind Mice                         threeblindmice.synchronetbbs.org
+  Throwback BBS                            bbs.throwbackbbs.com
+  Thunder BBS                              149.56.47.118:1023
+  Thunder Storm BBS                        thunder-storm.ca:10023
+  Thunder Storm TWGS                       thunder-storm.ca:52002
+  Thunder-Line BBS                         thunder.synchro.net
+  Tigernet BBS                             tigernet.dewindt.us
+  Timbernet BBS                            bbs.timbernetbbs.com:2323
+  Time Air BBS                             clients.renebates.com
+  Time Traveler                            timetraveler.redirectme.net
+  Time Warp BBS                            twb.wrgnbr.com:6896
+  Time Warp of Future                      time.synchro.net:24
+  Timelord BBS                             teehill.adirondackpc.com:2020
+  Tingtao (Chinese)                        bbs.tingtao.net
+  Titantic BBS Telnet, The                 ttb.rgbbs.info
+* Tobys Pink BBS                           tluhtmntkwexale3.myfritz.net:6400
+  Tomato Place                             bbs.tomato.place:8888
+  TOMBBS                                   bbs4eva.thomasfederico.dev
+  Tomcat BBS                               tomcatbbs.ddns.net:2323
+  Too Lazy BBS                             toolazy.synchro.net:2323
+  Tool Shed                                toolshed.synchro.net:2323
+  Tower of Rassilon                        bbs.towerofrassilon.net:6800
+  Toxic Laboratory BBS                     toxicbbs.com
+  TQPS                                     tqps.ddns.net
+  Trade Wars Academy TWGS                  tradewarsacademy.com:2002
+  Transfer Interruped BBS                  news.belchi.org:2323
+  TrapDoor BBS                             trapdoor.synchro.net
+  Trashbyte Research                       research.trashbyte.com:8888
+  Triangles Mafia                          bbs.trianglesmafia.com
+  Tsinghua Univ. (Fengqiao Stn.)           bbs.cs.nthu.edu.tw
+  TuxedoCat Lounge                         bbs.tuxedocatbbs.com:2323
+  TW Lounge BBS                            bbs.twlounge.net
+  Twilight BBS                             129.151.218.124:2323
+  Twilight Zone                            tzone.nxly.org:5000
+  Twilightnode                             twilightnode.org
+* Twist of Shadows                         twistofshadows.tel:2323
+  Twixed BBS                               twixed.net:62323
+  Two Girl BBS                             bbs.2girl.net
+  Two Mice (Chinese)                       bbs.twomice.net
+  Type-42 BBS                              71.194.5.210:2323
+  Ultimate World Online BBS                24.3.35.148
+  Uncensored!                              uncensored.citadel.org
+  Undercurrents BBS                        undercurrents.io:8088
+  Underground BBS, The                     www.theunderground.us:10023
+  Undermine BBS                            bbs.undermine.ca
+  Undernet BBS                             undernet.uy
+  Unicyber BBS                             bbs.unicyber.co.uk:2323
+  Unix-Bit BBS                             x-bit.org:1336
+  Unleashed BBS                            www.unleashedinet.org
+  UORealms BBS                             bbs.uorealms.com
+  US 99 BBS                                bbs.quinnnet.org:513
+  UserClub BBS                             userclub-bbs.com
+  USS Excelsior BBS                        excelsiorbbs.ddns.net:2000
+  Util's Retro BBS                         retro.setsuid.net:8221
+  Uzi Suicide                              uzisuicide.servebbs.org
+  V01d C1ph3r                              bbs.canerduh.com:23056
+  Vague BBS                                vague.ddns.net
+  Valley BBS (2)                           valley64.com:6400
+  Vault BBS                                thevaultbbs.ddns.net:2323
+  Veleno BBS                               velenobbs.net
+  Verify-Nebula                            verify-nebula.kicks-ass.net
+  Vertrauen                                vert.synchro.net
+  Video Game Nirvana                       bbs.videogamenirvana.com
+  Violeti BBS                              violetyggdrasil.live:1144
+  Viper BBS, The                           theviperbbs.ddnsfree.com
+  Viper's Pit TWGS                         sk-twgs.com:2002
+  Virtual Cove BBS                         vcovbbs.synchro.net:6818
+  VK7HDM's BBS                             workstation.ddmcomputers.com.au:2323
+  VOID BBS                                 voidbbs.com
+  Vortex BBS (1)                           vortexbbs.com
+  Vortex BBS (2)                           vortex.redirectme.net:3777
+  WABAC Machine BBS                        wabac.ccsnet.com
+  War Ensemble BBS                         warensemble.com
+  Wastelands BBS                           wastelands-bbs.net:2323
+  Wastelands BBS II                        wastelands-bbs.net
+  Weather Station BBS                      bbs.weather-station.org
+  Weather Viewdata                         weather.viewdata.no:16651
+  Weed Net                                 weednet.synchronetbbs.org:513
+  Westland BBS                             bbs.korenblom.nl
+  Westwood BBS                             westwoodbbs.net:64738
+  Whisky Lover's Amateur Radio BBS         wd1cks.org
+  Who Dares Wins Amiga BBS                 whodareswinsbbs.uk
+  Wicked Garden BBS                        wgbbs.ddns.net
+  Wildcat Demo Server                      demo.winserver.com:24
+  Wildcat's Castle BBS                     bbs.wccastle.net:2424
+  Wildcat's Castle BBS (2)                 bbs.wccastle.net:2425
+  Willamette Apple Connection (WAC) BBS    wacbbs.ddns.net:6502
+  Willow Creek BBS                         willowcreekbbs.dynu.net:6400
+  Wintermute BBS                           wintermutebbs.ddns.net
+  Wizard's Castle                          wccastle.synchro.net:24
+  Wizard's Rainbow                         wizardsrainbow.com
+  Wizzy BBS                                wizzybbs.win
+* Wolf's Lair                              bbs.wolfslair.dns2go.com
+  WORD BBS                                 wordbbs.hopto.org:64128
+  Worlds Apart (TWGS)                      tw.worldsapart.net:2002
+  Wormhole II BBS                          wh2bbs.us:2321
+  Wreck Hall                               bbs.wreckhall.net
+  Wretched Beagle BBS                      bbs.wretchedbeagle.com
+  Wrong Number ][ BBS                      wn2.wrgnbr.com
+  Wrong Number ][ BBS Retro 1993!!         wn6.wrgnbr.com:6411
+  Wrong Number ][ V2.0                     cib.dyndns.org:6405
+  Wrong Number ]I[ BBS                     wn3.wrgnbr.com:6400
+  Wrong Number IV BBS                      wn4.wrgnbr.com:3000
+  X-Bit BBS                                x-bit.org
+  X/84 BBS                                 1984.ws
+  X65.zone                                 area51.osiedlowa.org.pl:18888
+  Xibalba                                  xibalba.l33t.codes:44510
+  Yak Station BBS                          bbs.mycrowd.ca
+  Z80                                      bbs.probosci.de:3339
+  Zelch BBS                                coffeemud.net:6502
+  ZenBBS                                   zen.kawasu.wtf
+  Zenolab                                  zenolab.synchro.net
+  ZeroShock BBS                            zeroshock.us
+  Zeus BBS                                 192.243.111.121:2323
+  Zombie Zone                              hcow.dynu.net:1923
+* Zone BBS                                 zonebbs.net:2323
+  Zoombrau                                 zoombrau.com:9223
+  Zot TWGS                                 tw2002.zot.org:2002
+  Zruspa's BBS                             bbs.zruspas.org 
+ 
+--------------------------------------------------------------------------
+ 
+Added in the past 30 days: 41
+TOTAL SYSTEMS LISTED     : 1074
+ 
+[END OF LIST]
