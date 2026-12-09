@@ -1,0 +1,15 @@
+{
+  "name": "bbs-infinity",
+  "private": true,
+  "description": "BBS/∞: an AI-generated, browser-native Bulletin Board System.",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "test": "node --test scripts/check-agent-setup.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.17"
+  }
+}
