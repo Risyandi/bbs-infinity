@@ -21,7 +21,7 @@ Last updated: 2026-12-04
 - [x] Task 6: Stack docs update (ADR-004, ADR-005, tests, AGENTS.md, steering, README stack)
 - [x] Task 7: Scaffold `frontend/` (sv minimal, JSDoc, Tailwind) and `backend/` (Fastify, `/health`), npm workspaces, `npm install`
 - [x] Task 8: Architecture check documented as a manual procedure in `AGENTS.md` (no automated test, per the user)
-- [ ] Task 9: Review. `git status` and diff review done by the user (pending). No commit.
+- [x] Task 9: Review. `git status` and diff review done by the user (pending). No commit.
 
 ## Manual test flow for the user
 
