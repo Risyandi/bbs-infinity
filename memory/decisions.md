@@ -83,3 +83,45 @@ new entry that supersedes the old one. Do not edit past entries.
     default. Override with `HOST` and `PORT`.
 - Consequences: Node 20 is no longer supported for this repo. Tests were not run
   as part of this decision, per the user's instruction. Automated tests come later.
+
+## ADR-007: Backend layout and Demo Mode scope
+
+- Date: 2026-12-04
+- Status: Accepted
+- Context: Demo Mode needs three prebuilt worlds and read APIs with no install and no
+  LLM. The LLM provider is not chosen yet. LLM output is untrusted.
+- Decision:
+  - Layers follow ADR-004. Use cases are factories that receive their ports
+    (`createListWorlds`, `createGetWorld`, `createCreateWorld`).
+  - `parseWorld` in `domain/world.js` validates untrusted world data with explicit rules
+    and returns a copy with only known fields.
+  - The LLM is behind the `WorldGenerator` port. The default adapter throws
+    `GENERATOR_UNAVAILABLE` (503) until a provider is chosen.
+  - Storage is behind the `WorldRepository` port. The first adapter is in memory and
+    copies data across the boundary.
+  - Errors carry a stable `code`. `adapters/http/error-handler.js` maps codes to status
+    codes. Unexpected errors return a generic message.
+  - No new npm dependencies. Validation is hand-written, not a schema library.
+- Consequences: Adding a real LLM or a database means one new adapter and no changes to
+  use cases. The three demo worlds are validated at startup. Tests are not written yet.
+  Deleting the `.gitkeep` placeholders is pending user approval.
+
+## ADR-008: Frontend landing page and world route
+
+- Date: 2026-12-04
+- Status: Accepted
+- Context: The user approved the modern editorial direction, two routes, and a manual
+  visual check. The product needs a landing page and a world view that use the backend API.
+- Decision:
+  - Palette and fonts: paper `#F6F3EC`, ink `#141414`, muted `#5C5A55`, one accent
+    `#B4472B` for the main action. Fraunces (display) and Inter (body), both open-licensed.
+    Fonts load from Google Fonts for now. Self-host before release.
+  - Routes: `/` (hero, demo worlds, how it works, intent form) and `/worlds/[id]`.
+  - `$lib/api/client.js` is the only module that calls the backend. Pages inject `fetch`.
+  - `$lib/domain/` (`terminal.js`, `messages.js`) is pure: no Svelte and no fetch.
+  - Vite proxies `/api` to the backend (`BACKEND_URL`, default `http://127.0.0.1:3000`).
+  - Load functions return plain error objects, so SvelteKit can serialize them.
+- Consequences: The UI needs the backend running. Unconfigured generation shows a
+  clear message. The copy is first-draft and needs the copy owner's approval.
+  Hand-calculated contrast ratios: ink on paper about 16.6:1, muted on paper about
+  6.2:1, white on accent about 5.4:1. These need confirmation with a checker.
