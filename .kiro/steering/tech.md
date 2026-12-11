@@ -12,7 +12,8 @@ Approved stack (ADR-004 in `memory/decisions.md`):
 - Rendering and command parsing: local, deterministic code in the frontend domain layer.
 - LLM provider: TBD. Keep all LLM calls behind one backend port.
 - Tests: `node:test` for the backend and setup checks. Vitest for the frontend.
-- Hosting: TBD.
+- Hosting: TBD. The telnet bridge needs a long-running Node process with WebSockets, so serverless hosts do not fit.
+- Terminal: `@xterm/xterm` 6 (the old `xterm` package is deprecated). Telnet bridge: `@fastify/websocket`.
 - Language: JavaScript with JSDoc types (ADR-006). Do not add TypeScript source files.
 
 Dependencies are allowed for the approved stack. Each new package needs a reason in `memory/decisions.md` (ADR-005).
