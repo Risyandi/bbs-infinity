@@ -9,6 +9,9 @@
   generated from the world's parameters.
 - **Telnet BBS guide**: The list published by telnetbbsguide.com. Used as
   source material in `bulletin-board-system/`.
+- **Directory**: The 1,074 listed systems, imported into `backend/src/data/bbs-directory.json`.
+- **Telnet bridge**: The backend WebSocket route that relays bytes between the browser terminal and a BBS.
+- **CP437**: The DOS character set most BBSes send. It holds the box-drawing and shading characters.
 - **Structured state**: The JSON the LLM returns. The local renderer turns it
   into the BBS screens.
 - **Steering**: Kiro's persistent project context files in `.kiro/steering/`.
