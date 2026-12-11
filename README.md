@@ -16,15 +16,36 @@ parameters, and sysop replies update to match.
 
 ## Try it
 
-Open the demo link. No install, no login. Demo Mode has three prebuilt
-worlds, so you can explore instantly.
+Open the site. The home page is a directory of every system in the Telnet BBS
+Guide. Pick one and press Connect to dial in from your browser, with its real
+ANSI login screen in an 80×25 terminal. No client to install.
+
+The AI worlds are on the Demo page. No install, no login. Demo Mode has three
+prebuilt worlds, so you can explore instantly.
+
+## Run it locally
+
+```
+npm install
+npm run dev -w backend    # http://127.0.0.1:3000
+npm run dev -w frontend   # http://localhost:5173
+npm test
+```
 
 ## Stack
 
-Frontend: SvelteKit with Tailwind CSS v4. Backend: Fastify 5 on Node.js 22.17 or
-newer. The LLM generates content and state. Local code handles rendering,
-command parsing, and game rules. The code follows clean architecture and
-separation of concerns.
+Frontend: SvelteKit with Tailwind CSS v4, and xterm.js for the terminal. Backend:
+Fastify 5 on Node.js 22.17 or newer. The backend bridges browser WebSockets to
+telnet. It only connects to listed systems on public addresses. The LLM
+generates content and state. Local code handles rendering, command parsing, and
+game rules. The code follows clean architecture and separation of concerns.
+
+## Credits
+
+- BBS listings: [The BBS Corner Telnet BBS Guide](https://www.telnetbbsguide.com/), November 2026
+  edition, a free list. Source files are in `bulletin-board-system/`.
+- Terminal font: PxPlus IBM VGA 8x16 from [The Ultimate Oldschool PC Font Pack](https://int10h.org/oldschool-pc-fonts/)
+  by VileR, CC BY-SA 4.0.
 
 ## Agent setup
 
