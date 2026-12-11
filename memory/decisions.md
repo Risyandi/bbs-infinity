@@ -140,3 +140,86 @@ new entry that supersedes the old one. Do not edit past entries.
   - The LLM adapter can replace the template later through the same `WorldGenerator` port.
 - Consequences: Demo Mode creates playable worlds offline. The worlds are generic
   templates, not model output, and the UI and docs must say so before a public demo.
+
+## ADR-010: Test tooling and new packages for the live directory
+
+- Date: 2026-12-11
+- Status: Accepted. Ends the "tests not written yet" state from ADR-006 and ADR-007.
+- Context: The user asked for a working telnet directory and terminal, with backend best practices.
+  This needs automated tests and a few packages. ADR-005 requires a reason for each package.
+- Decision:
+  - `npm test` runs `scripts/**/*.test.mjs`, then `node --test` in `backend/`, then Vitest in `frontend/`.
+  - Backend packages: `@fastify/websocket` 11 (WebSocket routes for the telnet bridge),
+    `@fastify/helmet` 13 (security headers), `@fastify/rate-limit` 11 (per-IP HTTP limits).
+    All are official Fastify plugins that support Fastify 5.
+  - Frontend packages (dev, bundled): `vitest` 5 (ADR-004 test tool) and `@xterm/xterm` 6.
+    The unscoped `xterm` package is marked deprecated on npm ("Move to @xterm/xterm"), so it is not used.
+  - Packages were installed with npm. The `pnpm-lock.yaml` files in `frontend/` and `backend/` are now stale.
+- Consequences: Removing the pnpm lock files needs the user's approval. `jsconfig.json` still lists
+  `vite.config.ts`. Fixing it type-checks `vite.config.js`, which then needs `@types/node`, so it was left as is.
+
+## ADR-011: Backend hardening
+
+- Date: 2026-12-11
+- Status: Accepted
+- Context: The backend read env vars without checks, had no shutdown handling, no security headers,
+  no rate limits, and framework errors did not use the `{ error: { code, message } }` shape.
+- Decision:
+  - `backend/src/config.js` validates every setting and fails at boot with one message listing all problems.
+  - `buildServer({ config, ...deps })` picks the world generator from config. Before, `buildServer()`
+    defaulted to the unconfigured generator.
+  - Fastify options: 16 KB body limit, 30 s connection and request timeouts, `x-request-id` request ids,
+    log redaction of `authorization` and `cookie`, `TRUST_PROXY` setting.
+  - Helmet with a `default-src 'none'` CSP, because the API serves only JSON.
+  - Global rate limit (default 120 requests per minute per IP). `/health` and `/ready` are exempt.
+  - A not-found handler and stable codes for framework 4xx errors (`PAYLOAD_TOO_LARGE`, `RATE_LIMITED`).
+    Expected 5xx errors log at warn without a stack.
+  - `/ready` answers 503 once shutdown starts. SIGINT and SIGTERM call `app.close()` with a 10 s limit.
+- Consequences: Settings are documented by `config.js`. Tests build the server with `testConfig()`.
+
+## ADR-012: BBS directory import
+
+- Date: 2026-12-11
+- Status: Accepted. This is the separate parsing phase that ADR-003 deferred.
+- Context: The app must list every system from the Telnet BBS Guide, November 2026 edition.
+- Decision:
+  - `npm run import:bbs` reads `bulletin-board-system/full_Nov_26.txt` (all metadata) and
+    `syncterm.lst` (original-case names). It writes `backend/src/data/bbs-directory.json`.
+    It never writes to `bulletin-board-system/`.
+  - The importer fails if the parsed count differs from the list's own total (1,074), and runs the
+    same `parseBbsDirectory` validation the backend runs at startup.
+  - Descriptions are plain text: HTML entities decoded, non-breaking spaces removed. The UI never
+    renders them as HTML. SSH passwords embedded in the list are dropped. Email and dial-up fields are not kept.
+  - `dialdirectory.xml` is not used because it is invalid XML (unescaped `&`).
+  - `/api/bbs` (search, filters, paging), `/api/bbs/facets`, and `/api/bbs/:id` serve the directory.
+- Consequences: A new monthly list means a new source file name in `scripts/import-bbs-list.mjs` and a re-run.
+
+## ADR-013: Telnet bridge, live terminal, and status checks
+
+- Date: 2026-12-11
+- Status: Accepted
+- Context: Browsers cannot open TCP sockets, so a live terminal needs a server-side bridge.
+  A bridge that connects anywhere would be an open relay and an SSRF risk.
+- Decision:
+  - `GET /api/bbs/:id/terminal` (WebSocket). The client sends only a directory id. The server uses the
+    listed host and port. Binary frames carry bytes. One text frame reports `connected`.
+    Close codes 4001-4012 explain why a session ended (`adapters/ws/terminal-route.js`).
+  - Limits (env, validated): 3 sessions per IP, 100 total, 10 attempts per minute per IP, 15 s connect
+    timeout, 15 min without keyboard input, 2 h maximum. Frames are capped at 4 KB.
+    The Origin header must match `ALLOWED_ORIGINS`.
+  - The server resolves DNS itself, refuses private, loopback, link-local, CGNAT, and reserved ranges
+    (IPv4-mapped IPv6 is checked by its IPv4 part), and connects to the checked IP address.
+  - The telnet codec lives in `adapters/telnet/`, not `domain/` as first planned. It is wire protocol,
+    not a business rule. It is still pure and unit tested.
+    It accepts BINARY, SGA, ECHO from the server, answers TTYPE ("ANSI") and NAWS (80x25), and refuses the rest once.
+  - Frontend: `/bbs/[id]/connect` (client-only) renders xterm.js 6 at 80x25 with the VGA palette, a CP437 or
+    UTF-8 decoder, and a Ctrl-H or DEL backspace choice. Ctrl+] moves focus out of the terminal.
+  - Font: "PxPlus IBM VGA 8x16" from the Ultimate Oldschool PC Font Pack (CC BY-SA 4.0), self-hosted in
+    `frontend/static/fonts/` with its license.
+  - Status: a TCP connect check of every BBS every 45 minutes, 20 at a time, 5 s timeout, same address
+    rules. Results are in memory. The directory shows online, offline, or unchecked, and has an "Online only" filter.
+  - Routes: `/` directory, `/bbs/[id]` detail, `/demo` and `/demo/worlds/[id]` for the AI demo worlds.
+    `/worlds/[id]` redirects to `/demo/worlds/[id]` (308).
+- Consequences: Hosting must run a long-lived Node process that accepts WebSockets, on the same origin as
+  the frontend or with that origin in `ALLOWED_ORIGINS`. Next phase: SSH through `ssh2` behind the same
+  `TerminalConnector` port, with the SSH endpoints already stored in the directory.
