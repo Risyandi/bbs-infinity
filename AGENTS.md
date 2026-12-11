@@ -15,15 +15,17 @@ Stack (decided in `memory/decisions.md`, ADR-004):
 - Backend: Fastify 5 on Node.js 22.17 or newer. Node 22 LTS is the recommended runtime.
 - Architecture: clean architecture and separation of concerns.
 
-Current phase: scaffold done (Task 7). `frontend/` (SvelteKit 3, Tailwind CSS 4) and `backend/` (Fastify 5) exist with layer folders. No product features yet.
+Current phase: live telnet directory (ADR-010 to ADR-013). All 1,074 Telnet BBS Guide systems are browsable at `/` and reachable through a browser terminal. AI demo worlds live at `/demo`. SSH is the next phase.
 
 ## Setup and test commands
 
-- Run the setup checks: `npm test` (uses Node.js built-in `node:test`).
+- Run all tests: `npm test` (setup and importer checks with `node:test`, then backend `node:test`, then frontend Vitest).
 - Node.js 22.17 or newer is required (SvelteKit 3.5 needs it). Node 22 LTS is recommended. Node 24 is installed on this machine.
 - Install dependencies with `npm install` from the repo root. npm workspaces cover `frontend/` and `backend/`.
 - Start the backend with `npm run dev -w backend`. Start the frontend with `npm run dev -w frontend`.
 - Backend tests use `node:test`. Frontend tests use Vitest.
+- Rebuild the BBS directory from `bulletin-board-system/` with `npm run import:bbs`. It writes `backend/src/data/bbs-directory.json`.
+- Backend settings are environment variables, validated in `backend/src/config.js`. Set `STATUS_CHECK_ENABLED=false` to stop the background reachability checks.
 
 ## Code style
 
@@ -43,7 +45,8 @@ Dependencies point inward. Domain has no outward imports.
 Manual architecture check (run from the repo root; no automated test, per the user's instruction):
 
 - Backend domain has no outward imports. This PowerShell command should print nothing: `Get-ChildItem backend\src\domain -Recurse -Filter *.js | Select-String -Pattern 'fastify|adapters'`
-- Frontend domain has no Svelte or network code. This command should print nothing: `Get-ChildItem frontend\src\lib\domain -Recurse -Filter *.js | Select-String -Pattern 'svelte|fetch\('`
+- Frontend domain has no Svelte or network code. This command should print nothing: `Get-ChildItem frontend\src\lib\domain -Recurse -Filter *.js -Exclude *.test.js | Select-String -Pattern 'svelte|fetch\(|WebSocket'`
+- The telnet bridge connects only to hosts from the directory, and only to public IP addresses. Never add a route that takes a host or port from the client.
 
 ## Memory protocol
 
