@@ -40,3 +40,28 @@ export class GeneratorUnavailableError extends ApplicationError {
     super('GENERATOR_UNAVAILABLE', 'World generation is not configured on this server.');
   }
 }
+
+export class BbsNotFoundError extends ApplicationError {
+  /** @param {string} id */
+  constructor(id) {
+    super('BBS_NOT_FOUND', `No BBS with id "${id}".`);
+  }
+}
+
+/**
+ * Why a terminal session could not open or why it ended. The WebSocket
+ * adapter maps each code to a close code.
+ * @typedef {'BBS_NOT_FOUND' | 'RATE_LIMITED' | 'TOO_MANY_SESSIONS' | 'SERVER_BUSY'
+ *   | 'ADDRESS_BLOCKED' | 'CONNECT_TIMEOUT' | 'HOST_UNREACHABLE'
+ *   | 'IDLE_TIMEOUT' | 'SESSION_LIMIT' | 'REMOTE_CLOSED' | 'CLIENT_CLOSED' | 'SERVER_SHUTDOWN'} SessionEndReason
+ */
+
+export class TerminalSessionError extends ApplicationError {
+  /**
+   * @param {SessionEndReason} code
+   * @param {string} message
+   */
+  constructor(code, message) {
+    super(code, message);
+  }
+}

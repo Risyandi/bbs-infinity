@@ -21,3 +21,11 @@ export class InvalidWorldError extends DomainError {
     this.problems = problems;
   }
 }
+
+export class InvalidBbsDirectoryError extends DomainError {
+  /** @param {string[]} problems Field paths and rules only, never raw values. */
+  constructor(problems) {
+    super('INVALID_BBS_DIRECTORY', `BBS directory failed validation: ${problems.join('; ')}`);
+    this.problems = problems;
+  }
+}
