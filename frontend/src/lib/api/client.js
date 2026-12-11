@@ -72,3 +72,49 @@ export function createWorld(fetchFn, intent) {
 		body: JSON.stringify({ intent })
 	});
 }
+
+/**
+ * @typedef {{ state: 'online' | 'offline' | 'unknown', checkedAt: string | null }} BbsStatus
+ * @typedef {{
+ *   id: string, name: string, isNew: boolean, lastUpdated: string | null, location: string,
+ *   software: string, telnet: { host: string, port: number }, status: BbsStatus
+ * }} BbsSummary
+ * @typedef {BbsSummary & { nodes: string, login: string, web: string, description: string }} BbsDetail
+ * @typedef {{ items: BbsSummary[], total: number, page: number, pageSize: number }} BbsPage
+ * @typedef {{ value: string, count: number }} Facet
+ * @typedef {{
+ *   total: number, software: Facet[], countries: Facet[],
+ *   source: { files: string[], edition: string, publisher: string, url: string }
+ * }} BbsFacets
+ */
+
+/**
+ * @param {typeof fetch} fetchFn
+ * @param {Record<string, string | number | boolean | undefined>} query Empty and false values are left out.
+ * @returns {Promise<BbsPage>}
+ */
+export function listBbs(fetchFn, query) {
+	const params = new URLSearchParams();
+	for (const [key, value] of Object.entries(query)) {
+		if (value !== undefined && value !== '' && value !== false) params.set(key, String(value));
+	}
+	const search = params.size > 0 ? `?${params}` : '';
+	return /** @type {Promise<any>} */ (request(fetchFn, `/bbs${search}`));
+}
+
+/**
+ * @param {typeof fetch} fetchFn
+ * @param {string} id
+ * @returns {Promise<BbsDetail>}
+ */
+export function getBbs(fetchFn, id) {
+	return /** @type {Promise<any>} */ (request(fetchFn, `/bbs/${encodeURIComponent(id)}`));
+}
+
+/**
+ * @param {typeof fetch} fetchFn
+ * @returns {Promise<BbsFacets>}
+ */
+export function getBbsFacets(fetchFn) {
+	return /** @type {Promise<any>} */ (request(fetchFn, '/bbs/facets'));
+}

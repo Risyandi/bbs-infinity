@@ -8,7 +8,7 @@
 <article class="mx-auto grid max-w-6xl gap-16 px-6 py-16 md:grid-cols-[1.2fr_0.8fr] md:px-10 md:py-24">
 	<div class="flex flex-col gap-12">
 		<header class="flex flex-col gap-4">
-			<a href="/#worlds" class="text-sm font-semibold underline underline-offset-4">Back to demo worlds</a>
+			<a href="/demo#worlds" class="text-sm font-semibold underline underline-offset-4">Back to demo worlds</a>
 			<h1 class="font-display text-5xl font-medium leading-[1.05] tracking-tight md:text-6xl">{world.title}</h1>
 			<p class="max-w-2xl text-lg leading-relaxed text-muted">{world.summary}</p>
 		</header>

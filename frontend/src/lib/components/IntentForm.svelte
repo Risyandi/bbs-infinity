@@ -14,7 +14,7 @@
 		message = '';
 		try {
 			const world = await createWorld(fetch, intent);
-			await goto(`/worlds/${world.id}`);
+			await goto(`/demo/worlds/${world.id}`);
 		} catch (err) {
 			const error = /** @type {{ code?: string }} */ (err);
 			message = describeError({ code: error?.code ?? 'NETWORK_ERROR' });

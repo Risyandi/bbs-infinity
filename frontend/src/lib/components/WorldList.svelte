@@ -7,7 +7,7 @@
 	{#each worlds as world (world.id)}
 		<li>
 			<a
-				href="/worlds/{world.id}"
+				href="/demo/worlds/{world.id}"
 				class="group flex h-full flex-col gap-3 border border-rule bg-panel p-6 hover:border-ink"
 			>
 				<h3 class="font-display text-2xl font-medium group-hover:text-accent">{world.title}</h3>

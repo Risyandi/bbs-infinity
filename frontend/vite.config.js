@@ -1,3 +1,4 @@
+/// <reference types="vitest/config" />
 import tailwindcss from '@tailwindcss/vite';
 import adapter from '@sveltejs/adapter-auto';
 import { sveltekit } from '@sveltejs/kit/vite';
@@ -11,9 +12,14 @@ export default defineConfig(({ mode }) => {
 	return {
 	server: {
 		// Forward /api to the Fastify backend in development, so the browser never makes cross-origin calls.
+		// ws: true also forwards the terminal WebSocket (/api/bbs/:id/terminal).
 		proxy: {
-			'/api': backendUrl
+			'/api': { target: backendUrl, ws: true }
 		}
+	},
+	test: {
+		include: ['src/**/*.test.js'],
+		environment: 'node'
 	},
 	plugins: [
 		tailwindcss(),

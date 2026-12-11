@@ -18,6 +18,12 @@ export function describeError(error) {
 			return 'The generated world did not pass validation. Try a different intent.';
 		case 'NETWORK_ERROR':
 			return 'Cannot reach the BBS server. Check that the backend is running.';
+		case 'BBS_NOT_FOUND':
+			return 'That BBS is not in the directory. Search the directory instead.';
+		case 'VALIDATION_ERROR':
+			return 'Those search filters are not valid. Clear them and try again.';
+		case 'RATE_LIMITED':
+			return 'Too many requests. Wait a minute and try again.';
 		default:
 			return 'Something went wrong. Try again.';
 	}
