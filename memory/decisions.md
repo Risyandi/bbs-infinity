@@ -125,3 +125,18 @@ new entry that supersedes the old one. Do not edit past entries.
   clear message. The copy is first-draft and needs the copy owner's approval.
   Hand-calculated contrast ratios: ink on paper about 16.6:1, muted on paper about
   6.2:1, white on accent about 5.4:1. These need confirmation with a checker.
+
+## ADR-009: Offline template world generator (default)
+
+- Date: 2026-12-04
+- Status: Accepted. Changes the default from ADR-007, which left creation unconfigured.
+- Context: `POST /api/worlds` returned 503 because no generator was configured, so the
+  intent form could not create a world. The LLM provider is still TBD.
+- Decision:
+  - Add `adapters/llm/template-world-generator.js`. It builds a fixed-shape world from the
+    intent text without an LLM. The result still passes through `parseWorld`.
+  - `WORLD_GENERATOR` selects the generator: `template` (default) or `unconfigured`
+    (503). Any other value stops the server with an error.
+  - The LLM adapter can replace the template later through the same `WorldGenerator` port.
+- Consequences: Demo Mode creates playable worlds offline. The worlds are generic
+  templates, not model output, and the UI and docs must say so before a public demo.
