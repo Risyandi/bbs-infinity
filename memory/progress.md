@@ -1,27 +1,55 @@
 # Progress
 
-Last updated: 2026-12-04
+Last updated: 2026-12-11
 
 ## Current state
 
-- Backend (Fastify 5): `/health`, `GET /api/worlds`, `GET /api/worlds/:id`, `POST /api/worlds`. Three demo worlds.
-- World creation works by default through the offline template generator (`WORLD_GENERATOR=template`, ADR-009). It is not an LLM. `WORLD_GENERATOR=unconfigured` returns 503.
-- Frontend (SvelteKit 3.5, Tailwind 4.3): landing `/`, world `/worlds/[id]`, error page, `/api` proxy to the backend. `BACKEND_URL` is read from `frontend/.env` through `loadEnv`.
-- `pnpm run check`: 0 errors, 0 warnings.
-- Verified through `http://localhost:5173`: list (200), world by id (200), world page (200), missing world (404), blank intent (400), created world fetched by id and shown in the list, and the world page for a created world (200).
-- Not verified: a browser visual check, a production build, and automated tests (per the user's instruction).
+- Live telnet directory (ADR-010 to ADR-013):
+  - `/` lists all 1,074 systems from the Telnet BBS Guide (November 2026), with search, software and
+    country filters, "New this month", "Online only", and paging. Filters live in the URL.
+  - `/bbs/[id]` shows listing details. `/bbs/[id]/connect` opens a live 80x25 xterm.js terminal.
+  - The backend bridge `GET /api/bbs/:id/terminal` (WebSocket) connects only to listed hosts on public IPs.
+  - A background TCP check marks each BBS online or offline every 45 minutes.
+- AI demo worlds moved to `/demo` and `/demo/worlds/[id]`. `/worlds/[id]` redirects there (308).
+- Backend hardening: validated env config, helmet, rate limit, body limit, timeouts, not-found handler,
+  `/ready`, graceful shutdown. `buildServer()` now uses the template generator by default.
+- `npm run import:bbs` rebuilds `backend/src/data/bbs-directory.json` from `bulletin-board-system/`.
+
+## Verified
+
+- `npm test`: setup and importer tests, 67 backend tests, 25 frontend tests, all passing.
+- `svelte-check`: 0 errors, 0 warnings. `vite build`: succeeds.
+- Manual architecture checks in `AGENTS.md`: clean.
+- End to end through a separate Vite (5174) and backend (3100), so the user's 5173 and 3000 were untouched:
+  pages return 200, an unknown BBS returns 404, `/worlds/:id` returns 308, the font is served.
+  Live dials through the proxy reached 20 For Beers BBS (Mystic 1.12 banner) and A-Net Online
+  (Synchronet 3.21 banner). A foreign Origin got close code 4003.
+
+## Not verified
+
+- A visual check in a real browser: ANSI art, font scaling, keyboard input, login as a new user.
+- Diamond Mine Online (`sbbs.dmine.net:24`) closed without data in the test run. Cause not checked.
+- Production hosting and a production adapter.
 
 ## Known issues
 
-- Fastify's own errors (for example, 414 for an overlong URL) return Fastify's default body. The frontend shows "Something went wrong" because it reads `error.code`. Low priority.
-- Port 3000 is held by a `node` process started at 4:48 PM. It runs the current code, probably a `node --watch` backend from the user. Don't stop it without checking.
+- `frontend/pnpm-lock.yaml` and `backend/pnpm-lock.yaml` are stale. Packages were installed with npm.
+  Deleting them needs approval.
+- `jsconfig.json` lists `vite.config.ts`. Fixing it needs `@types/node` (ADR-010).
+- Vite refuses a second dev server for the project. Use `--bypass-lock` for a side instance.
+- Port 3000 and 5173 are held by the user's dev processes. The running 3000 backend has the old code
+  until it restarts.
+
+## Next steps
+
+- SSH phase: `ssh2` adapter behind the `TerminalConnector` port. SSH endpoints are already in the directory.
+- Hosting: pick a host that runs a long-lived Node process with WebSockets. Switch from `adapter-auto`
+  and serve frontend and backend on one origin, or set `ALLOWED_ORIGINS`.
+- Monthly list refresh: add the new source file name to `scripts/import-bbs-list.mjs`, re-run the import.
 
 ## Open items
 
-- The project docs say npm. The user runs pnpm. Choose one and update `AGENTS.md`.
-- LLM provider and hosting: TBD. The template generator is a stand-in.
-- Copy: the headline, lede, and "How it works" text are first drafts that need the copy owner's approval.
-- Demo worlds from the template are generic. Say so in the UI before a public demo.
-- Fonts load from Google Fonts. Self-host before release.
-- Production build target: `adapter-auto` is still the default.
+- LLM provider: TBD. The template generator is a stand-in.
+- Demo copy is a first draft. Demo worlds are generic templates. Say so before a public demo.
+- Fraunces and Inter load from Google Fonts. Self-host before release. The VGA font is self-hosted.
 - Empty `.gitkeep` files remain. Removal needs approval.
