@@ -1,9 +1,20 @@
 import tailwindcss from '@tailwindcss/vite';
 import adapter from '@sveltejs/adapter-auto';
 import { sveltekit } from '@sveltejs/kit/vite';
-import { defineConfig } from 'vite';
+import { defineConfig, loadEnv } from 'vite';
 
-export default defineConfig({
+export default defineConfig(({ mode }) => {
+	// loadEnv reads frontend/.env. Vite does not copy .env values into process.env.
+	const env = loadEnv(mode, process.cwd(), '');
+	const backendUrl = env.BACKEND_URL || 'http://127.0.0.1:3000';
+
+	return {
+	server: {
+		// Forward /api to the Fastify backend in development, so the browser never makes cross-origin calls.
+		proxy: {
+			'/api': backendUrl
+		}
+	},
 	plugins: [
 		tailwindcss(),
 		sveltekit({
@@ -19,4 +30,5 @@ export default defineConfig({
 			adapter: adapter()
 		})
 	]
+	};
 });

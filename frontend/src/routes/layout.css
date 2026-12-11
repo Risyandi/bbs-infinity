@@ -1,1 +1,33 @@
 @import 'tailwindcss';
+
+/* Editorial palette: paper ground, ink text, one accent reserved for the main action. */
+@theme {
+	--color-paper: #f6f3ec;
+	--color-ink: #141414;
+	--color-muted: #5c5a55;
+	--color-accent: #b4472b;
+	--color-rule: #d9d3c7;
+	--color-panel: #efeae0;
+	--color-screen: #111111;
+	--color-screen-text: #e9e4d8;
+
+	--font-display: 'Fraunces', Georgia, serif;
+	--font-body: 'Inter', system-ui, sans-serif;
+	--font-mono: ui-monospace, Consolas, 'Courier New', monospace;
+}
+
+@layer base {
+	body {
+		@apply bg-paper text-ink font-body antialiased;
+	}
+
+	:focus-visible {
+		outline: 3px solid var(--color-ink);
+		outline-offset: 3px;
+	}
+
+	::selection {
+		background: var(--color-accent);
+		color: #ffffff;
+	}
+}
