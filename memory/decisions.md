@@ -223,3 +223,21 @@ new entry that supersedes the old one. Do not edit past entries.
 - Consequences: Hosting must run a long-lived Node process that accepts WebSockets, on the same origin as
   the frontend or with that origin in `ALLOWED_ORIGINS`. Next phase: SSH through `ssh2` behind the same
   `TerminalConnector` port, with the SSH endpoints already stored in the directory.
+
+## ADR-014: Live user-created BBSes (plan)
+
+- Date: 2026-12-13
+- Status: Accepted for scope. Hosting and the Postgres host are pending (Task 0 in `plans/live-user-bbs.md`).
+- Context: User-created BBSes come from `POST /api/worlds` and live in memory, so they vanish on restart.
+  They also have no shared interaction. The user wants them to behave like live BBSes.
+- Decision:
+  - Scope: a browser terminal for everyone plus a telnet listener, both driven by one pure session engine.
+  - Telnet server: a minimal `node:net` server that reuses and extends `telnet-codec.js`. No telnet library yet.
+  - Persistence: Postgres from day one, behind a repository port. An in-memory adapter serves unit tests.
+    The `pg` package needs its own ADR-005 entry when Task 2 starts.
+  - Access: anonymous visitors choose a handle. No login.
+  - Routing: one shared telnet port. The caller picks a BBS from a menu.
+  - Real-time updates use an in-process event port. This limits the backend to one process until a broker is added.
+- Consequences: Hosting must run a long-lived Node process with open TCP ports and a managed Postgres.
+  Serverless hosts are out. Anonymous access needs rate limits and content controls. Moderation rules are open.
+  The full plan is in `memory/plans/live-user-bbs.md`.
