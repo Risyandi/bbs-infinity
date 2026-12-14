@@ -10,6 +10,7 @@ it, so every change is reviewed in a commit.
 | `progress.md` | Current state, next steps, open questions | Replace the state section each session. Keep it under 100 lines. |
 | `decisions.md` | Dated log of decisions (ADR-style) | Append only. Supersede an old decision with a new entry. Never edit or delete past entries. |
 | `glossary.md` | Project terms and their meanings | Add terms as they come up. Correct wrong entries in place. |
+| `plans/*.md` | Multi-task implementation plans | Written when a plan is approved. Update the status line as tasks finish. Link the ADR that approved it. |
 
 ## Session protocol
 
