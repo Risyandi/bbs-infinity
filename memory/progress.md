@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-12-11
+Last updated: 2026-12-13
 
 ## Current state
 
@@ -42,6 +42,8 @@ Last updated: 2026-12-11
 
 ## Next steps
 
+- Live user-created BBSes: plan in `memory/plans/live-user-bbs.md` (ADR-014). Next is Task 0, the
+  hosting and Postgres decision (no code). Then Task 1, the domain model.
 - SSH phase: `ssh2` adapter behind the `TerminalConnector` port. SSH endpoints are already in the directory.
 - Hosting: pick a host that runs a long-lived Node process with WebSockets. Switch from `adapter-auto`
   and serve frontend and backend on one origin, or set `ALLOWED_ORIGINS`.
