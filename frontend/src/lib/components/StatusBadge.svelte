@@ -5,7 +5,11 @@
 	let { status, now } = $props();
 
 	// Shape and text carry the state too, so it does not depend on color alone.
-	const DOT = { online: 'bg-[#1f7a3a]', offline: 'border border-muted', unknown: 'border border-dashed border-muted' };
+	const DOT = {
+		online: 'border border-ink bg-signal',
+		offline: 'border border-muted bg-paper',
+		unknown: 'border border-dashed border-muted bg-paper'
+	};
 </script>
 
 <span class="flex items-center gap-2 text-sm text-muted" title={describeStatus(status, now)}>

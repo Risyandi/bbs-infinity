@@ -241,3 +241,23 @@ new entry that supersedes the old one. Do not edit past entries.
 - Consequences: Hosting must run a long-lived Node process with open TCP ports and a managed Postgres.
   Serverless hosts are out. Anonymous access needs rate limits and content controls. Moderation rules are open.
   The full plan is in `memory/plans/live-user-bbs.md`.
+
+## ADR-015: Web directory discovery and personal dial list
+
+- Date: 2026-12-18
+- Status: Accepted and implemented
+- Context: The live directory was secure and functional, but discovery assumed BBS knowledge, filters exposed
+  only online status, return visits had no continuity, and the terminal had limited mobile guidance.
+- Decision:
+  - Use the hybrid archive-terminal direction in `DESIGN.md`: paper `#FBFBFB`, navy `#1B365D`, action blue
+    `#005A9C`, and signal cyan `#60C1E5`. The reading interface stays light; xterm stays dark.
+  - Add deterministic directory sorting (`directory`, `name`, `updated`, `status`) and expose online,
+    offline, and unchecked filters in shareable URLs.
+  - Add real-data discovery routes from directory status and facets. Do not claim popularity or quality.
+  - Store favorites and successful-connection history behind a frontend port with a versioned localStorage
+    adapter. Store only BBS id, display name, and timestamps. Never store terminal input or output.
+  - Add terminal initialization recovery, xterm screen-reader mode, privacy guidance, and mobile key controls.
+  - Keep the bridge boundary unchanged: the browser still sends only a directory id.
+- Consequences: Personal data is browser-local and may disappear in private browsing or when storage is blocked.
+  A future account-backed adapter can replace local storage without changing the dial-list domain rules. No new
+  package was required.

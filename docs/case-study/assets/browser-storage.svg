@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 792" role="img" aria-labelledby="title desc">
+  <title id="title">What the personal dial list stores in the browser</title>
+  <desc id="desc">Favorites and successful connections are saved in browser storage and used to build a personal dial list. The information stays on that browser, is not sent to the BBS Infinity server for account storage, and disappears if browser data is cleared.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M1 1 10 6 1 11" fill="none" stroke="#005A9C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect width="1120" height="792" fill="#FBFBFB"/>
+  <path d="M64 64H1056" stroke="#1B365D" stroke-width="4"/>
+  <text x="64" y="116" fill="#1B365D" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">Your personal dial list stays in your browser</text>
+  <text x="64" y="153" fill="#1B365D" font-family="Arial, Helvetica, sans-serif" font-size="19">Two actions create a shortcut back to bulletin boards you care about.</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M64 242h238v132H64z" fill="#FBFBFB" stroke="#1B365D" stroke-width="4"/>
+    <path d="m105 272 9 19 21 3-15 15 4 21-19-10-19 10 4-21-15-15 21-3z" fill="#60C1E5" stroke="#1B365D" stroke-width="3" stroke-linejoin="round"/>
+    <text x="158" y="294" fill="#005A9C" font-size="17" font-weight="700">YOU CHOOSE</text>
+    <text x="158" y="326" fill="#1B365D" font-size="22" font-weight="700">Add a favorite</text>
+    <text x="158" y="352" fill="#1B365D" font-size="16">A board you want to keep</text>
+
+    <path d="M64 438h238v132H64z" fill="#FBFBFB" stroke="#1B365D" stroke-width="4"/>
+    <circle cx="105" cy="493" r="25" fill="#60C1E5" stroke="#1B365D" stroke-width="3"/>
+    <path d="M105 478v17l13 8" fill="none" stroke="#1B365D" stroke-width="4" stroke-linecap="round"/>
+    <text x="158" y="490" fill="#005A9C" font-size="17" font-weight="700">AFTER IT CONNECTS</text>
+    <text x="158" y="522" fill="#1B365D" font-size="22" font-weight="700">Record a recent visit</text>
+    <text x="158" y="548" fill="#1B365D" font-size="16">Only successful connections count</text>
+
+    <path d="M302 308H407" stroke="#005A9C" stroke-width="5" marker-end="url(#arrow)"/>
+    <path d="M302 504H353Q378 504 378 479V349Q378 324 403 324H407" fill="none" stroke="#005A9C" stroke-width="5" marker-end="url(#arrow)"/>
+
+    <path d="M420 216h296v382H420z" fill="#60C1E5" fill-opacity="0.35" stroke="#1B365D" stroke-width="4"/>
+    <path d="M460 263h216v246H460z" fill="#FBFBFB" stroke="#1B365D" stroke-width="4"/>
+    <path d="M460 307h216" stroke="#1B365D" stroke-width="4"/>
+    <circle cx="490" cy="285" r="7" fill="#005A9C"/>
+    <circle cx="515" cy="285" r="7" fill="#60C1E5" stroke="#1B365D" stroke-width="2"/>
+    <path d="M492 355h152M492 393h118M492 431h139M492 469h90" stroke="#005A9C" stroke-width="6"/>
+    <text x="568" y="548" text-anchor="middle" fill="#1B365D" font-size="23" font-weight="700">Browser storage</text>
+    <text x="568" y="574" text-anchor="middle" fill="#1B365D" font-size="16">BBS ID and name</text>
+    <text x="568" y="595" text-anchor="middle" fill="#1B365D" font-size="16">favorite and visit times</text>
+
+    <path d="M716 407H814" stroke="#005A9C" stroke-width="5" marker-end="url(#arrow)"/>
+
+    <path d="M827 242h229v330H827z" fill="#1B365D"/>
+    <text x="855" y="286" fill="#60C1E5" font-size="17" font-weight="700">PERSONAL DIAL LIST</text>
+    <path d="M855 317h173" stroke="#60C1E5" stroke-width="2"/>
+    <path d="M855 348h18v26h-18z" fill="#60C1E5"/>
+    <path d="M889 353h111M889 371h78" stroke="#FBFBFB" stroke-width="5"/>
+    <path d="M855 408h18v26h-18z" fill="#60C1E5"/>
+    <path d="M889 413h121M889 431h90" stroke="#FBFBFB" stroke-width="5"/>
+    <path d="M855 468h18v26h-18z" fill="#60C1E5"/>
+    <path d="M889 473h102M889 491h72" stroke="#FBFBFB" stroke-width="5"/>
+    <text x="855" y="540" fill="#FBFBFB" font-size="17">Favorites and recent visits</text>
+
+    <path d="M64 651H1056" stroke="#1B365D" stroke-width="2"/>
+    <circle cx="76" cy="688" r="11" fill="#60C1E5" stroke="#1B365D" stroke-width="2"/>
+    <path d="M71 688l4 4 7-9" fill="none" stroke="#1B365D" stroke-width="2.5"/>
+    <text x="100" y="694" fill="#1B365D" font-size="17">No account is needed. This list is not stored on the BBS/∞ server.</text>
+
+    <path d="M64 723h24M76 711v24" stroke="#005A9C" stroke-width="3"/>
+    <text x="100" y="729" fill="#1B365D" font-size="17">Clearing this browser's site data removes the list. It does not sync to another device.</text>
+  </g>
+</svg>

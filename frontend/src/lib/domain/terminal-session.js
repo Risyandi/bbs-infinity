@@ -82,3 +82,23 @@ export function describeClose(code) {
 export function translateInput(data, { backspace }) {
 	return backspace === 'ctrl-h' ? data.replaceAll('\x7f', '\x08') : data;
 }
+
+const TERMINAL_KEY_INPUT = Object.freeze({
+	escape: '\x1b',
+	tab: '\t',
+	enter: '\r',
+	backspace: '\x7f',
+	up: '\x1b[A',
+	down: '\x1b[B',
+	right: '\x1b[C',
+	left: '\x1b[D'
+});
+
+/**
+ * Returns the byte-oriented text sequence for a mobile terminal key.
+ * @param {keyof typeof TERMINAL_KEY_INPUT} key
+ * @returns {string}
+ */
+export function terminalKeyInput(key) {
+	return TERMINAL_KEY_INPUT[key];
+}

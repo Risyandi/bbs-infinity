@@ -17,11 +17,24 @@ parameters, and sysop replies update to match.
 ## Try it
 
 Open the site. The home page is a directory of every system in the Telnet BBS
-Guide. Pick one and press Connect to dial in from your browser, with its real
-ANSI login screen in an 80×25 terminal. No client to install.
+Guide. Use the guided routes, search, status filters, and sorting to find a
+board. Save favorites in your personal dial list, then press Connect to dial in
+from your browser with the board's real ANSI login screen in an 80×25 terminal.
+No client is required.
 
-The AI worlds are on the Demo page. No install, no login. Demo Mode has three
-prebuilt worlds, so you can explore instantly.
+Favorites and successful connection history stay in the current browser. The
+app stores only the system ID, display name, and activity timestamps. It does
+not store terminal input, credentials, or terminal output. Private-browsing
+sessions and browsers that block local storage may not retain the dial list.
+
+On a terminal page, press `Ctrl+]` to move keyboard focus out of xterm. Phone
+layouts include Escape, Tab, Enter, Backspace, and arrow controls. CP437 is the
+default character set for DOS-era boards; UTF-8 remains available for boards
+that require it.
+
+The AI worlds are on the Demo page. No install or login is needed. Demo Mode
+has three prebuilt worlds. New worlds currently use an offline template
+generator, not a configured LLM provider.
 
 ## Run it locally
 
@@ -36,9 +49,10 @@ npm test
 
 Frontend: SvelteKit with Tailwind CSS v4, and xterm.js for the terminal. Backend:
 Fastify 5 on Node.js 22.17 or newer. The backend bridges browser WebSockets to
-telnet. It only connects to listed systems on public addresses. The LLM
-generates content and state. Local code handles rendering, command parsing, and
-game rules. The code follows clean architecture and separation of concerns.
+telnet. It only connects to listed systems on public addresses. A generator
+port isolates future LLM providers; the current default is an offline template.
+Local code handles rendering, command parsing, and game rules. The code follows
+clean architecture and separation of concerns.
 
 ## Credits
 

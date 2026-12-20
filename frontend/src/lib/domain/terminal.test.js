@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { decodeCp437, encodeCp437 } from './cp437.js';
-import { describeClose, initialSession, reduceSession, translateInput } from './terminal-session.js';
+import { describeClose, initialSession, reduceSession, terminalKeyInput, translateInput } from './terminal-session.js';
 import { terminalLines } from './terminal.js';
 import { describeError } from './messages.js';
 
@@ -71,6 +71,17 @@ describe('describeClose', () => {
 });
 
 describe('translateInput', () => {
+	it('translates mobile terminal keys into ANSI input', () => {
+		expect(terminalKeyInput('escape')).toBe('\x1b');
+		expect(terminalKeyInput('tab')).toBe('\t');
+		expect(terminalKeyInput('enter')).toBe('\r');
+		expect(terminalKeyInput('backspace')).toBe('\x7f');
+		expect(terminalKeyInput('up')).toBe('\x1b[A');
+		expect(terminalKeyInput('down')).toBe('\x1b[B');
+		expect(terminalKeyInput('left')).toBe('\x1b[D');
+		expect(terminalKeyInput('right')).toBe('\x1b[C');
+	});
+
 	it('sends Ctrl-H for Backspace unless DEL is chosen', () => {
 		expect(translateInput('a\x7fb', { backspace: 'ctrl-h' })).toBe('a\x08b');
 		expect(translateInput('a\x7fb', { backspace: 'delete' })).toBe('a\x7fb');

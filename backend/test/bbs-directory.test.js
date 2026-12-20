@@ -54,9 +54,12 @@ test('the committed directory file loads and has every listed system', () => {
   assert.equal(directory.source.edition, '2026-11');
 });
 
-/** @param {import('../src/ports/status-store.js').StatusStore} [statuses] */
-function build(statuses) {
-  return buildServer({ config: testConfig(), bbsDirectory: sampleDirectory(), statuses });
+/**
+ * @param {import('../src/ports/status-store.js').StatusStore} [statuses]
+ * @param {import('../src/domain/bbs.js').BbsDirectory} [bbsDirectory]
+ */
+function build(statuses, bbsDirectory = sampleDirectory()) {
+  return buildServer({ config: testConfig(), bbsDirectory, statuses });
 }
 
 test('GET /api/bbs pages through entries with status', async (t) => {
@@ -87,12 +90,44 @@ test('GET /api/bbs filters by text, software, country, new, and status', async (
   assert.deepEqual(await ids('isNew=true'), ['beta-bbs']);
   assert.deepEqual(await ids('status=online'), ['beta-bbs']);
   assert.deepEqual(await ids('status=offline'), []);
+  assert.deepEqual(await ids('status=unknown'), ['alpha-bbs', 'gamma-bbs']);
+});
+
+test('GET /api/bbs sorts stably before pagination', async (t) => {
+  const directory = parseBbsDirectory({
+    source,
+    entries: [
+      bbsEntry({ id: 'zulu', name: 'Zulu', lastUpdated: '2026-01-01' }),
+      bbsEntry({ id: 'alpha-first', name: 'Alpha', lastUpdated: '2026-03-01' }),
+      bbsEntry({ id: 'bravo', name: 'Bravo', lastUpdated: null }),
+      bbsEntry({ id: 'alpha-second', name: 'alpha', lastUpdated: '2026-03-01' }),
+    ],
+  });
+  const statuses = createMemoryStatusStore();
+  statuses.set('zulu', { state: 'offline', checkedAt: '2026-03-02T00:00:00.000Z' });
+  statuses.set('alpha-first', { state: 'online', checkedAt: '2026-03-02T00:00:00.000Z' });
+  statuses.set('alpha-second', { state: 'online', checkedAt: '2026-03-02T00:00:00.000Z' });
+  const app = build(statuses, directory);
+  t.after(() => app.close());
+
+  /** @param {string} query */
+  const ids = async (query) => {
+    const response = await app.inject({ url: `/api/bbs?${query}` });
+    assert.equal(response.statusCode, 200, query);
+    return response.json().items.map((/** @type {any} */ item) => item.id);
+  };
+
+  assert.deepEqual(await ids('sort=directory'), ['zulu', 'alpha-first', 'bravo', 'alpha-second']);
+  assert.deepEqual(await ids('sort=name'), ['alpha-first', 'alpha-second', 'bravo', 'zulu']);
+  assert.deepEqual(await ids('sort=updated'), ['alpha-first', 'alpha-second', 'zulu', 'bravo']);
+  assert.deepEqual(await ids('sort=status'), ['alpha-first', 'alpha-second', 'bravo', 'zulu']);
+  assert.deepEqual(await ids('status=online&sort=name&pageSize=1&page=2'), ['alpha-second']);
 });
 
 test('GET /api/bbs rejects invalid queries', async (t) => {
   const app = build();
   t.after(() => app.close());
-  for (const query of ['pageSize=1000', 'page=0', 'status=maybe', `q=${'x'.repeat(101)}`]) {
+  for (const query of ['pageSize=1000', 'page=0', 'status=maybe', 'sort=maybe', `q=${'x'.repeat(101)}`]) {
     const res = await app.inject({ url: `/api/bbs?${query}` });
     assert.equal(res.statusCode, 400, query);
     assert.equal(res.json().error.code, 'VALIDATION_ERROR');

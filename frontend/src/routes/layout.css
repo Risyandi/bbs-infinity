@@ -1,15 +1,16 @@
 @import 'tailwindcss';
 
-/* Editorial palette: paper ground, ink text, one accent reserved for the main action. */
+/* Dialing-directory palette. Cyan carries information only with navy text. */
 @theme {
-	--color-paper: #f6f3ec;
-	--color-ink: #141414;
-	--color-muted: #5c5a55;
-	--color-accent: #b4472b;
-	--color-rule: #d9d3c7;
-	--color-panel: #efeae0;
-	--color-screen: #111111;
-	--color-screen-text: #e9e4d8;
+	--color-paper: #fbfbfb;
+	--color-ink: #1b365d;
+	--color-muted: #405777;
+	--color-accent: #005a9c;
+	--color-signal: #60c1e5;
+	--color-rule: #b9c6d5;
+	--color-panel: #edf4f8;
+	--color-screen: #07111f;
+	--color-screen-text: #f4f8fb;
 
 	--font-display: 'Fraunces', Georgia, serif;
 	--font-body: 'Inter', system-ui, sans-serif;
@@ -30,12 +31,30 @@
 	}
 
 	:focus-visible {
-		outline: 3px solid var(--color-ink);
+		outline: 3px solid var(--color-accent);
 		outline-offset: 3px;
 	}
 
 	::selection {
-		background: var(--color-accent);
-		color: #ffffff;
+		background: var(--color-signal);
+		color: var(--color-ink);
+	}
+
+	button,
+	select,
+	input,
+	a {
+		touch-action: manipulation;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		scroll-behavior: auto !important;
+		transition-duration: 0.01ms !important;
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
 	}
 }
