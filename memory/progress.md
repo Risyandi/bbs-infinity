@@ -19,7 +19,7 @@ Last updated: 2026-12-18
 
 ## Verified
 
-- `npm test`: setup/importer checks, 68 backend tests, and 41 frontend tests pass.
+- `npm test`: setup/importer checks, 68 backend tests, and 47 frontend tests pass.
 - `svelte-check`: 0 errors and 0 warnings. Production frontend build succeeds.
 - Palette contrast: navy/paper 11.71:1, blue/paper 6.90:1, navy/cyan 5.92:1,
   muted/paper 7.13:1, and white/blue 7.14:1.
