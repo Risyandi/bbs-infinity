@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./docs/case-study/assets/bbs-header.jpeg" alt="BBS/∞ - AI-powered Bulletin Board System" width="800" style="border-radius: 8px;">
+</p>
+
 # bbs-infinity
 
 > Type anything from today; get a playable online world from 1996.
