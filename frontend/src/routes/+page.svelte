@@ -1,5 +1,7 @@
 <script>
 	import BbsDirectory from '#lib/components/BbsDirectory.svelte';
+	import DirectoryDiscovery from '#lib/components/DirectoryDiscovery.svelte';
+	import PersonalDialList from '#lib/components/PersonalDialList.svelte';
 	import { describeError } from '#lib/domain/messages.js';
 
 	let { data } = $props();
@@ -32,5 +34,7 @@
 		<p role="alert" class="border border-accent p-4">{describeError(data.error ?? {})}</p>
 	</section>
 {:else}
+	<DirectoryDiscovery facets={data.facets} />
+	<PersonalDialList />
 	<BbsDirectory query={data.query} results={data.results} facets={data.facets} />
 {/if}
