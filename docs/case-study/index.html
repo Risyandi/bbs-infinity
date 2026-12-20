@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="BBS/∞ project">
+  <meta name="description" content="Bilingual hackathon case study for the BBS/∞ live bulletin board directory.">
+  <title>BBS/∞: Bringing Live Bulletin Boards to the Browser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+  <style>
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #dbe4ec; color: #1B365D; font-family: Inter, Arial, sans-serif; }
+body { font-size: 10.2pt; line-height: 1.48; }
+a { color: #005A9C; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.page { position: relative; width: 210mm; height: 297mm; margin: 8mm auto; padding: 16mm 17mm 15mm; background: #FBFBFB; overflow: hidden; break-after: page; page-break-after: always; }
+.page:last-child { break-after: auto; page-break-after: auto; }
+.page-header, .page-footer { position: absolute; left: 17mm; right: 17mm; display: flex; justify-content: space-between; align-items: center; color: #405777; font-size: 7.5pt; }
+.page-header { top: 7mm; padding-bottom: 2.5mm; border-bottom: 0.4mm solid #1B365D; font-weight: 700; }
+.page-footer { bottom: 6mm; padding-top: 2mm; border-top: 0.25mm solid #B9C6D5; }
+main { height: 257mm; overflow: hidden; }
+h1, h2, h3 { margin: 0; color: #1B365D; font-family: Fraunces, Georgia, serif; line-height: 1.08; }
+h1 { margin-bottom: 4mm; font-size: 27pt; font-weight: 600; }
+h1 span { color: #405777; font-size: 16pt; }
+h2 { margin-bottom: 2.5mm; font-size: 18pt; font-weight: 600; }
+h3 { margin-bottom: 2mm; font-size: 12pt; }
+p { margin: 0 0 2.5mm; }
+ul { margin: 1mm 0 3mm; padding-left: 5mm; }
+li { margin-bottom: 1mm; }
+code { font-family: Consolas, monospace; font-size: 0.9em; color: #1B365D; }
+.language-label { margin-bottom: 1.5mm; color: #005A9C; font-size: 7.5pt; font-weight: 700; text-transform: uppercase; }
+.language-label.spaced { margin-top: 5mm; }
+.language-divider { width: 28mm; margin: 4mm 0; border-top: 0.6mm solid #60C1E5; }
+.language-block p { max-width: 170mm; }
+.section-pair.compact { margin-top: 5mm; padding-top: 4mm; border-top: 0.3mm solid #B9C6D5; }
+.section-pair.compact .language-divider { margin: 2.5mm 0; }
+.section-pair.compact p { margin-bottom: 1.5mm; }
+.lead { max-width: 172mm; font-size: 11pt; }
+.cover { display: flex; min-height: 250mm; flex-direction: column; justify-content: center; }
+.cover-mark { font-family: Fraunces, Georgia, serif; font-size: 32pt; font-weight: 700; }
+.cover-rule { width: 100%; margin: 6mm 0 18mm; border-top: 1.2mm solid #1B365D; }
+.cover-kicker { color: #005A9C; font-size: 9pt; font-weight: 700; }
+.cover h1 { max-width: 170mm; margin-top: 4mm; font-size: 42pt; }
+.cover h2 { max-width: 160mm; margin-top: 2mm; color: #005A9C; font-size: 25pt; }
+.cover-summary { max-width: 135mm; margin-top: 5mm; font-size: 12pt; }
+.cover-facts { display: flex; gap: 14mm; margin-top: 14mm; padding: 6mm 0; border-top: 0.4mm solid #B9C6D5; border-bottom: 0.4mm solid #B9C6D5; }
+.cover-facts div { display: flex; align-items: baseline; gap: 3mm; }
+.cover-facts strong { font-family: Fraunces, Georgia, serif; font-size: 22pt; }
+.cover-facts span { color: #405777; font-size: 8pt; }
+.cover-date { margin-top: 12mm; color: #405777; font-size: 8.5pt; }
+figure { margin: 4mm 0 0; break-inside: avoid; }
+figure img { display: block; width: 100%; max-height: 102mm; object-fit: contain; object-position: top center; border: 0.25mm solid #B9C6D5; }
+figcaption { display: grid; gap: 0.5mm; margin-top: 1.5mm; color: #405777; font-size: 7.5pt; }
+figcaption span[lang="id"] { font-style: italic; }
+.two-figures { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; margin-top: 3mm; }
+.two-figures figure img { max-height: 74mm; }
+.wide-figure img { max-height: 47mm; }
+.small-shot img { max-height: 67mm; object-fit: cover; object-position: top; }
+.diagram img { max-height: 112mm; border: 0; }
+.compact-diagram img { max-height: 57mm; }
+.terminal-figure img { max-height: 117mm; background: #07111F; }
+.comparison { width: 100%; margin-top: 5mm; border-collapse: collapse; font-size: 8.3pt; }
+.comparison th, .comparison td { padding: 2.2mm; border-bottom: 0.25mm solid #B9C6D5; text-align: left; vertical-align: top; }
+.comparison thead th { background: #1B365D; color: #FBFBFB; }
+.comparison tbody th { width: 22%; color: #005A9C; }
+.comparison small { display: block; margin-top: 0.8mm; color: #405777; font-size: 7pt; }
+.comparison thead small { color: inherit; }
+.note { margin-top: 4mm; padding: 3.5mm 4mm; background: #60C1E5; color: #1B365D; font-size: 8.5pt; }
+.mobile-evidence { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; margin-top: 3mm; }
+.mobile-evidence figure { margin: 0; text-align: center; }
+.phone-shot img { height: 104mm; object-fit: contain; border: 0; }
+.ratio-table { float: right; width: 68mm; margin-top: 3mm; border-collapse: collapse; font-size: 8pt; }
+.ratio-table th, .ratio-table td { padding: 1.2mm 2mm; border-bottom: 0.25mm solid #B9C6D5; text-align: left; }
+.ratio-table td { font-weight: 700; }
+.fine-print { margin-top: 4mm; color: #405777; font-size: 7.5pt; }
+.palette { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2mm; margin: 5mm 0; }
+.palette div { display: flex; min-height: 27mm; flex-direction: column; justify-content: flex-end; padding: 3mm; }
+.palette strong { font-size: 9pt; }
+.palette span { font-family: Consolas, monospace; font-size: 7.5pt; }
+.evidence-line { display: grid; grid-template-columns: repeat(4, 1fr); margin: 5mm 0; border-top: 0.5mm solid #1B365D; border-bottom: 0.5mm solid #1B365D; }
+.evidence-line div { padding: 4mm 2mm; border-right: 0.25mm solid #B9C6D5; }
+.evidence-line div:last-child { border-right: 0; }
+.evidence-line strong { display: block; font-family: Fraunces, Georgia, serif; font-size: 22pt; }
+.evidence-line span { color: #405777; font-size: 7pt; }
+.source-list { margin-top: 3mm; padding: 3mm; background: #EDF4F8; font-size: 7.5pt; }
+.source-list p { margin-bottom: 0.8mm; }
+.page[data-page="14"] { font-size: 9pt; line-height: 1.35; }
+.page[data-page="14"] .language-divider { margin: 2.5mm 0; }
+.page[data-page="14"] .closing { margin-top: 3mm; }
+.closing { max-width: 155mm; margin-top: 6mm; font-family: Fraunces, Georgia, serif; font-size: 14pt; }
+@media print {
+  html, body { background: #FBFBFB; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .page { margin: 0; box-shadow: none; }
+}
+@media screen {
+  .page { box-shadow: 0 2mm 8mm rgba(27, 54, 93, 0.18); }
+}
+</style>
+</head>
+<body>
+<article class="page" data-page="1">
+    <header class="page-header"><span>BBS/∞</span><span>Cover</span></header>
+    <main><div class="cover">
+    <div class="cover-mark">BBS/∞</div>
+    <div class="cover-rule"></div>
+    <p class="cover-kicker">Hackathon case study · Studi kasus hackathon</p>
+    <h1>Bringing live bulletin boards to the browser</h1>
+    <h2 lang="id">Membawa bulletin board aktif ke dalam browser</h2>
+    <p class="cover-summary" lang="en">A bilingual case study about discovery, accessibility, privacy, and authentic terminal access.</p>
+    <p class="cover-summary" lang="id">Studi kasus dwibahasa tentang penelusuran, aksesibilitas, privasi, dan akses terminal autentik.</p>
+    <div class="cover-facts">
+      <div><strong>1,074</strong><span>listed systems<br>sistem terdaftar</span></div>
+      <div><strong>80 × 25</strong><span>live terminal<br>terminal aktif</span></div>
+      <div><strong>2026-11</strong><span>source edition<br>edisi sumber</span></div>
+    </div>
+    <p class="cover-date">Documentation edition · Edisi dokumentasi<br>18 December 2026 · 18 Desember 2026</p>
+  </div></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>01 / 14</span></footer>
+  </article>
+<article class="page" data-page="2">
+    <header class="page-header"><span>BBS/∞</span><span>Project overview</span></header>
+    <main><section class="section-pair ">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>Project overview</h2><p>BBS/∞ brings live bulletin board systems into a web directory. The home page contains 1,074 systems from the November 2026 edition of The BBS Corner Telnet BBS Guide. Visitors can search the directory, follow guided routes, save a personal dial list, and open a real remote BBS in an 80 by 25 browser terminal.</p><p>The live directory is the current focus. A separate Demo page contains three prebuilt fictional worlds. New demo worlds use an offline template generator because no LLM provider has been configured.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Ringkasan proyek</h2><p>BBS/∞ menghadirkan bulletin board system yang masih aktif ke dalam direktori web. Halaman utama memuat 1.074 sistem dari The BBS Corner Telnet BBS Guide edisi November 2026. Pengunjung dapat mencari di dalam direktori, mengikuti pilihan penelusuran terpandu, menyimpan daftar sambungan pribadi, lalu membuka BBS jarak jauh yang sebenarnya melalui terminal browser berukuran 80 kali 25.</p><p>Direktori BBS aktif menjadi fokus saat ini. Halaman Demo yang terpisah memuat tiga dunia fiksi siap pakai. Dunia demo baru dibuat dengan generator templat luring karena penyedia LLM belum dikonfigurasi.</p></div>
+  </section><section class="section-pair compact">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>What is a BBS?</h2><p>A bulletin board system, or BBS, is a computer service that people connect to through a terminal. Depending on the system, visitors may read messages, exchange files, play text games, or talk with other users. Each BBS is independently operated and sets its own registration rules, content, and hours of availability.</p><p>Many systems in this directory use telnet, a text-based network protocol. A browser cannot connect directly to a telnet server, so BBS/∞ relays the terminal session through its backend.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Apa itu BBS?</h2><p>Bulletin board system, atau BBS, adalah layanan komputer yang diakses melalui terminal. Bergantung pada sistemnya, pengunjung dapat membaca pesan, bertukar berkas, memainkan permainan berbasis teks, atau berbincang dengan pengguna lain. Setiap BBS dikelola secara mandiri serta memiliki aturan pendaftaran, konten, dan waktu ketersediaannya sendiri.</p><p>Banyak sistem dalam direktori ini menggunakan telnet, yaitu protokol jaringan berbasis teks. Browser tidak dapat terhubung langsung ke server telnet, sehingga BBS/∞ meneruskan sesi terminal melalui backend.</p></div>
+  </section></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>02 / 14</span></footer>
+  </article>
+<article class="page" data-page="3">
+    <header class="page-header"><span>BBS/∞</span><span>Problem and audience</span></header>
+    <main><section class="section-pair ">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>The problem</h2><p>The original live directory worked, but it assumed that visitors already understood BBS software, connection addresses, and terminal controls. Its filters centered on reachability, return visits had no continuity, and phone users had little help with keys that are uncommon on mobile keyboards.</p><p>The design task was to make the directory understandable to newcomers without hiding the details that experienced BBS users need. The connection path also had to preserve a strict boundary: a browser may choose a listed system, but it may not provide an arbitrary host or port.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Masalah yang dihadapi</h2><p>Direktori BBS aktif versi awal sudah berfungsi, tetapi menganggap pengunjung memahami perangkat lunak BBS, alamat koneksi, dan kendali terminal. Filternya berpusat pada status keterjangkauan, kunjungan berikutnya tidak memiliki kesinambungan, dan pengguna ponsel hanya mendapat sedikit bantuan untuk tombol yang jarang tersedia pada papan ketik seluler.</p><p>Tugas desainnya adalah membuat direktori mudah dipahami oleh pendatang baru tanpa menyembunyikan rincian yang dibutuhkan pengguna BBS berpengalaman. Jalur koneksi juga harus mempertahankan batas yang ketat: browser boleh memilih sistem yang terdaftar, tetapi tidak boleh mengirim host atau port sembarang.</p></div>
+  </section><section class="section-pair compact">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>Who this serves</h2><p>The approved design direction names four audiences: newcomers, casual web users, BBS enthusiasts, and hackathon judges. Plain-language discovery comes first. Technical addresses, character encoding, backspace behavior, and external-client details remain available when they are useful.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Siapa yang dilayani</h2><p>Arahan desain yang disetujui menyebut empat kelompok pengguna: pendatang baru, pengguna web umum, penggemar BBS, dan juri hackathon. Penelusuran dengan bahasa yang mudah dipahami ditempatkan lebih dulu. Alamat teknis, pilihan pengodean karakter, perilaku tombol Backspace, dan informasi untuk klien eksternal tetap tersedia saat dibutuhkan.</p></div>
+  </section></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>03 / 14</span></footer>
+  </article>
+<article class="page" data-page="4">
+    <header class="page-header"><span>BBS/∞</span><span>Before and after</span></header>
+    <main><div class="language-label">English + Bahasa Indonesia</div><h1>Before and after <span>/ Sebelum dan sesudah</span></h1>
+    <p class="lead">The change improves how people find, understand, and return to live systems. It does not claim measured user impact.</p>
+    <p class="lead" lang="id">Perubahan ini memperbaiki cara orang menemukan, memahami, dan kembali ke sistem aktif. Bagian ini tidak mengklaim dampak pengguna yang belum diukur.</p>
+    <table class="comparison"><thead><tr><th>Area</th><th>Before / Sebelum</th><th>After / Sesudah</th></tr></thead><tbody><tr><th>Discovery<small>Penelusuran</small></th><td>Search and basic filters<small>Pencarian dan filter dasar</small></td><td>Guided routes built from real directory data<small>Pilihan terpandu dari data direktori nyata</small></td></tr><tr><th>Reachability<small>Keterjangkauan</small></th><td>Online-only checkbox<small>Kotak pilihan hanya online</small></td><td>Online, offline, unchecked, or any status<small>Online, offline, belum diperiksa, atau semua</small></td></tr><tr><th>Ordering<small>Urutan</small></th><td>Publisher order only<small>Hanya urutan penerbit</small></td><td>Directory, name, update date, or online first<small>Direktori, nama, tanggal, atau online lebih dulu</small></td></tr><tr><th>Pagination<small>Halaman</small></th><td>Previous and next<small>Sebelumnya dan berikutnya</small></td><td>Numbered pages with first and last<small>Nomor halaman dengan awal dan akhir</small></td></tr><tr><th>Return visits<small>Kunjungan ulang</small></th><td>No saved state<small>Tidak ada data tersimpan</small></td><td>Favorites and successful connections in this browser<small>Favorit dan koneksi berhasil di browser ini</small></td></tr><tr><th>Terminal help<small>Bantuan terminal</small></th><td>Instructions appeared after connection<small>Petunjuk muncul setelah koneksi</small></td><td>Guidance, recovery, and mobile keys<small>Panduan, pemulihan, dan tombol seluler</small></td></tr></tbody></table>
+    <figure class="wide-figure small-shot"><img src="assets/directory-filters.png" alt="Current directory filters and first result rows."><figcaption><span lang="en">The improved controls retain shareable URL state.</span><span lang="id">Kendali yang diperbarui mempertahankan status di URL yang dapat dibagikan.</span></figcaption></figure></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>04 / 14</span></footer>
+  </article>
+<article class="page" data-page="5">
+    <header class="page-header"><span>BBS/∞</span><span>Guided discovery</span></header>
+    <main><section class="section-pair ">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>Guided discovery</h2><p>The directory begins with a small set of routes such as systems that answered the latest reachability check, systems marked new by the directory publisher, leading software families, and countries represented in the source data. These links are generated from current facets rather than invented measures of popularity or quality.</p><p>Visitors can continue with the full directory controls. Search, filters, sorting, and pagination use ordinary links and form submissions. The URL records the selected view.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Penelusuran terpandu</h2><p>Direktori diawali dengan beberapa pilihan, seperti sistem yang menjawab pemeriksaan keterjangkauan terbaru, sistem yang ditandai baru oleh penerbit direktori, keluarga perangkat lunak dengan jumlah entri terbanyak, dan negara yang muncul dalam data sumber. Tautan ini dibuat dari kelompok data yang tersedia, bukan dari ukuran popularitas atau kualitas yang dibuat-buat.</p><p>Pengunjung dapat melanjutkan dengan kendali direktori lengkap. Pencarian, filter, pengurutan, dan perpindahan halaman memakai tautan serta formulir biasa. URL mencatat tampilan yang dipilih.</p></div>
+  </section><div class="two-figures"><figure class=""><img src="assets/discovery-routes.png" alt="Guided routes for online systems, new listings, software families, and countries."><figcaption><span lang="en">Guided routes use current directory data.</span><span lang="id">Pilihan terpandu memakai data direktori saat ini.</span></figcaption></figure><figure class=""><img src="assets/directory-filters.png" alt="Search, reachability, software, country, order, and edition filters above directory results."><figcaption><span lang="en">Detailed controls remain available below the guided routes.</span><span lang="id">Kendali lengkap tetap tersedia di bawah pilihan terpandu.</span></figcaption></figure></div></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>05 / 14</span></footer>
+  </article>
+<article class="page" data-page="6">
+    <header class="page-header"><span>BBS/∞</span><span>Personal dial list</span></header>
+    <main><section class="section-pair ">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>Personal dial list and privacy</h2><p>Visitors can mark a BBS as a favorite. A successful browser connection also adds that system to recent history. Together, favorites and recent connections form “My dial list.” Visitors can remove a favorite or clear recent history.</p><p>This information stays in the current browser. The saved record contains only the BBS identifier, display name, and timestamps for favorite and successful-connection activity. BBS/∞ does not store terminal input, credentials, or terminal output in the dial list. Private browsing or blocked browser storage may prevent the list from persisting.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Daftar sambungan pribadi dan privasi</h2><p>Pengunjung dapat menandai sebuah BBS sebagai favorit. Koneksi browser yang berhasil juga menambahkan sistem tersebut ke riwayat terbaru. Favorit dan koneksi terbaru membentuk “Daftar sambungan saya.” Pengunjung dapat menghapus favorit atau membersihkan riwayat koneksi terbaru.</p><p>Informasi ini hanya tersimpan di browser yang sedang digunakan. Data yang disimpan terbatas pada pengenal BBS, nama tampilan, serta waktu saat sistem ditandai sebagai favorit atau berhasil dihubungi. BBS/∞ tidak menyimpan masukan terminal, kredensial, atau keluaran terminal di dalam daftar sambungan. Mode penjelajahan privat atau penyimpanan browser yang diblokir dapat membuat daftar ini tidak tersimpan secara permanen.</p></div>
+  </section><figure class="wide-figure"><img src="assets/personal-dial-list.png" alt="My dial list with one favorite and one recently connected system."><figcaption><span lang="en">Favorites and successful connections stay in the current browser.</span><span lang="id">Favorit dan koneksi berhasil tetap berada di browser saat ini.</span></figcaption></figure><figure class="diagram compact-diagram"><img src="assets/browser-storage.svg" alt="Diagram showing which dial-list data stays in browser storage and which terminal data is not saved."><figcaption><span lang="en">Browser storage keeps a small, replaceable record.</span><span lang="id">Penyimpanan browser hanya menyimpan catatan kecil yang dapat diganti.</span></figcaption></figure></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>06 / 14</span></footer>
+  </article>
+<article class="page" data-page="7">
+    <header class="page-header"><span>BBS/∞</span><span>Safe connection</span></header>
+    <main><div class="language-label">English</div><h1>A limited path to each BBS</h1>
+    <p class="lead">The browser sends only a directory ID. The server finds the saved address, rejects private or reserved destinations, applies session limits, and then opens the connection.</p>
+    <div class="language-label spaced">Bahasa Indonesia</div><h2>Jalur terbatas menuju setiap BBS</h2>
+    <p class="lead" lang="id">Browser hanya mengirim pengenal direktori. Server mencari alamat yang tersimpan, menolak tujuan privat atau cadangan, menerapkan batas sesi, lalu membuka koneksi.</p>
+    <figure class="diagram"><img src="assets/secure-connection.svg" alt="Diagram of the browser, BBS Infinity bridge, validation steps, and independent remote BBS."><figcaption><span lang="en">The visitor cannot type an arbitrary destination into the bridge.</span><span lang="id">Pengunjung tidak dapat memasukkan tujuan sembarang ke jembatan koneksi.</span></figcaption></figure>
+    <aside class="note"><strong>Important / Penting</strong><br>Telnet traffic between the bridge and a remote BBS is not encrypted. Do not reuse sensitive passwords.<br><span lang="id">Lalu lintas Telnet antara jembatan dan BBS jarak jauh tidak terenkripsi. Jangan gunakan kembali kata sandi penting.</span></aside></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>07 / 14</span></footer>
+  </article>
+<article class="page" data-page="8">
+    <header class="page-header"><span>BBS/∞</span><span>Terminal experience</span></header>
+    <main><section class="section-pair ">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>A real terminal in the browser</h2><p>The connected view uses xterm.js in a fixed 80 by 25 terminal with a VGA color palette and the PxPlus IBM VGA 8x16 font. CP437 is the default character set for DOS-era boards, while UTF-8 remains available. Visitors can choose whether Backspace sends Ctrl-H or DEL.</p><p>A status message reports loading, connecting, connected, and closed states. If terminal controls fail to load, the page explains the problem and offers a retry. The help panel states that the destination is an independent public BBS and that BBS/∞ does not save what the visitor types or what the remote system sends.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Terminal nyata di dalam browser</h2><p>Tampilan koneksi memakai xterm.js dalam terminal tetap berukuran 80 kali 25 dengan palet warna VGA dan font PxPlus IBM VGA 8x16. CP437 menjadi set karakter bawaan untuk BBS era DOS, sedangkan UTF-8 tetap tersedia. Pengunjung dapat memilih apakah tombol Backspace mengirim Ctrl-H atau DEL.</p><p>Pesan status menjelaskan kondisi saat kendali dimuat, koneksi dimulai, koneksi berhasil, dan sesi ditutup. Jika kendali terminal gagal dimuat, halaman menjelaskan masalahnya dan menyediakan tombol untuk mencoba kembali. Panel bantuan menjelaskan bahwa tujuan koneksi adalah BBS publik yang dikelola secara mandiri dan BBS/∞ tidak menyimpan apa yang diketik pengunjung maupun data yang dikirim sistem jarak jauh.</p></div>
+  </section><figure class="terminal-figure"><img src="assets/terminal-desktop.png" alt="A live ANSI login screen from 20 For Beers BBS inside the browser terminal."><figcaption><span lang="en">This is a real remote BBS, not a simulated terminal image.</span><span lang="id">Ini adalah BBS jarak jauh yang nyata, bukan gambar terminal simulasi.</span></figcaption></figure></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>08 / 14</span></footer>
+  </article>
+<article class="page" data-page="9">
+    <header class="page-header"><span>BBS/∞</span><span>Accessibility and mobile</span></header>
+    <main><div class="language-label">English</div><h1>Designed for keyboards, touch, and readable contrast</h1>
+    <p class="lead">Controls use large touch areas, status is not communicated by color alone, focus stays visible, and the mobile menu returns focus after Escape. The terminal enables xterm.js screen-reader mode.</p>
+    <div class="language-label spaced">Bahasa Indonesia</div><h2>Dirancang untuk papan ketik, sentuhan, dan kontras yang mudah dibaca</h2>
+    <p class="lead" lang="id">Kendali memiliki area sentuh besar, status tidak hanya disampaikan melalui warna, fokus tetap terlihat, dan menu seluler mengembalikan fokus setelah tombol Escape ditekan. Terminal mengaktifkan mode pembaca layar xterm.js.</p>
+    <div class="mobile-evidence"><figure class="phone-shot"><img src="assets/directory-mobile.png" alt="Mobile directory view with guided routes, filters, and stacked results."><figcaption><span lang="en">Directory at a 390-pixel viewport.</span><span lang="id">Direktori pada viewport 390 piksel.</span></figcaption></figure><figure class="phone-shot"><img src="assets/terminal-mobile-controls.png" alt="Mobile terminal with help, encoding controls, ANSI screen, and eight terminal keys."><figcaption><span lang="en">Terminal controls on a phone-sized viewport.</span><span lang="id">Kendali terminal pada viewport seukuran ponsel.</span></figcaption></figure></div>
+    <table class="ratio-table"><tbody><tr><th>Navy / paper</th><td>11.71:1</td></tr><tr><th>Blue / paper</th><td>6.90:1</td></tr><tr><th>Navy / cyan</th><td>5.92:1</td></tr><tr><th>Muted / paper</th><td>7.13:1</td></tr><tr><th>White / blue</th><td>7.14:1</td></tr></tbody></table>
+    <p class="fine-print">WCAG AA uses 4.5:1 for normal text. Physical-phone, Safari, Firefox, and assistive-technology testing remain open.</p></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>09 / 14</span></footer>
+  </article>
+<article class="page" data-page="10">
+    <header class="page-header"><span>BBS/∞</span><span>Visual direction</span></header>
+    <main><div class="language-label">English</div><h1>Hybrid archive-terminal direction</h1><p>The approved visual direction is a hybrid of an archive and a terminal. The directory uses light editorial surfaces for sustained reading, with flat panels, strong rules, compact rows, and one clear action at each decision point. The live terminal keeps its dark VGA presentation.</p><p>The palette uses paper white, deep navy, action blue, and signal cyan. Fraunces is reserved for editorial headings, Inter handles controls and dense directory text, and the IBM VGA font appears only where terminal alignment matters. The dialing ledger is the recurring visual structure: each row organizes a real system by name, reachability, location, software, and next action.</p><p>Motion is limited to functional state changes, menu transitions, and focus. The design direction excludes decorative gradients, glass effects, background grids, glows, and simulated terminal windows.</p>
+    <div class="palette" aria-label="Approved color palette">
+      <div style="background:#1B365D;color:#FBFBFB"><strong>Deep navy</strong><span>#1B365D</span></div>
+      <div style="background:#005A9C;color:#FBFBFB"><strong>Action blue</strong><span>#005A9C</span></div>
+      <div style="background:#60C1E5;color:#1B365D"><strong>Signal cyan</strong><span>#60C1E5</span></div>
+      <div style="background:#FBFBFB;color:#1B365D;border:1px solid #B9C6D5"><strong>Paper</strong><span>#FBFBFB</span></div>
+    </div>
+    <div class="language-label spaced">Bahasa Indonesia</div><h2>Arah gabungan arsip dan terminal</h2><p>Arahan visual yang disetujui menggabungkan karakter arsip dan terminal. Direktori memakai permukaan editorial terang agar nyaman dibaca dalam waktu lama, dengan panel datar, garis pembatas tegas, baris ringkas, dan satu tindakan utama pada setiap titik keputusan. Terminal aktif mempertahankan tampilan VGA yang gelap.</p><p>Palet warna terdiri dari putih kertas, biru navy tua, biru untuk tindakan, dan sian sebagai penanda. Fraunces digunakan untuk judul editorial, Inter untuk kendali dan teks direktori yang padat, sedangkan font IBM VGA hanya muncul ketika perataan terminal dibutuhkan. Buku sambungan menjadi struktur visual yang berulang: setiap baris menyusun sistem nyata berdasarkan nama, keterjangkauan, lokasi, perangkat lunak, dan tindakan berikutnya.</p><p>Gerakan dibatasi untuk perubahan status yang fungsional, transisi menu, dan fokus. Arahan desain tidak memakai gradien dekoratif, efek kaca, pola kisi latar, cahaya neon, atau jendela terminal tiruan.</p></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>10 / 14</span></footer>
+  </article>
+<article class="page" data-page="11">
+    <header class="page-header"><span>BBS/∞</span><span>How the parts work together</span></header>
+    <main><section class="section-pair ">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>How the parts work together</h2><p>The SvelteKit frontend displays the directory and terminal controls. Fastify serves directory data and opens the server-side telnet connection. The browser and backend exchange terminal bytes through a WebSocket because browsers cannot open telnet connections directly.</p><p>The code separates product rules from delivery details. Directory search and terminal-session rules sit apart from Fastify routes, network sockets, file storage, and Svelte components. Frontend formatting, discovery links, terminal state, and dial-list rules are deterministic local code. Browser storage sits behind a small boundary, so another storage method can replace it later without changing the dial-list rules.</p><p>The BBS list importer reads the two approved source files and writes a validated JSON directory. Descriptions are treated as plain text. Embedded SSH passwords, email fields, and dial-up fields from the source are not kept.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Cara setiap bagian bekerja bersama</h2><p>Frontend SvelteKit menampilkan direktori dan kendali terminal. Fastify menyajikan data direktori serta membuka koneksi telnet dari sisi server. Browser dan backend bertukar data terminal melalui WebSocket karena browser tidak dapat membuka koneksi telnet secara langsung.</p><p>Kode memisahkan aturan produk dari cara penyampaiannya. Aturan pencarian direktori dan sesi terminal ditempatkan terpisah dari rute Fastify, soket jaringan, penyimpanan berkas, dan komponen Svelte. Pemformatan, tautan penelusuran, status terminal, dan aturan daftar sambungan di frontend dijalankan secara lokal dengan hasil yang konsisten. Penyimpanan browser berada di balik batas kecil sehingga metode penyimpanan lain dapat menggantikannya kelak tanpa mengubah aturan daftar sambungan.</p><p>Pengimpor daftar BBS membaca dua berkas sumber yang disetujui dan menghasilkan direktori JSON yang telah divalidasi. Deskripsi diperlakukan sebagai teks biasa. Kata sandi SSH yang tertanam, kolom surel, dan informasi sambungan dial-up dari sumber tidak disimpan.</p></div>
+  </section><figure class="diagram compact-diagram"><img src="assets/user-journey.svg" alt="Diagram of the visitor journey from directory discovery to an independent remote BBS."><figcaption><span lang="en">The web interface guides the visit while the remote BBS stays independent.</span><span lang="id">Antarmuka web memandu kunjungan, sementara BBS jarak jauh tetap mandiri.</span></figcaption></figure></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>11 / 14</span></footer>
+  </article>
+<article class="page" data-page="12">
+    <header class="page-header"><span>BBS/∞</span><span>Evidence</span></header>
+    <main><div class="language-label">Verified evidence</div><h1>What the project can prove</h1>
+    <div class="evidence-line"><div><strong>20</strong><span>setup and importer checks</span></div><div><strong>68</strong><span>backend tests</span></div><div><strong>41</strong><span>frontend tests</span></div><div><strong>129</strong><span>automated checks total</span></div></div>
+    <div class="language-block" lang="en"><p>The recorded acceptance pass reports that the full test command succeeded: setup and importer checks, 68 backend tests, and 41 frontend tests. Svelte checks completed with no errors or warnings, and the production frontend build succeeded. Manual architecture searches found no forbidden outward imports in either domain layer.</p><p>A headless Chrome pass covered desktop and a 390-pixel viewport. It found no page overflow and verified the mobile menu, keyboard focus return, sorting and discovery URLs, favorite persistence, and detail guidance. An isolated live test reached 20 For Beers BBS, enabled the mobile terminal keys, and recorded the successful connection in recent history.</p><p>The recorded contrast checks are 11.71:1 for navy on paper, 6.90:1 for action blue on paper, 5.92:1 for navy on cyan, 7.13:1 for muted text on paper, and 7.14:1 for white on action blue.</p><p>Safari, Firefox, a physical phone with its software keyboard open, a complete remote-BBS registration flow, and production hosting have not been verified.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-label">Bahasa Indonesia</div><div class="language-block" lang="id"><p>Catatan penerimaan menyatakan bahwa seluruh perintah pengujian berhasil: pemeriksaan persiapan dan pengimpor, 68 pengujian backend, serta 41 pengujian frontend. Pemeriksaan Svelte selesai tanpa galat atau peringatan, dan proses build frontend untuk produksi berhasil. Pencarian arsitektur secara manual tidak menemukan impor keluar yang dilarang pada kedua lapisan domain.</p><p>Pengujian Chrome tanpa tampilan mencakup desktop dan viewport selebar 390 piksel. Pengujian tersebut tidak menemukan luapan halaman serta memeriksa menu seluler, pengembalian fokus papan ketik, URL pengurutan dan penelusuran, penyimpanan favorit, dan panduan pada halaman rincian. Pengujian langsung dalam lingkungan terisolasi berhasil mencapai 20 For Beers BBS, mengaktifkan tombol terminal seluler, dan mencatat koneksi yang berhasil ke dalam riwayat terbaru.</p><p>Rasio kontras yang tercatat adalah 11,71:1 untuk navy di atas putih kertas, 6,90:1 untuk biru tindakan di atas putih kertas, 5,92:1 untuk navy di atas sian, 7,13:1 untuk teks redup di atas putih kertas, dan 7,14:1 untuk putih di atas biru tindakan.</p><p>Perilaku di Safari dan Firefox, ponsel fisik dengan papan ketik perangkat lunak terbuka, alur pendaftaran lengkap pada BBS jarak jauh, serta hosting produksi belum diverifikasi.</p></div>
+    <aside class="note"><strong>No hidden claims / Tidak ada klaim tersembunyi</strong><br>The repository has no usage analytics, conversion figures, testimonials, or user-study results. This case study reports implemented behavior and recorded verification only.<br><span lang="id">Repositori tidak memiliki analitik penggunaan, angka konversi, testimoni, atau hasil studi pengguna. Studi ini hanya melaporkan perilaku yang diterapkan dan verifikasi yang tercatat.</span></aside></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>12 / 14</span></footer>
+  </article>
+<article class="page" data-page="13">
+    <header class="page-header"><span>BBS/∞</span><span>Lessons and next steps</span></header>
+    <main><section class="section-pair ">
+    <div class="language-block" lang="en"><div class="language-label">English</div><h2>Lessons and next steps</h2><p>The design aims to make the directory easier to approach by starting discovery with familiar choices instead of protocol details. Real facets provide useful routes without inventing ratings, popularity, or recommendations. Keeping the personal dial list in the browser adds continuity without introducing accounts or moving terminal activity into application storage.</p><p>The connection boundary was more important than convenience. Accepting only a directory identifier kept host selection on the server and preserved the existing network safeguards. Mobile terminal controls also had to complement the real terminal rather than replace it.</p><p>Next steps recorded in the repository are a manual Safari and Firefox pass, testing on a physical phone, choosing hosting for the long-running WebSocket backend, adding SSH behind the existing terminal connection boundary, and refreshing the directory when a new approved source edition is available. A production persistence adapter and the LLM provider remain undecided.</p></div>
+    <div class="language-divider"></div>
+    <div class="language-block" lang="id"><div class="language-label">Bahasa Indonesia</div><h2>Pelajaran dan langkah berikutnya</h2><p>Desain ini bertujuan membuat direktori lebih mudah didekati dengan memulai penelusuran dari pilihan yang akrab, bukan rincian protokol. Kelompok data yang nyata menghasilkan jalur penelusuran yang berguna tanpa membuat peringkat, popularitas, atau rekomendasi. Menyimpan daftar sambungan di browser memberi kesinambungan tanpa menambahkan akun atau memindahkan aktivitas terminal ke penyimpanan aplikasi.</p><p>Batas koneksi lebih penting daripada kemudahan sesaat. Dengan hanya menerima pengenal direktori, pemilihan host tetap berada di server dan perlindungan jaringan yang ada tetap terjaga. Kendali terminal untuk ponsel juga dirancang sebagai pelengkap terminal sebenarnya, bukan pengganti.</p><p>Langkah berikutnya yang tercatat di repositori adalah pengujian manual di Safari dan Firefox, pengujian pada ponsel fisik, pemilihan hosting untuk backend WebSocket yang berjalan terus-menerus, penambahan SSH di balik batas koneksi terminal yang sama, dan pembaruan direktori ketika edisi sumber baru yang disetujui tersedia. Adaptor penyimpanan produksi dan penyedia LLM masih belum diputuskan.</p></div>
+  </section></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>13 / 14</span></footer>
+  </article>
+<article class="page" data-page="14">
+    <header class="page-header"><span>BBS/∞</span><span>Credits and sources</span></header>
+    <main><div class="language-label">English</div><h1>Credits and sources</h1><ul><li>BBS listings: <a href="https://www.telnetbbsguide.com/">The BBS Corner Telnet BBS Guide</a>, November 2026 edition. The importer uses <code>full_Nov_26.txt</code> and <code>syncterm.lst</code> from the read-only <code>bulletin-board-system/</code> source folder.</li><li>Terminal font: PxPlus IBM VGA 8x16 from <a href="https://int10h.org/oldschool-pc-fonts/">The Ultimate Oldschool PC Font Pack</a> by VileR, licensed under CC BY-SA 4.0. The repository includes the license text and uses the font file without modification.</li><li>Terminal library: <a href="https://www.npmjs.com/package/@xterm/xterm"><code>@xterm/xterm</code></a> version 6.</li><li>Repository facts and decisions: <code>README.md</code>, <code>DESIGN.md</code>, <code>AGENTS.md</code>, <code>memory/decisions.md</code> (ADR-010 through ADR-015), and <code>memory/progress.md</code>.</li><li>Implementation references: <code>scripts/import-bbs-list.mjs</code>, <code>backend/src/application/terminal-sessions.js</code>, <code>backend/src/adapters/net/resolve-public-address.js</code>, <code>backend/src/adapters/ws/terminal-route.js</code>, and the components and domain modules under <code>frontend/src/lib/</code>.</li></ul>
+    <div class="language-divider"></div>
+    <div class="language-label">Bahasa Indonesia</div><h2>Kredit dan sumber</h2><ul><li>Daftar BBS: <a href="https://www.telnetbbsguide.com/">The BBS Corner Telnet BBS Guide</a>, edisi November 2026. Pengimpor memakai <code>full_Nov_26.txt</code> dan <code>syncterm.lst</code> dari folder sumber hanya-baca <code>bulletin-board-system/</code>.</li><li>Font terminal: PxPlus IBM VGA 8x16 dari <a href="https://int10h.org/oldschool-pc-fonts/">The Ultimate Oldschool PC Font Pack</a> karya VileR, berlisensi CC BY-SA 4.0. Repositori menyertakan teks lisensi dan memakai berkas font tanpa perubahan.</li><li>Pustaka terminal: <a href="https://www.npmjs.com/package/@xterm/xterm"><code>@xterm/xterm</code></a> versi 6.</li><li>Fakta dan keputusan repositori: <code>README.md</code>, <code>DESIGN.md</code>, <code>AGENTS.md</code>, <code>memory/decisions.md</code> (ADR-010 hingga ADR-015), dan <code>memory/progress.md</code>.</li><li>Rujukan implementasi: <code>scripts/import-bbs-list.mjs</code>, <code>backend/src/application/terminal-sessions.js</code>, <code>backend/src/adapters/net/resolve-public-address.js</code>, <code>backend/src/adapters/ws/terminal-route.js</code>, serta komponen dan modul domain di dalam <code>frontend/src/lib/</code>.</li></ul>
+    <div class="source-list"><h3>Research references / Referensi riset</h3>
+      <p><a href="https://www.telnetbbsguide.com/">The Telnet BBS Guide</a></p>
+      <p><a href="https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html">WCAG 2.2: Target Size (Minimum)</a></p>
+      <p><a href="https://xtermjs.org/docs/api/terminal/interfaces/iterminaloptions/">xterm.js terminal options</a></p>
+      <p><a href="https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage">MDN: localStorage</a></p>
+      <p><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion">MDN: prefers-reduced-motion</a></p>
+    </div>
+    <p class="closing">BBS/∞ keeps the directory readable, the bridge limited, and the remote BBS in control.</p>
+    <p class="closing" lang="id">BBS/∞ menjaga direktori tetap mudah dibaca, membatasi jembatan koneksi, dan membiarkan BBS jarak jauh tetap memegang kendali.</p></main>
+    <footer class="page-footer"><span>Bilingual hackathon case study</span><span>14 / 14</span></footer>
+  </article>
+</body>
+</html>
