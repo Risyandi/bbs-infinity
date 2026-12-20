@@ -12,7 +12,8 @@ const QUERY_MAX = 100;
  * @property {string} software
  * @property {string} country
  * @property {boolean} isNew
- * @property {'' | 'online' | 'offline'} status
+ * @property {'' | 'online' | 'offline' | 'unknown'} status
+ * @property {'directory' | 'name' | 'updated' | 'status'} sort
  * @property {number} page
  */
 
@@ -24,12 +25,14 @@ const QUERY_MAX = 100;
 export function parseDirectoryQuery(params) {
 	const page = Number(params.get('page'));
 	const status = params.get('status');
+	const sort = params.get('sort');
 	return {
 		q: (params.get('q') ?? '').slice(0, QUERY_MAX),
 		software: params.get('software') ?? '',
 		country: params.get('country') ?? '',
 		isNew: params.get('isNew') === 'true',
-		status: status === 'online' || status === 'offline' ? status : '',
+		status: status === 'online' || status === 'offline' || status === 'unknown' ? status : '',
+		sort: sort === 'name' || sort === 'updated' || sort === 'status' ? sort : 'directory',
 		page: Number.isInteger(page) && page >= 1 ? page : 1
 	};
 }
@@ -46,6 +49,7 @@ export function toSearchParams(query) {
 	if (query.country) params.set('country', query.country);
 	if (query.isNew) params.set('isNew', 'true');
 	if (query.status) params.set('status', query.status);
+	if (query.sort && query.sort !== 'directory') params.set('sort', query.sort);
 	if (query.page && query.page > 1) params.set('page', String(query.page));
 	return params;
 }
@@ -108,4 +112,19 @@ export function describeStatus(status, now) {
  */
 export function pageCount(total, pageSize) {
 	return Math.max(1, Math.ceil(total / pageSize));
+}
+
+/**
+ * Builds a compact page-number window around the current page.
+ * @param {number} current
+ * @param {number} total
+ * @param {number} [radius]
+ * @returns {number[]}
+ */
+export function paginationWindow(current, total, radius = 2) {
+	const safeTotal = Math.max(1, Math.floor(total));
+	const safeCurrent = Math.min(safeTotal, Math.max(1, Math.floor(current)));
+	const start = Math.max(1, safeCurrent - radius);
+	const end = Math.min(safeTotal, safeCurrent + radius);
+	return Array.from({ length: end - start + 1 }, (_, index) => start + index);
 }

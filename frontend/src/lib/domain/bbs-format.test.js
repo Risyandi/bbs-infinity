@@ -4,6 +4,7 @@ import {
 	formatAddress,
 	formatListDate,
 	pageCount,
+	paginationWindow,
 	parseDirectoryQuery,
 	toSearchParams,
 	webLink
@@ -11,19 +12,22 @@ import {
 
 describe('directory query', () => {
 	it('round-trips filters through the URL', () => {
-		const query = { q: 'mystic', software: 'Mystic', country: 'USA', isNew: true, status: 'online', page: 3 };
+		const query = {
+			q: 'mystic', software: 'Mystic', country: 'USA', isNew: true,
+			status: 'unknown', sort: 'updated', page: 3
+		};
 		const params = toSearchParams(/** @type {any} */ (query));
-		expect(params.toString()).toBe('q=mystic&software=Mystic&country=USA&isNew=true&status=online&page=3');
+		expect(params.toString()).toBe('q=mystic&software=Mystic&country=USA&isNew=true&status=unknown&sort=updated&page=3');
 		expect(parseDirectoryQuery(params)).toEqual(query);
 	});
 
 	it('leaves defaults out of the URL', () => {
-		expect(toSearchParams({ q: '  ', isNew: false, page: 1, status: '' }).toString()).toBe('');
+		expect(toSearchParams({ q: '  ', isNew: false, page: 1, status: '', sort: 'directory' }).toString()).toBe('');
 	});
 
 	it('ignores invalid values', () => {
-		const query = parseDirectoryQuery(new URLSearchParams('page=-2&status=maybe&isNew=yes&q=' + 'x'.repeat(200)));
-		expect(query).toMatchObject({ page: 1, status: '', isNew: false });
+		const query = parseDirectoryQuery(new URLSearchParams('page=-2&status=maybe&sort=random&isNew=yes&q=' + 'x'.repeat(200)));
+		expect(query).toMatchObject({ page: 1, status: '', sort: 'directory', isNew: false });
 		expect(query.q).toHaveLength(100);
 	});
 });
@@ -53,6 +57,9 @@ describe('formatting', () => {
 		expect(formatListDate(null)).toBe('Unknown');
 		expect(pageCount(0, 25)).toBe(1);
 		expect(pageCount(1074, 25)).toBe(43);
+		expect(paginationWindow(6, 43)).toEqual([4, 5, 6, 7, 8]);
+		expect(paginationWindow(1, 2)).toEqual([1, 2]);
+		expect(paginationWindow(99, 4)).toEqual([2, 3, 4]);
 	});
 
 	it('describes status with its age', () => {
