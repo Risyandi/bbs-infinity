@@ -1,4 +1,4 @@
-import { PAGE_SIZE_MAX, QUERY_MAX_LENGTH } from '../../application/list-bbs.js';
+import { BBS_SORTS, BBS_STATUSES, PAGE_SIZE_MAX, QUERY_MAX_LENGTH } from '../../application/list-bbs.js';
 import { BBS_ID_PATTERN, BBS_LIMITS } from '../../domain/bbs.js';
 
 /** Route params for /api/bbs/:id and /api/bbs/:id/terminal. */
@@ -20,7 +20,8 @@ export const bbsListQuery = {
     software: { type: 'string', maxLength: BBS_LIMITS.software },
     country: { type: 'string', maxLength: BBS_LIMITS.location },
     isNew: { type: 'boolean' },
-    status: { type: 'string', enum: ['online', 'offline'] },
+    status: { type: 'string', enum: [...BBS_STATUSES] },
+    sort: { type: 'string', enum: [...BBS_SORTS] },
     page: { type: 'integer', minimum: 1, maximum: 10_000 },
     pageSize: { type: 'integer', minimum: 1, maximum: PAGE_SIZE_MAX },
   },
