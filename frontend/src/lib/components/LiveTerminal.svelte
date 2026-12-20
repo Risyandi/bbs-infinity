@@ -11,19 +11,17 @@
 		translateInput
 	} from '#lib/domain/terminal-session.js';
 	import { SCREEN, vgaTheme } from '#lib/domain/vga-theme.js';
+	import { terminalFontSize } from '#lib/domain/terminal-font.js';
 	import { usePersonalDialList } from '#lib/state/personal-dial-list.svelte.js';
 
 	/** @type {{ bbs: { id: string, name: string, login?: string } }} */
 	let { bbs } = $props();
 	const dialList = usePersonalDialList();
 
-	const CELL_WIDTH_RATIO = 0.5;
-	const FONT_MIN = 8;
-	const FONT_MAX = 32;
 	const FONT_FAMILY = '"IBM VGA", ui-monospace, monospace';
 
 	/** @type {HTMLDivElement} */ let screen;
-	/** @type {HTMLDivElement} */ let frame;
+	/** @type {HTMLDivElement} */ let container;
 	/** @type {HTMLButtonElement | undefined} */ let connectButton = $state();
 
 	let session = $state(initialSession);
@@ -95,11 +93,23 @@
 		sendInput(terminalKeyInput(key));
 	}
 
+	/** Sizes the font to the container and keeps the screen height in step with the 25 rows. */
 	function fitFont() {
-		if (!term || !frame) return;
-		const width = frame.clientWidth - 40;
-		const size = Math.max(FONT_MIN, Math.min(FONT_MAX, Math.floor(width / (SCREEN.cols * CELL_WIDTH_RATIO))));
+		if (!term || !container) return;
+		const size = terminalFontSize(container.clientWidth, SCREEN.cols);
 		if (term.options.fontSize !== size) term.options.fontSize = size;
+		// With lineHeight 1, one cell is one font-size tall, so the screen height is fixed per size.
+		screen.style.height = `${SCREEN.rows * size}px`;
+	}
+
+	/** Runs at most one fit per animation frame, however many resize events arrive. */
+	let fitFrame = 0;
+	function scheduleFit() {
+		if (fitFrame) return;
+		fitFrame = requestAnimationFrame(() => {
+			fitFrame = 0;
+			fitFont();
+		});
 	}
 
 	onMount(() => {
@@ -140,8 +150,8 @@
 					return true;
 				});
 				fitFont();
-				resizeObserver = new ResizeObserver(fitFont);
-				resizeObserver.observe(frame);
+				resizeObserver = new ResizeObserver(scheduleFit);
+				resizeObserver.observe(container);
 				initializing = false;
 				connect();
 			} catch {
@@ -156,6 +166,7 @@
 		return () => {
 			disposed = true;
 			resizeObserver?.disconnect();
+			cancelAnimationFrame(fitFrame);
 			const current = socket;
 			socket = null;
 			current?.close();
@@ -165,7 +176,7 @@
 	});
 </script>
 
-<div class="flex flex-col gap-3">
+<div bind:this={container} class="flex flex-col gap-3">
 	<details class="border border-rule bg-panel px-4 py-3">
 		<summary class="min-h-11 cursor-pointer py-3 font-semibold">Terminal help and privacy</summary>
 		<div class="grid gap-2 pb-2 text-sm leading-relaxed text-muted">
@@ -199,8 +210,8 @@
 
 	<p role={initializationError ? 'alert' : 'status'} aria-live="polite" class="min-h-6 text-sm {initializationError || session.phase === 'closed' ? 'text-accent' : 'text-muted'}">{statusText}</p>
 
-	<div bind:this={frame} class="w-full overflow-x-auto bg-screen p-3 shadow-[6px_6px_0_0_var(--color-rule)]">
-		<div bind:this={screen} role="application" aria-label="Terminal connected to {bbs.name}" class="mx-auto min-h-[25rem] w-fit"></div>
+	<div class="w-full overflow-x-auto overflow-y-hidden bg-screen p-3 shadow-[6px_6px_0_0_var(--color-rule)]">
+		<div bind:this={screen} role="application" aria-label="Terminal connected to {bbs.name}" class="mx-auto h-[25rem] w-fit"></div>
 	</div>
 
 	<div aria-label="Mobile terminal keys" class="grid grid-cols-4 gap-2 md:hidden">
